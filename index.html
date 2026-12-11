@@ -1,1353 +1,428 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="color-scheme" content="light" id="metaScheme">
+<meta name="color-scheme" content="light only">
+<meta name="description" content="Odyssey Learning: online tutoring, live Zoom classes, a practice quiz bank and chapter modules for high school and UTBK students.">
 <title>Odyssey Learning — Online Tutoring, Practice Quizzes &amp; Live Classes</title>
-<meta name="description" content="Odyssey Learning is an online tutoring platform for high school and UTBK students featuring study packages, live Zoom classes, a sortable quiz bank, and chapter modules.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Cpath d=%22M28 28 22 8l16 12zM72 28 78 8 62 20z%22 fill=%22%23ffe3b3%22 stroke=%22%232a7c8c%22 stroke-width=%223%22 stroke-linejoin=%22round%22/%3E%3Cellipse cx=%2250%22 cy=%2258%22 rx=%2236%22 ry=%2234%22 fill=%22%2346c2d4%22 stroke=%22%232a7c8c%22 stroke-width=%223%22/%3E%3Ccircle cx=%2238%22 cy=%2250%22 r=%2210%22 fill=%22%23fff%22/%3E%3Ccircle cx=%2262%22 cy=%2250%22 r=%2210%22 fill=%22%23fff%22/%3E%3Ccircle cx=%2240%22 cy=%2252%22 r=%225%22 fill=%22%2314303a%22/%3E%3Ccircle cx=%2260%22 cy=%2252%22 r=%225%22 fill=%22%2314303a%22/%3E%3Cpath d=%22M30 68q20 20 40 0z%22 fill=%22%2314303a%22/%3E%3Cpath d=%22M42 74l4-6 4 6z%22 fill=%22%23fff%22/%3E%3C/svg%3E">
-<script>
-try {
-  const saved = localStorage.getItem("ob_theme_v2") === "dark" ? "dark" : "light";
-  document.documentElement.dataset.theme = saved;
-  const meta = document.getElementById("metaScheme");
-  if (meta) meta.setAttribute("content", saved);
-} catch (e) {}
-</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cellipse cx='50' cy='58' rx='36' ry='34' fill='%2346c2d4'/%3E%3Ccircle cx='38' cy='50' r='10' fill='%23fff'/%3E%3Ccircle cx='62' cy='50' r='10' fill='%23fff'/%3E%3Ccircle cx='40' cy='52' r='5' fill='%2314303a'/%3E%3Ccircle cx='60' cy='52' r='5' fill='%2314303a'/%3E%3C/svg%3E">
 <style>
-:root{
-  color-scheme:light;--bg:#f2f8fa;--surface:rgba(255,255,255,.92);--glass-bg:rgba(255,255,255,.84);
-  --card-hi:#ffffff;--solid:#ffffff;--ink:#0f2830;--mut:#526e78;--line:rgba(255,255,255,.96);
-  --border:rgba(16,86,108,.12);--pri:#0a7d9c;--pri2:#32b2ca;--btn:#ffffff;
-  --ok:#1f8f63;--warn:#b67312;--bad:#c24645;--ease:cubic-bezier(.22,1,.36,1);
-  --sh:0 8px 24px -10px rgba(14,62,80,.12),0 1px 2px rgba(14,62,80,.04);
-  --sh-lg:0 16px 40px -16px rgba(14,62,80,.16),inset 0 1px 0 rgba(255,255,255,.94);
-}
-[data-theme=dark]{
-  color-scheme:dark;--bg:#101f27;--surface:rgba(24,42,52,.92);--glass-bg:rgba(22,38,47,.86);
-  --card-hi:#1b313d;--solid:#162832;--ink:#eef6f9;--mut:#a3bfc9;--line:rgba(140,215,230,.2);
-  --border:rgba(130,205,220,.16);--pri:#58cadb;--pri2:#2b95b0;--btn:#07202a;
-  --ok:#52c897;--warn:#eab75e;--bad:#ea8584;
-  --sh:0 10px 26px -12px rgba(0,0,0,.45);
-  --sh-lg:0 18px 42px -16px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.08);
-}
+:root{color-scheme:light only;--ink:#132a33;--mut:#56727d;--pri:#0b7b99;--pri2:#3bb8d0;--ok:#1f8f63;--warn:#b67312;--bad:#c24645;--bd:rgba(11,123,153,.13);--glass:rgba(255,255,255,.62);--ease:cubic-bezier(.22,1,.36,1);--sh:0 10px 30px -14px rgba(20,70,90,.22)}
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;max-width:100%;overflow-x:clip}
-body{
-  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Plus Jakarta Sans",sans-serif;
-  background:var(--bg);color:var(--ink);line-height:1.6;min-height:100dvh;max-width:100%;
-  display:flex;flex-direction:column;padding-bottom:calc(104px + env(safe-area-inset-bottom));
-  overflow-x:clip;-webkit-font-smoothing:antialiased;
-}
-body::before{
-  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
-  background:radial-gradient(circle at 12% 0%,rgba(52,180,204,.2),transparent 46%),
-             radial-gradient(circle at 88% 12%,rgba(245,158,11,.1),transparent 38%),
-             radial-gradient(circle at 50% 100%,rgba(10,125,156,.09),transparent 48%);
-  transform:translateZ(0);
-}
-@media(min-width:920px){body{padding-bottom:44px}}
-.w{width:min(1080px,92%);margin:auto;max-width:100%}
-main.w{flex:1;padding-top:14px;min-width:0}
-.hero>*,.two>*,.g2>*,.quiz-toolbar>*,.quiz-layout>*,.optin-box>*,.filter-row>*,.page-view{min-width:0;max-width:100%}
-
-h1,h2,h3,.brand{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Plus Jakarta Sans","Inter",sans-serif;line-height:1.18;letter-spacing:-.025em}
-h1{font-size:clamp(1.75rem,5.4vw,2.9rem);font-weight:800}
-h2{font-size:clamp(1.26rem,3.4vw,1.6rem);font-weight:800;margin-bottom:4px}
-h3{font-size:1.04rem;font-weight:700;margin-bottom:4px}
-.sub{color:var(--mut);font-size:.91rem;margin-bottom:14px;max-width:62ch}
-.sec-block{padding:20px 0}
-.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}
-.sec-head .sub{margin-bottom:0}
-
-.page-view{display:none;animation:pageIn .32s var(--ease) both}
-.page-view.active{display:block}
-@keyframes pageIn{from{opacity:0;transform:translate3d(0,8px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
-@keyframes fadeSlide{from{opacity:0;transform:translate3d(0,6px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
-.fade-in{animation:fadeSlide .28s var(--ease) both}
-
-.glass{background:var(--surface);border:1px solid var(--border);border-top-color:var(--line);border-radius:22px;box-shadow:var(--sh);transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .24s ease}
-.frosted{background:var(--glass-bg);-webkit-backdrop-filter:blur(20px) saturate(175%);backdrop-filter:blur(20px) saturate(175%);box-shadow:var(--sh-lg)}
-@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.frosted{background:var(--solid)}}
+html{max-width:100%;overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:16px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,"Plus Jakarta Sans",sans-serif;color:var(--ink);background:#eaf6fb;min-height:100dvh;overflow-x:clip;padding-bottom:calc(100px + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 10% 0,#bfeaf3,transparent 45%),radial-gradient(circle at 92% 14%,#e6dcff80,transparent 40%),radial-gradient(circle at 50% 100%,#d4f5e8,transparent 50%),radial-gradient(circle at 85% 85%,#fff1d8,transparent 35%)}
+@media(min-width:920px){body{padding-bottom:30px}}
+h1,h2,h3{font-family:-apple-system,"SF Pro Display","Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.025em;line-height:1.15}
+h1{font-size:clamp(2rem,7vw,3.4rem);font-weight:800}h2{font-size:clamp(1.35rem,4vw,1.8rem);font-weight:800}h3{font-size:1.05rem;font-weight:700;margin-bottom:4px}
+.grad{background:linear-gradient(120deg,#0b7b99,#3bb8d0 60%,#7c6be0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.w{width:min(1100px,90%);margin:auto}
+.sub{color:var(--mut);font-size:.93rem;max-width:62ch}
+.sec{padding:30px 0}.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.glass{background:var(--glass);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border:1px solid var(--bd);border-top:1px solid #fffffff0;border-radius:24px;box-shadow:var(--sh),inset 0 1px 0 #fff}
 :focus-visible{outline:3px solid var(--pri2);outline-offset:2px}
-
-.brand{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:1.12rem;color:var(--ink);text-decoration:none;white-space:nowrap}
-.brand svg{width:34px;height:34px;overflow:visible;flex:0 0 auto}
-.brand small{color:var(--pri);font-weight:700;font-size:.88rem;margin-left:1px}
-.hero-brand-line{display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:.84rem;color:var(--pri);padding:5px 12px;border-radius:99px;background:rgba(52,180,204,.12);margin-bottom:12px;max-width:100%;overflow:hidden;text-overflow:ellipsis}
-.hero-brand-line svg{width:20px;height:20px;flex:0 0 auto;overflow:visible}
-
-.mon-float{animation:monFloat 5s cubic-bezier(.45,.05,.55,.95) infinite;transform-box:fill-box;transform-origin:center;cursor:pointer}
-.mon-float.boing{animation:monBoing .5s var(--ease)!important}
-.orbit-cw{animation:orbitSpin 28s linear infinite;transform-box:fill-box;transform-origin:center}
-.orbit-ccw{animation:orbitSpinRev 36s linear infinite;transform-box:fill-box;transform-origin:center}
-.halo-pulse{animation:haloPulse 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-.orb{fill:#ffd34d;animation:orbGlow 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-@keyframes monFloat{0%,100%{transform:translate3d(0,0,0) rotate(0deg)}50%{transform:translate3d(0,-7px,0) rotate(1.2deg)}}
-@keyframes monBoing{0%{transform:scale(1)}35%{transform:scale(1.1,.92) translateY(-5px)}68%{transform:scale(.96,1.05) translateY(-8px)}100%{transform:scale(1)}}
-@keyframes orbitSpin{to{transform:rotate(360deg)}}
-@keyframes orbitSpinRev{to{transform:rotate(-360deg)}}
-@keyframes haloPulse{0%,100%{opacity:.55;transform:scale(.98)}50%{opacity:.9;transform:scale(1.03)}}
-@keyframes orbGlow{0%,100%{opacity:.92;transform:scale(1)}50%{opacity:.4;transform:scale(1.22)}}
-
-.hero{display:grid;gap:20px;align-items:center;padding:6px 0 4px}
-@media(min-width:840px){.hero{grid-template-columns:1.18fr 1fr;padding:16px 0 8px}}
-.hero p{color:var(--mut);max-width:54ch;margin-top:10px;font-size:.95rem}
-.art{position:relative;width:min(330px,100%);margin:4px auto 0;padding:44px 8px 16px}
-.art svg.mascot-svg{display:block;width:min(210px,66%);height:auto;margin:auto;overflow:visible}
-
-.mascot-say{position:absolute;top:2px;left:50%;transform:translateX(-50%);background:var(--solid);color:var(--ink);border:1.5px solid var(--border);border-radius:99px;padding:6px 14px;font-size:.77rem;font-weight:700;white-space:nowrap;max-width:94%;overflow:hidden;text-overflow:ellipsis;box-shadow:var(--sh);transition:transform .26s var(--ease);z-index:4}
-.mascot-say.pop{transform:translateX(-50%) scale(1.05)}
-
-.orb-bubble{position:absolute;z-index:5;display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:99px;border:1.5px solid var(--border);border-top-color:var(--line);background:var(--solid);color:var(--ink);font:inherit;font-size:.75rem;font-weight:700;cursor:pointer;box-shadow:0 8px 20px -8px rgba(14,62,80,.2);animation:bubBob 4.4s ease-in-out infinite;transition:transform .24s var(--ease),border-color .2s ease,color .2s ease}
-.orb-bubble:hover{transform:translateY(-2px) scale(1.05);border-color:var(--pri);color:var(--pri)}
-.orb-bubble:active{transform:scale(.95)}
-.orb-bubble .b-dot{width:7px;height:7px;border-radius:50%;background:var(--pri2);flex:0 0 auto}
-.orb-bubble .b-arr{color:var(--pri);font-weight:800;font-size:.8rem}
-.orb-bubble::after{content:"";position:absolute;width:6px;height:6px;border-radius:50%;background:var(--solid);border:1.5px solid var(--pri2);pointer-events:none}
-.orb-bubble.b-tl{top:24%;left:0;animation-delay:0s}.orb-bubble.b-tl::after{right:-3px;bottom:-4px}
-.orb-bubble.b-tr{top:26%;right:0;animation-delay:1.1s}.orb-bubble.b-tr::after{left:-3px;bottom:-4px}.orb-bubble.b-tr .b-dot{background:var(--ok)}
-.orb-bubble.b-bl{bottom:8%;left:0;animation-delay:2s}.orb-bubble.b-bl::after{right:-3px;top:-4px}.orb-bubble.b-bl .b-dot{background:#f59e0b}
-.orb-bubble.b-br{bottom:6%;right:0;animation-delay:.6s}.orb-bubble.b-br::after{left:-3px;top:-4px}.orb-bubble.b-br .b-dot{background:var(--pri)}
-@keyframes bubBob{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-5px,0)}}
-
-header.top{position:sticky;top:0;z-index:50;border-radius:0 0 20px 20px;border-top:0;padding-top:env(safe-area-inset-top)}
-.pg{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 0}
-.top-act{display:flex;align-items:center;gap:6px;flex:0 0 auto}
-.desk-only{display:none}@media(min-width:600px){.desk-only{display:inline-flex}}
-.desk-nav{display:none;align-items:center;gap:4px;padding:4px;border-radius:15px;background:rgba(120,190,205,.12);border:1px solid var(--border)}
-.desk-nav a{padding:8px 13px;border-radius:11px;color:var(--mut);text-decoration:none;font-weight:700;font-size:.85rem;transition:all .24s var(--ease)}
-.desk-nav a:hover{color:var(--ink)}
-.desk-nav a.on{background:var(--solid);color:var(--pri);box-shadow:0 4px 12px -4px rgba(16,66,84,.2)}
-@media(min-width:920px){.desk-nav{display:flex}}
-
-.mob-dock{position:fixed;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));z-index:58;display:grid;grid-template-columns:repeat(5,1fr);gap:4px;padding:6px;border-radius:22px}
-.mob-dock button{border:0;background:transparent;color:var(--mut);border-radius:15px;padding:7px 2px;font:inherit;font-size:.68rem;font-weight:700;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;transition:background .24s var(--ease),color .2s ease}
-.mob-dock button svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.mob-dock button.on{background:rgba(52,180,204,.18);color:var(--pri)}
-@media(min-width:920px){.mob-dock{display:none}}
-
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:10px 16px;border:0;border-radius:14px;font:inherit;font-weight:700;font-size:.89rem;cursor:pointer;background:linear-gradient(135deg,var(--pri2),var(--pri));color:var(--btn);text-decoration:none;box-shadow:0 8px 18px -8px var(--pri);transition:transform .24s var(--ease),box-shadow .24s var(--ease),opacity .2s;white-space:nowrap}
-.btn:hover{transform:translateY(-1.5px);box-shadow:0 11px 22px -8px var(--pri)}
-.btn:active{transform:scale(.97)}
-.btn.o{background:transparent;color:var(--pri);border:1.5px solid var(--border);box-shadow:none}
-.btn.o:hover{border-color:var(--pri);background:rgba(52,180,204,.07)}
-.btn.g{background:var(--ok);color:#fff;box-shadow:0 8px 18px -8px var(--ok)}
-.btn.soft{background:rgba(52,180,204,.14);color:var(--pri);box-shadow:none}
-.btn:disabled{opacity:.56;cursor:wait}
-.btn.sm{min-height:36px;padding:6px 12px;font-size:.81rem;border-radius:11px}
-.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
-
-.seg{display:inline-flex;gap:4px;padding:4px;border-radius:14px;background:rgba(120,190,205,.13);border:1px solid var(--border);max-width:100%;overflow-x:auto;scrollbar-width:none}
-.seg::-webkit-scrollbar{display:none}
-.seg button{flex:0 0 auto;border:0;background:transparent;color:var(--mut);padding:7px 11px;border-radius:10px;font:inherit;font-size:.79rem;font-weight:700;cursor:pointer;transition:background .24s var(--ease),color .2s ease}
-.seg button.on{background:var(--solid);color:var(--pri);box-shadow:0 3px 10px -4px rgba(16,66,84,.22)}
-
-.search{display:flex;gap:8px;padding:6px 6px 6px 10px;max-width:100%}
-.search input{flex:1;min-width:0;border:0;background:transparent;min-height:42px;padding:8px 6px}
-.search input:focus{box-shadow:none;outline:none}
-.search-res{display:grid;gap:8px;margin-top:10px}
-.s-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 15px;border-radius:16px;text-align:left;cursor:pointer;background:var(--card-hi);border:1px solid var(--border);color:var(--ink);font:inherit;width:100%;min-width:0;transition:transform .22s var(--ease),border-color .2s ease}
-.s-item:hover{border-color:var(--pri);transform:translateX(3px)}
-#qinfo,#empty{color:var(--mut);font-size:.86rem;margin:8px 4px 0}
-
-.hub-grid{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 2px 10px;scrollbar-width:none}
-.hub-grid::-webkit-scrollbar{display:none}
-.hub-grid>*{flex:0 0 74%;scroll-snap-align:start}
-@media(min-width:640px){.hub-grid>*{flex-basis:44%}}
-@media(min-width:960px){.hub-grid{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible;padding-bottom:4px}.hub-grid>*{flex:none}}
-.hub-card{padding:18px;display:flex;flex-direction:column;gap:6px;align-items:flex-start;cursor:pointer;text-align:left;color:var(--ink);font:inherit}
-.hub-card:hover{transform:translateY(-2px);border-color:var(--pri2)}
-.hub-ic{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;background:rgba(52,180,204,.14);color:var(--pri);margin-bottom:2px}
-.hub-ic svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-
-.preview-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
-.preview-art{width:100%;aspect-ratio:16/10;background:linear-gradient(135deg,rgba(52,180,204,.16),rgba(10,125,156,.06));border-bottom:1px solid var(--border);display:grid;place-items:center;padding:12px}
-.preview-art svg{width:100%;height:100%;max-height:150px}
-.preview-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1;align-items:flex-start}
-.preview-body .btn{margin-top:auto}
-
-.shelf{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 2px 12px;scrollbar-width:none;max-width:100%}
-.shelf::-webkit-scrollbar{display:none}
-.shelf>*{flex:0 0 84%;scroll-snap-align:start;min-width:0}
-@media(min-width:600px){.shelf>*{flex-basis:calc(50% - 7px)}}
-@media(min-width:980px){.shelf{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;padding-bottom:4px}.shelf>*{flex:none}}
-.card{padding:20px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
-.card:hover{transform:translateY(-2px)}
-.card .btn{margin-top:auto}
-.tag{display:inline-flex;align-items:center;gap:5px;font-size:.74rem;font-weight:800;padding:4px 10px;border-radius:99px;background:rgba(52,180,204,.14);color:var(--pri)}
-.tag.ok{background:rgba(31,143,99,.15);color:var(--ok)}.tag.warn{background:rgba(182,115,18,.15);color:var(--warn)}.tag.bad{background:rgba(194,70,69,.15);color:var(--bad)}
-.price{font-size:1.45rem;font-weight:800;letter-spacing:-.02em}
-.stars{color:#e5a922;letter-spacing:2px;font-size:.96rem}
-.ch{list-style:none;padding:0;display:grid;gap:6px;font-size:.9rem}
-.lock{filter:blur(4px);user-select:none}
-.meta-row{display:flex;align-items:center;gap:10px;font-size:.82rem;color:var(--mut);flex-wrap:wrap}
-
-.optin-box{padding:22px;display:grid;gap:16px;align-items:center;background:linear-gradient(135deg,rgba(52,180,204,.12),rgba(255,255,255,.82))}
-[data-theme=dark] .optin-box{background:linear-gradient(135deg,rgba(39,140,166,.22),rgba(22,40,50,.9))}
-@media(min-width:760px){.optin-box{grid-template-columns:1.05fr 1fr;padding:28px}}
-.optin-form{display:grid;gap:8px}
-.optin-form-row{display:grid;gap:8px}
-@media(min-width:540px){.optin-form-row{grid-template-columns:1fr 1.25fr auto}}
-.optin-form input{background:var(--solid);min-width:0}
-.optin-note{font-size:.79rem;color:var(--mut);margin-top:6px}
-
-.quiz-toolbar{padding:15px;display:grid;gap:12px;margin-bottom:14px;overflow:hidden;width:100%}
-.filter-row{display:grid;gap:12px;width:100%}
-@media(min-width:760px){.filter-row{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}}
-.pill-strip{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;width:100%;max-width:100%;padding:2px 0}
-.pill-strip::-webkit-scrollbar{display:none}
-.pill-btn{flex:0 0 auto;border:1px solid var(--border);background:var(--card-hi);color:var(--mut);padding:7px 12px;border-radius:99px;font:inherit;font-size:.81rem;font-weight:700;cursor:pointer;transition:all .22s var(--ease)}
-.pill-btn:hover{border-color:var(--pri);color:var(--ink)}
-.pill-btn.on{background:linear-gradient(135deg,var(--pri2),var(--pri));color:var(--btn);border-color:transparent;box-shadow:0 5px 12px -6px var(--pri)}
-.sort-wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;width:100%}
-@media(min-width:760px){.sort-wrap{width:auto}}
-.sort-wrap select{flex:1 1 150px;min-width:0;min-height:38px;padding:6px 10px;font-size:.84rem;border-radius:12px}
-
-.quiz-layout{display:grid;gap:16px;align-items:start;width:100%}
-@media(min-width:920px){.quiz-layout{grid-template-columns:1.35fr .9fr}}
-.box{padding:18px;width:100%;overflow:hidden}
-@media(min-width:600px){.box{padding:20px}}
-.pgb{height:8px;border-radius:99px;background:rgba(120,190,205,.2);overflow:hidden;margin:10px 0}
-.pgb i{display:block;height:100%;background:linear-gradient(90deg,var(--pri2),var(--pri));transition:width .4s var(--ease)}
-.opt{display:block;width:100%;min-height:46px;text-align:left;margin-top:9px;padding:11px 14px;border-radius:14px;border:1.5px solid var(--border);background:var(--card-hi);color:var(--ink);font:inherit;font-weight:600;font-size:.91rem;cursor:pointer;word-break:break-word;transition:border-color .2s ease,background .2s ease,transform .2s var(--ease)}
-.opt:hover{border-color:var(--pri);transform:translateX(2px)}
-.opt.ok{border-color:var(--ok);background:rgba(31,143,99,.18)}
-.opt.no{border-color:var(--bad);background:rgba(194,70,69,.18)}
-.explain-box{margin-top:12px;padding:12px 14px;border-radius:14px;background:rgba(52,180,204,.11);border:1px solid var(--border);font-size:.89rem}
-.q-dots{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
-.q-dot{width:31px;height:31px;border-radius:10px;border:1px solid var(--border);background:var(--card-hi);color:var(--mut);font-size:.77rem;font-weight:700;display:grid;place-items:center;cursor:pointer;transition:all .2s var(--ease)}
-.q-dot.cur{border-color:var(--pri);background:rgba(52,180,204,.18);color:var(--pri)}
-.q-dot.ok{background:var(--ok);color:#fff;border-color:transparent}
-.q-dot.no{background:var(--bad);color:#fff;border-color:transparent}
-
-.prof-hero{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px;border-radius:18px;background:rgba(52,180,204,.1);border:1px solid var(--border)}
-.prof-av{width:60px;height:60px;border-radius:18px;background:var(--solid);display:grid;place-items:center;border:2px solid var(--pri2);flex:0 0 auto}
-.prof-av svg{width:46px;height:46px}
-.prof-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:14px 0}
-.stat-pill{padding:13px;border-radius:16px;background:var(--card-hi);border:1px solid var(--border);min-width:0}
-.stat-pill small{display:block;color:var(--mut);font-size:.76rem;font-weight:600;margin-bottom:2px}
-.stat-pill strong{font-size:.96rem;word-break:break-word}
-.sched-list{display:grid;gap:10px;margin-top:10px}
-.sched-item{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 15px;border-radius:16px;background:var(--card-hi);border:1px solid var(--border)}
-
-.two{display:grid;gap:16px;align-items:start}
-@media(min-width:900px){.two{grid-template-columns:1fr 1.12fr}}
+header.top{position:sticky;top:max(8px,env(safe-area-inset-top));z-index:50;width:min(1100px,94%);margin:8px auto 0;border-radius:99px;padding:6px 8px 6px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.brand{display:flex;align-items:center;gap:8px;font:800 1.05rem "Plus Jakarta Sans",sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand svg{width:34px;height:34px;flex:none}.brand b{color:var(--pri)}
+.dnav{display:none;gap:2px}.dnav a{padding:8px 13px;border-radius:99px;color:var(--mut);font-weight:700;font-size:.86rem;text-decoration:none;transition:.2s var(--ease)}.dnav a.on{background:#fff;color:var(--pri);box-shadow:0 3px 10px -4px #0b7b9955}
+@media(min-width:920px){.dnav{display:flex}}
+.act{display:flex;gap:6px;align-items:center;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:10px 18px;border:0;border-radius:99px;font:700 .9rem inherit;font-family:inherit;cursor:pointer;color:#fff;background:linear-gradient(135deg,var(--pri2),var(--pri));text-decoration:none;white-space:nowrap;box-shadow:0 8px 18px -8px var(--pri);transition:transform .18s var(--ease),box-shadow .18s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.96)}
+.btn.o{background:#ffffffa0;color:var(--pri);border:1.5px solid var(--bd);box-shadow:none}.btn.g{background:var(--ok)}.btn.s{min-height:38px;padding:6px 14px;font-size:.82rem}.btn:disabled{opacity:.5}
+.hide-m{display:none}@media(min-width:640px){.hide-m{display:inline-flex}}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.page{display:none}.page.on{display:block;animation:pi .24s var(--ease)}@keyframes pi{from{opacity:0;transform:translateY(8px)}}
+.hero{display:grid;gap:10px;align-items:center;padding:28px 0 8px}@media(min-width:860px){.hero{grid-template-columns:1.1fr 1fr;padding:50px 0 20px}}
+.hero>*{min-width:0}.hero p{margin-top:14px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:99px;background:#ffffffb0;border:1px solid var(--bd);font-weight:700;font-size:.82rem;color:var(--pri);margin-bottom:14px;max-width:100%}
+.art{position:relative;width:min(340px,100%);height:330px;margin:0 auto}
+.art .m{position:absolute;left:50%;top:52%;width:170px;height:170px;margin:-85px 0 0 -85px;cursor:pointer;animation:fl 5s ease-in-out infinite}.art .m svg{width:100%;height:100%;display:block}
+.art.bo .m{animation:bo .45s var(--ease)}
+@keyframes fl{50%{transform:translateY(-7px)}}@keyframes bo{40%{transform:scale(1.12,.9) translateY(-6px)}70%{transform:scale(.95,1.06)}}
+.ring{position:absolute;left:50%;top:52%;border-radius:50%;border:2px dashed #3bb8d066;transform:translate(-50%,-50%);animation:sp 30s linear infinite;pointer-events:none}
+@keyframes sp{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.say{position:absolute;top:0;left:50%;transform:translateX(-50%);padding:6px 14px;font-size:.78rem;font-weight:700;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis;border-radius:99px;z-index:3}
+.bub{position:absolute;z-index:4;display:inline-flex;align-items:center;gap:5px;padding:7px 12px;border-radius:99px;font:700 .76rem inherit;font-family:inherit;color:var(--ink);cursor:pointer;background:#ffffffd0;border:1px solid var(--bd);box-shadow:var(--sh);transition:transform .18s var(--ease)}
+.bub:hover{transform:scale(1.06)}.bub:active{transform:scale(.94)}.bub i{width:7px;height:7px;border-radius:50%;background:var(--pri2)}
+.b1{top:19%;left:0}.b2{top:19%;right:0}.b3{bottom:2%;left:0}.b4{bottom:2%;right:0}.b2 i{background:var(--ok)}.b3 i{background:#f59e0b}
+.search{display:flex;gap:8px;padding:6px 6px 6px 16px;border-radius:99px}.search input{flex:1;min-width:0;border:0;background:transparent;font-size:16px;color:var(--ink)}.search input:focus{outline:0}
+.res{display:grid;gap:8px;margin-top:10px}.hit{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;padding:12px 16px;border-radius:18px;border:1px solid var(--bd);background:#ffffffc0;font:inherit;color:var(--ink);cursor:pointer;width:100%}
+.bento{display:grid;gap:14px;grid-template-columns:1fr 1fr}@media(min-width:860px){.bento{grid-template-columns:repeat(4,1fr)}}
+.hub{padding:18px;text-align:left;font:inherit;color:var(--ink);cursor:pointer;display:flex;flex-direction:column;gap:4px;transition:transform .2s var(--ease)}.hub:hover{transform:translateY(-3px)}.hub small{color:var(--mut)}
+.ic{font-size:1.5rem}
+.shelf{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;scrollbar-width:none}.shelf::-webkit-scrollbar{display:none}
+.shelf>*{flex:0 0 82%;scroll-snap-align:start;min-width:0}@media(min-width:600px){.shelf>*{flex-basis:calc(50% - 7px)}}
+@media(min-width:980px){.shelf{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible}.shelf>*{flex:none}.shelf.four{grid-template-columns:repeat(4,1fr)}}
+.card{padding:22px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}.card .btn{margin-top:auto}
+.vis{width:100%;aspect-ratio:16/9;border-radius:16px;background:linear-gradient(135deg,#3bb8d033,#fff);display:grid;place-items:center;font-size:2.6rem}
+.tag{display:inline-flex;align-items:center;font-size:.74rem;font-weight:800;padding:4px 11px;border-radius:99px;background:#3bb8d022;color:var(--pri)}
+.tag.ok{background:#1f8f6322;color:var(--ok)}.tag.warn{background:#b6731222;color:var(--warn)}.tag.bad{background:#c2464522;color:var(--bad)}
+.price{font-size:1.5rem;font-weight:800}.mut{color:var(--mut)}.stars{color:#e5a922;letter-spacing:2px}
+.lock{filter:blur(4px)}ul.ch{list-style:none;padding:0;display:grid;gap:6px;font-size:.9rem}
+.opt{display:block;width:100%;min-height:46px;text-align:left;margin-top:9px;padding:11px 14px;border-radius:16px;border:1.5px solid var(--bd);background:#ffffffc8;color:var(--ink);font:600 .92rem inherit;font-family:inherit;cursor:pointer;word-break:break-word;transition:.18s var(--ease)}
+.opt:active{transform:scale(.97)}.opt.ok{border-color:var(--ok);background:#1f8f6322}.opt.no{border-color:var(--bad);background:#c2464522}
+.pg{height:8px;border-radius:99px;background:#3bb8d033;overflow:hidden;margin:10px 0}.pg i{display:block;height:100%;background:linear-gradient(90deg,var(--pri2),var(--pri));transition:width .3s}
+.ex{margin-top:12px;padding:12px 14px;border-radius:16px;background:#3bb8d018;font-size:.9rem}
+.qt{padding:16px;display:grid;gap:12px;margin-bottom:16px;width:100%;overflow:hidden}
+.pills{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;max-width:100%;padding:2px 0}.pills::-webkit-scrollbar{display:none}
+.pill{flex:none;border:1px solid var(--bd);background:#ffffffb0;color:var(--mut);padding:7px 13px;border-radius:99px;font:700 .8rem inherit;font-family:inherit;cursor:pointer}.pill.on{background:linear-gradient(135deg,var(--pri2),var(--pri));color:#fff;border-color:transparent}
+.ql{display:grid;gap:16px;align-items:start}.ql>*{min-width:0}@media(min-width:920px){.ql{grid-template-columns:1.4fr .9fr}}
+.box{padding:20px;width:100%;overflow:hidden}
+.dots{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.dot{width:32px;height:32px;border-radius:11px;border:1px solid var(--bd);background:#fff;color:var(--mut);font:700 .78rem inherit;cursor:pointer}.dot.cur{border-color:var(--pri);color:var(--pri)}.dot.ok{background:var(--ok);color:#fff}.dot.no{background:var(--bad);color:#fff}
 label{display:block;font-weight:600;font-size:.83rem;margin:10px 0 4px;color:var(--mut)}
-input,select,textarea{width:100%;min-height:44px;padding:10px 13px;border-radius:13px;border:1.5px solid var(--border);background:var(--card-hi);color:var(--ink);font:inherit;font-size:16px;transition:border-color .2s ease,box-shadow .2s ease}
-input:focus,select:focus,textarea:focus{border-color:var(--pri);outline:none;box-shadow:0 0 0 3px rgba(52,180,204,.18)}
-.g2{display:grid;gap:0 14px}@media(min-width:620px){.g2{grid-template-columns:1fr 1fr}}
-
-.summary-card{padding:14px;border-radius:16px;background:rgba(52,180,204,.09);border:1px solid var(--border);margin:10px 0 12px;display:grid;gap:6px;font-size:.89rem}
-.sum-line{display:flex;justify-content:space-between;gap:10px;align-items:center}
-.sum-total{border-top:1px dashed var(--border);padding-top:8px;margin-top:4px;font-weight:800;font-size:1.04rem}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0 14px}
-.step{padding:8px 4px;border-radius:12px;text-align:center;font-size:.73rem;font-weight:700;background:rgba(120,190,205,.12);color:var(--mut);border:1px solid transparent;transition:all .28s var(--ease)}
-.step.on{background:rgba(52,180,204,.18);color:var(--pri);border-color:var(--pri2)}
-.step.done{background:rgba(31,143,99,.16);color:var(--ok)}
-.pay-box{padding:14px;border-radius:16px;background:var(--card-hi);border:1px solid var(--border);margin-top:10px}
-.qr-wrap{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
-.qr{width:148px;max-width:100%;border-radius:16px;background:#fff;padding:7px;border:2px solid var(--pri2)}
-.bank-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border-radius:12px;background:rgba(52,180,204,.09);margin-top:8px}
-.contact-strip{margin-top:16px;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
-
-.access-stage{display:flex;align-items:center;gap:14px;margin-top:14px;padding:12px 14px;border-radius:16px;background:rgba(120,190,205,.09);border:1px solid var(--border)}
-.lock-emblem{width:44px;height:44px;flex:0 0 auto}
-.lock-emblem .shackle{transition:transform .65s var(--ease);transform-box:fill-box;transform-origin:right bottom}
-.lock-emblem.open .shackle{transform:translateY(-6px) rotate(18deg)}
-.lock-emblem .body-rect{fill:var(--pri);transition:fill .35s ease}
-.lock-emblem.open .body-rect{fill:var(--ok)}
-
-dialog.sheet{border:1px solid var(--border);border-top-color:var(--line);border-radius:26px;padding:0;background:var(--solid);color:var(--ink);width:min(440px,92vw);max-height:88dvh;overflow:hidden;box-shadow:0 24px 60px -16px rgba(0,0,0,.42);margin:auto}
-dialog.sheet[open]{animation:sheetIn .3s var(--ease) both}
-@keyframes sheetIn{from{opacity:0;transform:translate3d(0,14px,0) scale(.98)}to{opacity:1;transform:translate3d(0,0,0) scale(1)}}
-dialog::backdrop{background:rgba(8,22,28,.5);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.sheet-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 20px;border-bottom:1px solid var(--border);background:var(--glass-bg);position:sticky;top:0;z-index:2}
-.sheet-body{padding:18px 20px 22px;overflow-y:auto;max-height:calc(88dvh - 68px)}
-
-footer{margin-top:24px;padding:24px 0 14px;text-align:center;color:var(--mut);font-size:.86rem}
-.foot-links{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:8px}
-.foot-links a{color:var(--pri);font-weight:700;text-decoration:none;padding:4px 6px}
-.foot-links a:hover{text-decoration:underline}
-
-#chatBtn{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:calc(82px + env(safe-area-inset-bottom));z-index:60;border-radius:99px;padding:8px 14px;min-height:40px;font-size:.84rem}
-#chat{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:calc(132px + env(safe-area-inset-bottom));width:min(360px,calc(100vw - 24px));z-index:62;overflow:hidden;animation:sheetIn .26s var(--ease) both}
-@media(min-width:920px){#chatBtn{bottom:18px;font-size:.9rem;padding:9px 15px}#chat{bottom:72px}}
-#chat header{position:static;border-radius:0;padding:11px 14px;display:flex;align-items:center;gap:8px;font-weight:700;border-bottom:1px solid var(--border)}
-#chat header svg{width:28px;height:28px}#chat header button{margin-left:auto}
-.msgs{height:240px;overflow-y:auto;padding:12px}
-.m{max-width:88%;padding:9px 13px;border-radius:16px;margin:7px 0;word-break:break-word;font-size:.88rem;line-height:1.45}
-.m small{display:block;opacity:.68;font-size:.68rem;margin-top:4px}
-.m.me{margin-left:auto;background:var(--pri);color:var(--btn)}.m.bo{background:rgba(120,190,205,.16)}
-.bot-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
-.bot-quick{display:flex;gap:6px;overflow-x:auto;padding:8px 10px 4px;border-top:1px solid var(--border);scrollbar-width:none}
-.bot-quick::-webkit-scrollbar{display:none}
-.bot-quick button{flex:0 0 auto;border:1px solid var(--border);background:var(--card-hi);color:var(--pri);padding:5px 11px;border-radius:99px;font:inherit;font-size:.76rem;font-weight:700;cursor:pointer}
-.bot-quick button:hover{border-color:var(--pri);background:rgba(52,180,204,.12)}
-.cf{display:flex;gap:8px;padding:8px 10px 10px}
-.cf input{flex:1;min-width:0;min-height:40px;font-size:15px}
-
-#toasts{position:fixed;top:calc(70px + env(safe-area-inset-top));right:12px;left:12px;z-index:95;display:grid;gap:8px;justify-items:end;pointer-events:none}
-.toast{padding:10px 16px;max-width:340px;font-weight:600;font-size:.87rem;animation:fadeSlide .28s var(--ease) both}
-
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+input,select,textarea{width:100%;min-height:44px;padding:10px 13px;border-radius:14px;border:1.5px solid var(--bd);background:#ffffffd8;color:var(--ink);font:16px inherit;font-family:inherit}
+input:focus,select:focus,textarea:focus{border-color:var(--pri);outline:0;box-shadow:0 0 0 3px #3bb8d030}
+.g2{display:grid;gap:0 14px}@media(min-width:620px){.g2{grid-template-columns:1fr 1fr}}.g2>*{min-width:0}
+.two{display:grid;gap:16px;align-items:start}.two>*{min-width:0}@media(min-width:900px){.two{grid-template-columns:1fr 1.1fr}}
+.sum{padding:14px;border-radius:18px;background:#3bb8d014;display:grid;gap:6px;font-size:.9rem;margin:10px 0}.sl{display:flex;justify-content:space-between;gap:10px}.tot{border-top:1px dashed var(--bd);padding-top:8px;font-weight:800}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0}.step{padding:8px 4px;border-radius:12px;text-align:center;font-size:.73rem;font-weight:700;background:#3bb8d018;color:var(--mut)}.step.on{background:#3bb8d033;color:var(--pri)}.step.done{background:#1f8f6322;color:var(--ok)}
+.seg{display:inline-flex;gap:4px;padding:4px;border-radius:99px;background:#3bb8d018;max-width:100%;overflow-x:auto;scrollbar-width:none}.seg button{flex:none;border:0;background:transparent;color:var(--mut);padding:7px 12px;border-radius:99px;font:700 .79rem inherit;font-family:inherit;cursor:pointer}.seg button.on{background:#fff;color:var(--pri)}
+.pay{padding:14px;border-radius:18px;background:#ffffffb0;border:1px solid var(--bd);margin-top:10px}.qr{width:150px;max-width:100%;border-radius:16px;background:#fff;padding:6px;border:2px solid var(--pri2)}
+.bk{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border-radius:14px;background:#3bb8d014;margin-top:8px}
+.pf{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px;border-radius:20px;background:#3bb8d018}.pf svg{width:56px;height:56px}
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:14px 0}.st{padding:13px;border-radius:16px;background:#ffffffb8;border:1px solid var(--bd);min-width:0}.st small{display:block;color:var(--mut);font-size:.76rem}.st strong{word-break:break-word}
+.si{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px;border-radius:18px;background:#ffffffb8;border:1px solid var(--bd);margin-top:10px}
+.opt-box{padding:24px;display:grid;gap:16px;align-items:center}@media(min-width:800px){.opt-box{grid-template-columns:1fr 1.1fr;padding:30px}}.opt-box>*{min-width:0}
+.nf{display:grid;gap:8px}@media(min-width:540px){.nf{grid-template-columns:1fr 1.3fr auto}}
+.dock{position:fixed;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));z-index:58;display:grid;grid-template-columns:repeat(5,1fr);gap:4px;padding:6px;border-radius:28px}
+.dock button{border:0;background:transparent;color:var(--mut);border-radius:20px;padding:6px 2px;font:700 .68rem inherit;font-family:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:1px;transition:.18s var(--ease)}.dock button span{font-size:1.15rem}.dock button.on{background:#3bb8d030;color:var(--pri)}.dock button:active{transform:scale(.92)}
+@media(min-width:920px){.dock{display:none}}
+footer{padding:26px 0 10px;text-align:center;color:var(--mut);font-size:.88rem}.fl{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:8px}.fl a{color:var(--pri);font-weight:700;text-decoration:none}
+#chatBtn{position:fixed;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:60;min-height:40px;padding:8px 14px}
+#chat{position:fixed;right:12px;bottom:calc(132px + env(safe-area-inset-bottom));width:min(360px,calc(100vw - 24px));z-index:62;overflow:hidden}
+@media(min-width:920px){#chatBtn{bottom:18px}#chat{bottom:72px}}
+.ch-h{display:flex;align-items:center;gap:8px;padding:10px 14px;font-weight:700;border-bottom:1px solid var(--bd)}.ch-h svg{width:28px;height:28px}.ch-h button{margin-left:auto}
+.msgs{height:240px;overflow-y:auto;padding:12px}.mg{max-width:88%;padding:9px 13px;border-radius:18px;margin:7px 0;font-size:.88rem;line-height:1.45;word-break:break-word}.mg small{display:block;opacity:.6;font-size:.68rem;margin-top:4px}.mg.me{margin-left:auto;background:var(--pri);color:#fff}.mg.bo{background:#3bb8d022}
+.ba{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.bq{display:flex;gap:6px;overflow-x:auto;padding:8px 10px 4px;scrollbar-width:none}.bq button{flex:none;border:1px solid var(--bd);background:#fff;color:var(--pri);padding:5px 11px;border-radius:99px;font:700 .76rem inherit;font-family:inherit;cursor:pointer}
+.cf{display:flex;gap:8px;padding:8px 10px 10px}.cf input{flex:1;min-width:0;min-height:40px}
+#toasts{position:fixed;top:calc(76px + env(safe-area-inset-top));left:12px;right:12px;z-index:95;display:grid;gap:8px;justify-items:end;pointer-events:none}.toast{padding:10px 16px;max-width:340px;font-weight:600;font-size:.87rem;border-radius:18px;animation:pi .24s var(--ease)}
+dialog{border:0;border-radius:28px;padding:0;width:min(440px,92vw);max-height:88dvh;background:#fff;color:var(--ink);margin:auto;box-shadow:0 24px 60px -16px #0006}dialog::backdrop{background:#0b2a3380;backdrop-filter:blur(8px)}.db{padding:20px;overflow-y:auto;max-height:88dvh}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="mon" viewBox="0 0 100 100">
-    <path d="M28 28 22 8l16 12zM72 28 78 8 62 20z" fill="#ffe3b3" stroke="#2a7c8c" stroke-width="3" stroke-linejoin="round"/>
-    <ellipse cx="50" cy="58" rx="36" ry="34" fill="#46c2d4" stroke="#2a7c8c" stroke-width="3"/>
-    <circle cx="34" cy="40" r="3" fill="#2a7c8c" opacity=".35"/>
-    <circle cx="67" cy="42" r="2.5" fill="#2a7c8c" opacity=".35"/>
-    <circle cx="38" cy="50" r="10" fill="#ffffff"/>
-    <circle cx="62" cy="50" r="10" fill="#ffffff"/>
-    <circle cx="40" cy="51.5" r="5.2" fill="#14303a"/>
-    <circle cx="60" cy="51.5" r="5.2" fill="#14303a"/>
-    <circle cx="41.8" cy="49.5" r="1.8" fill="#ffffff"/>
-    <circle cx="61.8" cy="49.5" r="1.8" fill="#ffffff"/>
-    <path d="M30 68q20 20 40 0z" fill="#14303a" stroke="#14303a" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M42 74l4-6 4 6z" fill="#ffffff"/>
-  </symbol>
-</svg>
-
 <div id="toasts" aria-live="polite"></div>
-
-<header class="glass frosted top">
-  <div class="w pg">
-    <a class="brand" href="#home" data-go="home" aria-label="Odyssey Learning Home">
-      <svg aria-hidden="true"><use href="#mon"/></svg>
-      <span>Odyssey <small>Learning</small></span>
-    </a>
-    <nav class="desk-nav" aria-label="Primary Navigation">
-      <a href="#home" data-go="home" class="on">Home</a>
-      <a href="#packages" data-go="packages">Packages &amp; Schedule</a>
-      <a href="#quizzes" data-go="quizzes">Quiz Bank</a>
-      <a href="#profile" data-go="profile">Student Profile</a>
-      <a href="#enroll" data-go="enroll">Enroll &amp; Contact</a>
-    </nav>
-    <div class="top-act">
-      <a class="btn soft sm desk-only" id="topWaBtn" target="_blank" rel="noopener" href="#">Free Consultation</a>
-      <button class="btn o sm" id="theme" type="button" aria-label="Toggle light and dark theme">☾ Dark</button>
-    </div>
-  </div>
+<header class="top glass">
+  <a class="brand" href="#home" data-go="home" aria-label="Odyssey Learning home"><span class="mon"></span><span>Odyssey <b>Learning</b></span></a>
+  <nav class="dnav" aria-label="Primary">
+    <a href="#home" data-go="home">Home</a><a href="#packages" data-go="packages">Packages &amp; Schedule</a><a href="#quizzes" data-go="quizzes">Quiz Bank</a><a href="#profile" data-go="profile">Student Profile</a><a href="#enroll" data-go="enroll">Enroll &amp; Contact</a>
+  </nav>
+  <div class="act"><a class="btn s hide-m" id="wa1" target="_blank" rel="noopener" href="#">Free Consultation</a><button class="btn o s" id="snd" type="button" aria-label="Toggle sound">🔊 On</button></div>
 </header>
 
 <main class="w">
-  <!-- VIEW 1: HOME -->
-  <section id="view-home" class="page-view active" aria-label="Home">
-    <div class="hero">
-      <div>
-        <div class="hero-brand-line">
-          <svg aria-hidden="true"><use href="#mon"/></svg>
-          <span>Odyssey Learning · <span class="dom">aufa60.github.io</span></span>
-        </div>
-        <h1>Structured online tutoring designed to help students thrive.</h1>
-        <p>Odyssey Learning offers online tutoring, weekly live Zoom classes, a sortable 18-question practice quiz bank, and guided chapter modules for high school and UTBK/SNBT students. Our goal is to make exam preparation clear, engaging, and easy to follow from any device.</p>
-        <div class="row">
-          <button class="btn" type="button" data-go="packages">Explore Packages</button>
-          <button class="btn o" type="button" data-go="quizzes">Try Free Quiz</button>
-          <a class="btn soft" id="heroWaBtn" target="_blank" rel="noopener" href="#">Free Consultation</a>
-        </div>
-      </div>
-
-      <div class="art" aria-label="Interactive Odyssey Mascot Hub">
-        <div class="mascot-say" id="mascotSay">Hi! Tap a bubble to explore</div>
-        <button type="button" class="orb-bubble b-tl" data-go="quizzes" data-say="Ready for 18 practice questions?"><span class="b-dot"></span>Quizzes <span class="b-arr">&rarr;</span></button>
-        <button type="button" class="orb-bubble b-tr" data-go="packages" data-say="Check our weekly live Zoom classes!"><span class="b-dot"></span>Live Zoom <span class="b-arr">&rarr;</span></button>
-        <button type="button" class="orb-bubble b-bl" data-go="profile" data-say="Preview your student profile card!"><span class="b-dot"></span>Profile <span class="b-arr">&rarr;</span></button>
-        <button type="button" class="orb-bubble b-br" data-chat data-say="Have a question? Ask me right here!"><span class="b-dot"></span>Ask Me! <span class="b-arr">&rarr;</span></button>
-
-        <svg class="mascot-svg" viewBox="0 0 240 240">
-          <circle cx="120" cy="120" r="98" fill="none" stroke="rgba(52,180,204,.28)" stroke-width="2" stroke-dasharray="10 8" class="orbit-cw"/>
-          <circle cx="120" cy="120" r="82" fill="none" stroke="rgba(10,125,156,.18)" stroke-width="1.5" stroke-dasharray="4 7" class="orbit-ccw"/>
-          <circle cx="120" cy="120" r="68" fill="rgba(70,194,212,.14)" stroke="rgba(52,180,204,.34)" stroke-width="2" class="halo-pulse"/>
-          <circle class="orb" cx="38" cy="64" r="7"/>
-          <circle class="orb" cx="204" cy="72" r="8.5" style="animation-delay:.8s"/>
-          <circle class="orb" cx="194" cy="184" r="6" style="animation-delay:1.6s"/>
-          <circle class="orb" cx="46" cy="176" r="5" style="animation-delay:2.3s"/>
-          <g class="mon-float" id="heroMascot" role="button" tabindex="0" aria-label="Tap Odyssey mascot">
-            <use href="#mon" x="44" y="40" width="152" height="152"/>
-          </g>
-        </svg>
-      </div>
+<section id="v-home" class="page on">
+  <div class="hero">
+    <div>
+      <div class="chip">🌐 <span class="dom">aufa60.github.io</span></div>
+      <h1>Study smarter, <span class="grad">feel confident</span> on exam day.</h1>
+      <p class="sub">Odyssey Learning is an online tutoring platform for high school and UTBK/SNBT students, with live Zoom classes, an 18-question practice quiz bank, and guided chapter modules you can follow from any device.</p>
+      <div class="row"><button class="btn" data-go="packages">Explore Packages</button><button class="btn o" data-go="quizzes">Try Free Quiz</button><a class="btn o" id="wa2" target="_blank" rel="noopener" href="#">Free Consultation</a></div>
     </div>
-
-    <div class="sec-block">
-      <form class="search glass" id="sForm" role="search">
-        <input id="q" type="search" placeholder="Search packages, live classes, quizzes, or modules…" aria-label="Search Odyssey Learning">
-        <button class="btn sm" type="submit">Search</button>
-      </form>
-      <p id="qinfo"></p>
-      <div class="search-res" id="sResults" hidden></div>
-      <p id="empty" hidden>No matching items found. Try keywords such as “Study Pass”, “Mathematics”, “UTBK”, or “Zoom”.</p>
+    <div class="art" id="art">
+      <div class="say glass" id="say">Hi! Tap a bubble to explore</div>
+      <div class="ring" style="width:300px;height:300px"></div><div class="ring" style="width:240px;height:240px;animation-direction:reverse"></div>
+      <div class="m" id="mascot" role="button" tabindex="0" aria-label="Tap the Odyssey mascot"><span class="mon"></span></div>
+      <button class="bub b1" data-go="quizzes" data-say="Ready for 18 practice questions?"><i></i>Quizzes</button>
+      <button class="bub b2" data-go="packages" data-say="Check our weekly live Zoom classes!"><i></i>Live Zoom</button>
+      <button class="bub b3" data-go="profile" data-say="Preview your student profile!"><i></i>Profile</button>
+      <button class="bub b4" data-chat data-say="Have a question? Ask me!"><i></i>Ask Me!</button>
     </div>
+  </div>
 
-    <div class="sec-block">
-      <div class="sec-head">
-        <div>
-          <h2>Explore your learning workspace</h2>
-          <p class="sub">Swipe horizontally on mobile or select any card to move smoothly between pages.</p>
-        </div>
-      </div>
-      <div class="hub-grid">
-        <button type="button" class="glass hub-card" data-go="packages">
-          <span class="hub-ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg></span>
-          <strong>Packages &amp; Schedule</strong>
-          <small style="color:var(--mut)">Compare study passes and weekly live Zoom sessions.</small>
-        </button>
-        <button type="button" class="glass hub-card" data-go="quizzes">
-          <span class="hub-ic"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
-          <strong>Sortable Quiz Bank</strong>
-          <small style="color:var(--mut)">18 curated questions across 5 subjects plus chapter modules.</small>
-        </button>
-        <button type="button" class="glass hub-card" data-go="profile">
-          <span class="hub-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></span>
-          <strong>Student Profile</strong>
-          <small style="color:var(--mut)">Preview your student card and personal class schedule.</small>
-        </button>
-        <button type="button" class="glass hub-card" data-go="enroll">
-          <span class="hub-ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20"/></svg></span>
-          <strong>Enroll &amp; Contact</strong>
-          <small style="color:var(--mut)">Register, pay via QRIS, or reach us by WhatsApp &amp; Email.</small>
-        </button>
-      </div>
+  <div class="sec">
+    <form class="search glass" id="sForm" role="search"><input id="q" type="search" placeholder="Search packages, classes, quizzes, modules…" aria-label="Search"><button class="btn s" type="submit">Search</button></form>
+    <p class="sub" id="qinfo" style="margin:8px 6px 0"></p><div class="res" id="sRes"></div>
+  </div>
+
+  <div class="sec"><div class="sh"><div><h2>Your learning workspace</h2><p class="sub">Everything you need, one tap away.</p></div></div>
+    <div class="bento">
+      <button class="glass hub" data-go="packages"><span class="ic">📅</span><strong>Packages &amp; Schedule</strong><small>Compare plans and weekly live classes.</small></button>
+      <button class="glass hub" data-go="quizzes"><span class="ic">✅</span><strong>Quiz Bank</strong><small>18 questions, 5 subjects, 2 chapter modules.</small></button>
+      <button class="glass hub" data-go="profile"><span class="ic">🙂</span><strong>Student Profile</strong><small>Your card, scores and class schedule.</small></button>
+      <button class="glass hub" data-go="enroll"><span class="ic">💳</span><strong>Enroll &amp; Contact</strong><small>Register, pay by QRIS, or message us.</small></button>
     </div>
+  </div>
 
-    <div class="sec-block">
-      <div class="sec-head">
-        <div>
-          <h2>Inside Odyssey Learning</h2>
-          <p class="sub">Preview our live classroom experience, practice quiz studio, and structured chapter modules before enrolling.</p>
-        </div>
-      </div>
-      <div class="shelf">
-        <article class="glass preview-card">
-          <div class="preview-art" aria-hidden="true">
-            <svg viewBox="0 0 260 150">
-              <rect x="14" y="14" width="232" height="122" rx="16" fill="var(--solid)" stroke="var(--border)" stroke-width="2"/>
-              <rect x="28" y="28" width="136" height="72" rx="10" fill="rgba(52,180,204,.18)"/>
-              <circle cx="96" cy="58" r="16" fill="#0a7d9c"/>
-              <path d="M74 88c5-11 39-11 44 0" fill="#32b2ca"/>
-              <rect x="174" y="28" width="58" height="32" rx="8" fill="rgba(31,143,99,.18)"/>
-              <rect x="174" y="68" width="58" height="32" rx="8" fill="rgba(245,158,11,.2)"/>
-              <rect x="28" y="110" width="90" height="12" rx="6" fill="rgba(10,125,156,.25)"/>
-              <circle cx="222" cy="116" r="6" fill="#1f8f63"/>
-            </svg>
-          </div>
-          <div class="preview-body">
-            <span class="tag">Live Classes</span>
-            <h3>Interactive Weekly Zoom Sessions</h3>
-            <p class="sub" style="margin-bottom:8px;font-size:.86rem">Small-group sessions in Mathematics, Science, English, and UTBK Reasoning with live Q&amp;A.</p>
-            <button type="button" class="btn o sm" data-go="packages">See Live Schedule</button>
-          </div>
-        </article>
-        <article class="glass preview-card">
-          <div class="preview-art" aria-hidden="true">
-            <svg viewBox="0 0 260 150">
-              <rect x="14" y="14" width="232" height="122" rx="16" fill="var(--solid)" stroke="var(--border)" stroke-width="2"/>
-              <rect x="30" y="30" width="200" height="10" rx="5" fill="rgba(52,180,204,.22)"/>
-              <rect x="30" y="30" width="142" height="10" rx="5" fill="#0a7d9c"/>
-              <rect x="30" y="52" width="200" height="20" rx="8" fill="rgba(31,143,99,.18)" stroke="#1f8f63" stroke-width="1.5"/>
-              <rect x="30" y="80" width="200" height="18" rx="8" fill="rgba(120,190,205,.14)"/>
-              <rect x="30" y="106" width="128" height="16" rx="8" fill="rgba(52,180,204,.2)"/>
-            </svg>
-          </div>
-          <div class="preview-body">
-            <span class="tag ok">18+ Practice Questions</span>
-            <h3>Sortable Quiz Bank &amp; Explanations</h3>
-            <p class="sub" style="margin-bottom:8px;font-size:.86rem">Filter by subject and difficulty (Easy, Medium, Hard) with instant explanations after every answer.</p>
-            <button type="button" class="btn o sm" data-go="quizzes">Try Practice Quiz</button>
-          </div>
-        </article>
-        <article class="glass preview-card">
-          <div class="preview-art" aria-hidden="true">
-            <svg viewBox="0 0 260 150">
-              <rect x="14" y="14" width="232" height="122" rx="16" fill="var(--solid)" stroke="var(--border)" stroke-width="2"/>
-              <circle cx="56" cy="56" r="20" fill="rgba(52,180,204,.22)"/>
-              <use href="#mon" x="38" y="38" width="36" height="36"/>
-              <rect x="88" y="42" width="120" height="12" rx="6" fill="#0a7d9c"/>
-              <rect x="88" y="60" width="84" height="9" rx="4.5" fill="rgba(120,190,205,.35)"/>
-              <rect x="34" y="92" width="90" height="28" rx="10" fill="rgba(31,143,99,.16)"/>
-              <rect x="134" y="92" width="92" height="28" rx="10" fill="rgba(245,158,11,.18)"/>
-            </svg>
-          </div>
-          <div class="preview-body">
-            <span class="tag warn">Personal Dashboard</span>
-            <h3>Student Profile &amp; Study Schedule</h3>
-            <p class="sub" style="margin-bottom:8px;font-size:.86rem">Keep track of your selected package, quiz scores, and upcoming weekly classes in one clean view.</p>
-            <button type="button" class="btn o sm" data-go="profile">Preview Profile</button>
-          </div>
-        </article>
-      </div>
+  <div class="sec"><div class="sh"><div><h2>Inside Odyssey Learning</h2><p class="sub">A quick look at classes, quizzes and your dashboard.</p></div></div>
+    <div class="shelf">
+      <article class="glass card"><div class="vis">🎥</div><span class="tag">Live Classes</span><h3>Weekly Zoom sessions</h3><p class="sub">Small groups in Math, Science, English and UTBK Reasoning with live Q&amp;A.</p><button class="btn o s" data-go="packages">See live schedule</button></article>
+      <article class="glass card"><div class="vis">🧠</div><span class="tag ok">Quiz Studio</span><h3>Sortable quiz bank</h3><p class="sub">Filter by subject and difficulty, with a clear explanation after every answer.</p><button class="btn o s" data-go="quizzes">Try a practice quiz</button></article>
+      <article class="glass card"><div class="vis">📊</div><span class="tag warn">Dashboard</span><h3>Student profile</h3><p class="sub">Track your package, quiz score and upcoming classes in one clean view.</p><button class="btn o s" data-go="profile">Preview profile</button></article>
     </div>
+  </div>
 
-    <div class="sec-block">
-      <div class="sec-head">
-        <div>
-          <h2>Student stories &amp; reviews</h2>
-          <p class="sub">Swipe horizontally to read real feedback from Odyssey Learning students.</p>
-        </div>
-        <button class="btn o sm" id="openTestiBtn" type="button">+ Write a Review</button>
-      </div>
-      <div class="shelf" id="testiList"></div>
+  <div class="sec"><div class="sh"><div><h2>Student stories &amp; reviews</h2><p class="sub">Swipe to read feedback from our students.</p></div><button class="btn o s" id="openT" type="button">+ Write a Review</button></div><div class="shelf" id="testi"></div></div>
+
+  <div class="sec"><div class="glass opt-box">
+    <div><span class="tag" style="margin-bottom:8px">Newsletter · Subscriber Opt-In</span><h2>Not ready to enroll yet?</h2><p class="sub" style="margin-top:6px">Leave your email for free UTBK practice sets, weekly study tips and class promos.</p></div>
+    <div><form class="nf" id="subForm" novalidate><input id="sn" placeholder="Name (optional)" aria-label="Your name" autocomplete="name"><input id="se" type="email" required placeholder="Your email" aria-label="Email" autocomplete="email"><button class="btn" id="subBtn" type="submit">Subscribe</button></form>
+    <p class="sub" style="font-size:.8rem;margin-top:6px">No spam. Unsubscribe anytime.</p><p class="tag ok" id="subOk" hidden style="margin-top:8px"></p></div>
+  </div></div>
+</section>
+
+<section id="v-packages" class="page">
+  <div class="sec"><div class="sh"><div><h2>Study packages</h2><p class="sub">Pick a plan and we will pre-fill your enrollment.</p></div><button class="btn o s" data-go="enroll">Go to checkout</button></div><div class="shelf" id="packs"></div></div>
+  <div class="sec"><div class="sh"><div><h2>Weekly live class schedule</h2><p class="sub">Interactive Zoom sessions with our tutors (WITA).</p></div><button class="btn o s" data-go="profile">My schedule</button></div><div class="shelf four" id="sched"></div></div>
+</section>
+
+<section id="v-quizzes" class="page">
+  <div class="sec"><div class="sh"><div><h2>Practice quiz bank</h2><p class="sub">Filter by subject and level, or reorder to fit your goal.</p></div><span class="tag ok" id="qBadge"></span></div>
+    <div class="glass qt">
+      <div><small class="mut"><b>Subject</b></small><div class="pills" id="cF"></div></div>
+      <div><small class="mut"><b>Difficulty</b></small><div class="pills" id="lF"></div></div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><label for="qSort" style="margin:0">Sort:</label><select id="qSort" style="flex:1 1 150px;min-height:38px"><option value="default">Default order</option><option value="random">Shuffle</option><option value="subject">Subject (A–Z)</option><option value="eh">Easy to Hard</option><option value="he">Hard to Easy</option></select><button class="btn o s" id="qReset" type="button">Reset</button></div>
     </div>
-
-    <div class="sec-block">
-      <div class="glass frosted optin-box" aria-label="Newsletter Subscriber Opt-In">
-        <div>
-          <span class="tag" style="margin-bottom:8px">Newsletter · Subscriber Opt-In</span>
-          <h2>Not ready to enroll today? Stay in the loop.</h2>
-          <p class="sub" style="margin-bottom:0">Leave your email to receive free UTBK practice sets, weekly study tips, and class promo alerts whenever you are ready.</p>
-        </div>
-        <div>
-          <form class="optin-form" id="subForm" novalidate>
-            <div class="optin-form-row">
-              <input id="sn" name="nama" type="text" autocomplete="name" placeholder="Your name (optional)" aria-label="Your name">
-              <input id="se" name="email" type="email" required autocomplete="email" placeholder="Enter your email…" aria-label="Email address for newsletter">
-              <button class="btn" id="subBtn" type="submit">Subscribe</button>
-            </div>
-          </form>
-          <p class="optin-note">Instant confirmation. No spam, unsubscribe anytime.</p>
-          <p id="subOk" class="tag ok" hidden style="margin-top:10px"></p>
-        </div>
-      </div>
+    <div class="ql"><article class="glass box" id="quiz"></article>
+      <aside class="glass box"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><h3 style="margin:0">Question map</h3><span class="tag" id="qScore"></span></div><p class="sub" id="qSum" style="font-size:.84rem;margin:6px 0"></p><div class="dots" id="dots"></div><div class="row"><button class="btn o s" data-go="profile">Score in profile</button><button class="btn o s" data-chat>Ask assistant</button></div></aside>
     </div>
-  </section>
+  </div>
+  <div class="sec"><div class="sh"><div><h2>Chapter study modules</h2><p class="sub">Chapter 1 is free. Chapter 2 unlocks when your status is <span class="tag" id="stat">Not Enrolled</span></p></div></div><div class="shelf" id="mods"></div></div>
+</section>
 
-  <!-- VIEW 2: PACKAGES & SCHEDULE -->
-  <section id="view-packages" class="page-view" aria-label="Study Packages and Live Class Schedule">
-    <div class="sec-block">
-      <div class="sec-head">
-        <div>
-          <h2>Study packages &amp; pricing</h2>
-          <p class="sub">Swipe on mobile to compare plans. Select any package to pre-fill your enrollment form.</p>
-        </div>
-        <button class="btn soft sm" type="button" data-go="enroll">Go to Checkout &rarr;</button>
-      </div>
-      <div class="shelf" id="packs"></div>
+<section id="v-profile" class="page"><div class="sec"><div class="sh"><div><h2>Student profile &amp; schedule</h2><p class="sub" id="pHint"></p></div><button class="btn s" data-go="enroll" id="pCta">Enroll with my details</button></div><div class="glass box" id="pBody"></div></div></section>
+
+<section id="v-enroll" class="page"><div class="sec">
+  <div class="sh"><div><h2>Enroll, checkout &amp; contact</h2><p class="sub">Register, review your order, then confirm on WhatsApp or by email.</p></div>
+  <div class="seg" id="pvSeg"><button class="on" data-pv="real">Live status</button><button data-pv="waiting_payment">Preview payment</button><button data-pv="waiting_verification">Preview pending</button><button data-pv="active">Preview active</button></div></div>
+  <div class="two">
+    <form class="glass box" id="regForm" novalidate><h3>1. Student registration</h3><p class="sub">Your details personalize your profile and notify our team.</p>
+      <div class="g2"><div><label for="rn">Full name</label><input name="nama" id="rn" required autocomplete="name" placeholder="e.g., Nadia Putri"></div><div><label for="rw">WhatsApp number</label><input name="wa" id="rw" type="tel" inputmode="tel" required placeholder="6281234567890"></div></div>
+      <div class="g2"><div><label for="rs">School</label><input name="sekolah" id="rs" required placeholder="e.g., SMAN 1 Balikpapan"></div><div><label for="rk">Grade</label><select name="kelas" id="rk"><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option><option>UTBK / SNBT</option></select></div></div>
+      <label for="regPack">Study package</label><select name="paket" id="regPack"></select>
+      <label for="rNote">Learning goal (optional)</label><textarea name="brief" id="rNote" rows="2" maxlength="300" placeholder="e.g., UTBK Math and English Reading"></textarea>
+      <div class="row"><button class="btn" id="regBtn" type="submit">Register &amp; continue</button><button class="btn o" type="button" data-go="profile">Open profile</button></div></form>
+    <div class="glass box" id="checkout"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><h3>2. Order summary</h3><span class="tag" id="mode">Live status</span></div>
+      <div class="steps"><div class="step" id="s1">1. Register</div><div class="step" id="s2">2. Payment</div><div class="step" id="s3">3. Unlocked</div></div>
+      <div class="sum"><div class="sl"><span>Order</span><strong id="oId">#ODY-2609</strong></div><div class="sl"><span>Student</span><strong id="oStu">Not registered yet</strong></div><div class="sl"><span>Package</span><strong id="oPack"></strong></div><div class="sl"><span>Platform fee</span><strong style="color:var(--ok)">Free</strong></div><div class="sl tot"><span>Amount due</span><span class="price" id="oAmt"></span></div></div>
+      <div id="cNone"><p class="sub">Complete the form to get payment details, or preview the QRIS flow.</p><div class="row" style="margin-top:8px"><button class="btn o s" id="tryPay" type="button">Preview payment</button></div></div>
+      <div id="cPay" hidden>
+        <div class="seg" id="pmSeg"><button class="on" data-pm="qris">QRIS</button><button data-pm="bank">Bank / E-wallet</button></div>
+        <div class="pay" id="pQ"><div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><img class="qr" alt="Odyssey Learning QRIS code" src="qris-odyssey.jpg" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 220 220%22%3E%3Crect width=%22220%22 height=%22220%22 fill=%22%23fff%22/%3E%3Crect x=%2238%22 y=%2238%22 width=%2242%22 height=%2242%22 rx=%226%22 fill=%22%23102a33%22/%3E%3Crect x=%22140%22 y=%2238%22 width=%2242%22 height=%2242%22 rx=%226%22 fill=%22%23102a33%22/%3E%3Crect x=%2238%22 y=%22140%22 width=%2242%22 height=%2242%22 rx=%226%22 fill=%22%23102a33%22/%3E%3Ctext x=%22110%22 y=%22120%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-weight=%22bold%22 font-size=%2215%22 fill=%22%23102a33%22%3EQRIS ODYSSEY%3C/text%3E%3C/svg%3E'"><div style="flex:1;min-width:150px"><strong>Scan to pay</strong><p class="sub" style="font-size:.84rem">Works with GoPay, OVO, DANA, ShopeePay and mobile banking. Transfer the exact amount.</p></div></div></div>
+        <div class="pay" id="pB" hidden><strong>Manual transfer</strong><div class="bk"><div><small class="mut" style="display:block">BCA · Odyssey Learning Education</small><strong>7820 4419 88</strong></div><button class="btn o s" data-copy="7820441988" type="button">Copy</button></div><div class="bk"><div><small class="mut" style="display:block">DANA / GoPay</small><strong>0813 5276 3395</strong></div><button class="btn o s" data-copy="081352763395" type="button">Copy</button></div></div>
+        <div class="g2"><div><label for="sender">Sender name</label><input id="sender" maxlength="80" placeholder="Name on your receipt"></div><div><label for="payVia">Channel</label><select id="payVia"><option>QRIS</option><option>BCA Transfer</option><option>DANA / GoPay / OVO</option><option>Other Bank</option></select></div></div>
+        <label for="payNote">Reference note (optional)</label><input id="payNote" maxlength="100" placeholder="e.g., Ref #9941, paid 12:15 WITA">
+        <div class="row"><button class="btn g" id="sendBtn" type="button">I have paid — submit for verification</button></div></div>
+      <div id="cWait" hidden><span class="tag warn">Pending verification</span><p style="margin:8px 0">Thank you! Attach your receipt on WhatsApp or email for faster activation.</p><p class="sub" id="proof"></p><div class="row"><a class="btn g" id="waLink" target="_blank" rel="noopener" href="#">Send receipt on WhatsApp</a><a class="btn o" id="mailLink" href="#">Open email draft</a></div></div>
+      <div id="cDone" hidden><span class="tag ok">Active &amp; verified</span><p style="margin:8px 0">Chapter 2 modules and Zoom links are now unlocked.</p><div class="row"><button class="btn" data-go="profile">Open profile</button><button class="btn o" data-go="quizzes">Chapter 2 modules</button></div></div>
+      <p class="sub" id="lockT" style="margin-top:14px;font-size:.84rem"></p>
     </div>
-    <div class="sec-block">
-      <div class="sec-head">
-        <div>
-          <h2>Weekly live class schedule</h2>
-          <p class="sub">Interactive Zoom sessions led by our subject tutors (all times in WITA).</p>
-        </div>
-        <button class="btn o sm" type="button" data-go="profile">View Personal Schedule</button>
-      </div>
-      <div class="shelf" id="sched"></div>
-    </div>
-  </section>
-
-  <!-- VIEW 3: QUIZ BANK & MODULES -->
-  <section id="view-quizzes" class="page-view" aria-label="Quiz Bank and Study Modules">
-    <div class="sec-block">
-      <div class="sec-head">
-        <div>
-          <h2>Practice quiz bank</h2>
-          <p class="sub">Filter by subject and difficulty level, or reorder questions to match your study goal.</p>
-        </div>
-        <span class="tag ok" id="quizCountBadge">18 Questions Active</span>
-      </div>
-
-      <div class="glass quiz-toolbar">
-        <div>
-          <small style="color:var(--mut);font-weight:700;display:block;margin-bottom:6px">Subject / Category</small>
-          <div class="pill-strip" id="catFilters" role="tablist" aria-label="Filter by subject"></div>
-        </div>
-        <div class="filter-row">
-          <div>
-            <small style="color:var(--mut);font-weight:700;display:block;margin-bottom:6px">Difficulty Level</small>
-            <div class="pill-strip" id="lvlFilters" role="tablist" aria-label="Filter by difficulty"></div>
-          </div>
-          <div class="sort-wrap">
-            <label for="qSort" style="margin:0;white-space:nowrap">Sort Order:</label>
-            <select id="qSort" aria-label="Sort quiz questions">
-              <option value="default">Default Order</option>
-              <option value="random">Shuffle / Random</option>
-              <option value="subject">By Subject (A–Z)</option>
-              <option value="easy_hard">Difficulty: Easy to Hard</option>
-              <option value="hard_easy">Difficulty: Hard to Easy</option>
-            </select>
-            <button type="button" class="btn o sm" id="qResetBtn">Reset</button>
-          </div>
-        </div>
-      </div>
-
-      <div class="quiz-layout">
-        <article class="glass box" id="quizCard"><div id="quiz"></div></article>
-        <aside class="glass box">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
-            <h3 style="margin:0">Progress &amp; Question Map</h3>
-            <span class="tag" id="quizScorePill">Score 0 / 18</span>
-          </div>
-          <p class="sub" id="quizFilterSummary" style="margin:6px 0 10px;font-size:.84rem"></p>
-          <div class="q-dots" id="quizDots"></div>
-          <div class="row" style="margin-top:14px">
-            <button type="button" class="btn soft sm" data-go="profile">View Score in Profile</button>
-            <button type="button" class="btn o sm" data-chat>Ask Assistant</button>
-          </div>
-        </aside>
-      </div>
-    </div>
-
-    <div class="sec-block">
-      <div class="sec-head">
-        <div>
-          <h2>Chapter study modules</h2>
-          <p class="sub">Chapter 1 is open for preview. Chapter 2 unlocks automatically once your account status is <span class="tag" id="stat">Not Enrolled</span></p>
-        </div>
-      </div>
-      <div class="shelf" id="mods"></div>
-    </div>
-  </section>
-
-  <!-- VIEW 4: STUDENT PROFILE & PERSONAL SCHEDULE -->
-  <section id="view-profile" class="page-view" aria-label="Student Profile and Personal Schedule">
-    <div class="sec-block">
-      <div class="sec-head">
-        <div>
-          <h2>Student profile &amp; personal schedule</h2>
-          <p class="sub" id="profHint">Previewing ready-to-view sample data. Register at any time to personalize this dashboard with your own details.</p>
-        </div>
-        <button class="btn sm" type="button" data-go="enroll" id="profTopCta">Enroll with My Details</button>
-      </div>
-      <div class="glass box" id="profilePageBody"></div>
-    </div>
-  </section>
-
-  <!-- VIEW 5: ENROLLMENT, CHECKOUT & CONTACT -->
-  <section id="view-enroll" class="page-view" aria-label="Enrollment, Checkout and Contact">
-    <div class="sec-block">
-      <div class="sec-head">
-        <div>
-          <h2>Enroll, checkout &amp; contact</h2>
-          <p class="sub">Complete registration, review your order summary, then confirm directly via WhatsApp or Email notification.</p>
-        </div>
-        <div class="seg" id="coPreviewSeg" role="tablist" aria-label="Checkout view preview">
-          <button type="button" class="on" data-co-mode="real">Live Status</button>
-          <button type="button" data-co-mode="waiting_payment">Preview Payment</button>
-          <button type="button" data-co-mode="waiting_verification">Preview Pending</button>
-          <button type="button" data-co-mode="active">Preview Active</button>
-        </div>
-      </div>
-
-      <div class="two">
-        <form class="glass box" id="regForm" novalidate>
-          <h3>1. Student registration</h3>
-          <p class="sub" style="margin-bottom:8px">Fill in your details to personalize your profile and notify our team automatically.</p>
-          <div class="g2">
-            <div><label for="rn">Full name</label><input name="nama" id="rn" required autocomplete="name" placeholder="e.g., Nadia Putri"></div>
-            <div><label for="rw">WhatsApp number</label><input name="wa" id="rw" type="tel" inputmode="tel" required placeholder="6281234567890"></div>
-          </div>
-          <div class="g2">
-            <div><label for="rs">School</label><input name="sekolah" id="rs" required placeholder="e.g., SMAN 1 Balikpapan"></div>
-            <div>
-              <label for="rk">Grade / Class</label>
-              <select name="kelas" id="rk">
-                <option>Grade 10</option><option>Grade 11</option><option>Grade 12</option><option>UTBK / SNBT</option>
-              </select>
-            </div>
-          </div>
-          <label for="regPack">Selected study package</label>
-          <select name="paket" id="regPack"></select>
-          <label for="rNote">Learning goal / brief note (optional)</label>
-          <textarea name="brief" id="rNote" rows="2" maxlength="300" placeholder="e.g., Focusing on UTBK Mathematics &amp; English Reading"></textarea>
-          <div class="row">
-            <button class="btn" id="regBtn" type="submit">Register &amp; Continue</button>
-            <button class="btn soft" type="button" data-go="profile">Open Profile</button>
-          </div>
-        </form>
-
-        <div class="glass box" id="checkout">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
-            <h3>2. Order summary &amp; checkout</h3>
-            <span class="tag" id="coModeBadge">Live Status</span>
-          </div>
-          <div class="steps" aria-label="Checkout progress">
-            <div class="step" id="st1">1. Registration</div>
-            <div class="step" id="st2">2. Payment</div>
-            <div class="step" id="st3">3. Unlocked</div>
-          </div>
-          <div class="summary-card">
-            <div class="sum-line"><span>Order Reference</span><strong id="coOrderId">#ODY-2609</strong></div>
-            <div class="sum-line"><span>Student</span><strong id="coStudent">Not registered yet</strong></div>
-            <div class="sum-line"><span>Package</span><strong id="coPack">Study Pass · 30 Days</strong></div>
-            <div class="sum-line"><span>Platform Fee</span><strong style="color:var(--ok)">Free (Rp 0)</strong></div>
-            <div class="sum-line sum-total"><span>Amount Due</span><span id="coAmt" class="price">Rp 75.000</span></div>
-          </div>
-
-          <div id="coNone" class="fade-in">
-            <p class="sub" style="margin-bottom:10px">Complete the registration form on the left to generate your payment details, or select <strong>Preview Payment</strong> above to inspect the QRIS flow.</p>
-            <div class="row" style="margin-top:8px">
-              <button class="btn o sm" type="button" id="tryPreviewPay">Preview Payment Screen</button>
-            </div>
-          </div>
-
-          <div id="coPay" class="fade-in" hidden>
-            <div class="seg" id="payMethodSeg" role="tablist" aria-label="Payment method">
-              <button type="button" class="on" data-pay="qris">QRIS Instant</button>
-              <button type="button" data-pay="bank">Bank Transfer / E-Wallet</button>
-            </div>
-            <div id="payQris" class="pay-box">
-              <div class="qr-wrap">
-                <img class="qr" alt="Odyssey Learning QRIS payment code" src="qris-odyssey.jpg" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 220 220%22%3E%3Crect width=%22220%22 height=%22220%22 fill=%22%23ffffff%22/%3E%3Crect x=%2214%22 y=%2214%22 width=%22192%22 height=%22192%22 rx=%2216%22 fill=%22none%22 stroke=%22%230a7d9c%22 stroke-width=%224%22 stroke-dasharray=%228 6%22/%3E%3Crect x=%2238%22 y=%2238%22 width=%2242%22 height=%2242%22 rx=%226%22 fill=%22%23102a33%22/%3E%3Crect x=%2246%22 y=%2246%22 width=%2226%22 height=%2226%22 rx=%223%22 fill=%22%23fff%22/%3E%3Crect x=%2253%22 y=%2253%22 width=%2212%22 height=%2212%22 fill=%22%230a7d9c%22/%3E%3Crect x=%22140%22 y=%2238%22 width=%2242%22 height=%2242%22 rx=%226%22 fill=%22%23102a33%22/%3E%3Crect x=%22148%22 y=%2246%22 width=%2226%22 height=%2226%22 rx=%223%22 fill=%22%23fff%22/%3E%3Crect x=%22155%22 y=%2253%22 width=%2212%22 height=%2212%22 fill=%22%230a7d9c%22/%3E%3Crect x=%2238%22 y=%22140%22 width=%2242%22 height=%2242%22 rx=%226%22 fill=%22%23102a33%22/%3E%3Crect x=%2246%22 y=%22148%22 width=%2226%22 height=%2226%22 rx=%223%22 fill=%22%23fff%22/%3E%3Crect x=%2253%22 y=%22155%22 width=%2212%22 height=%2212%22 fill=%22%230a7d9c%22/%3E%3Ctext x=%22110%22 y=%22114%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-weight=%22bold%22 font-size=%2215%22 fill=%22%23102a33%22%3EQRIS ODYSSEY%3C/text%3E%3Ctext x=%22110%22 y=%22132%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-size=%2210%22 fill=%22%234d6b76%22%3EGoPay · OVO · DANA · Mobile Banking%3C/text%3E%3C/svg%3E'">
-                <div style="flex:1;min-width:160px">
-                  <strong>Scan Odyssey Learning QRIS</strong>
-                  <p class="sub" style="margin:4px 0 0;font-size:.84rem">Supported across GoPay, OVO, DANA, ShopeePay, and mobile banking apps. Transfer the exact amount shown above.</p>
-                </div>
-              </div>
-            </div>
-            <div id="payBank" class="pay-box" hidden>
-              <strong>Manual Transfer (Verified Within 5–10 Minutes)</strong>
-              <div class="bank-row">
-                <div><small style="color:var(--mut);display:block">BCA · Odyssey Learning Education</small><strong>7820 4419 88</strong></div>
-                <button type="button" class="btn o sm" data-copy="7820441988">Copy</button>
-              </div>
-              <div class="bank-row">
-                <div><small style="color:var(--mut);display:block">DANA / GoPay Official</small><strong>0813 5276 3395</strong></div>
-                <button type="button" class="btn o sm" data-copy="081352763395">Copy</button>
-              </div>
-            </div>
-            <div class="g2" style="margin-top:6px">
-              <div><label for="sender">Sender name</label><input id="sender" maxlength="80" placeholder="Account holder name on receipt"></div>
-              <div>
-                <label for="payVia">Payment channel</label>
-                <select id="payVia"><option>QRIS</option><option>BCA Transfer</option><option>DANA / GoPay / OVO</option><option>Other Bank</option></select>
-              </div>
-            </div>
-            <label for="payNote">Transfer note or last 4 reference digits (optional)</label>
-            <input id="payNote" maxlength="100" placeholder="e.g., Ref #9941 — transferred at 12:15 WITA">
-            <div class="row"><button class="btn g" id="sendBtn" type="button">I Have Transferred — Submit for Verification</button></div>
-          </div>
-
-          <div id="coWait" class="fade-in" hidden>
-            <span class="tag warn">Pending Verification</span>
-            <p style="margin:8px 0;font-size:.91rem">Thank you! Your details have been sent. You can also attach your transfer receipt via WhatsApp or Email Draft for faster activation.</p>
-            <p class="sub" id="coProofText" style="margin-bottom:10px"></p>
-            <div class="row" style="margin-top:6px">
-              <a class="btn g" id="waLink" target="_blank" rel="noopener" href="#">Send Receipt via WhatsApp</a>
-              <a class="btn o" id="mailLink" href="#">Open Email Draft</a>
-            </div>
-          </div>
-
-          <div id="coDone" class="fade-in" hidden>
-            <span class="tag ok">Active &amp; Verified</span>
-            <p style="margin:8px 0;font-size:.91rem">Your enrollment is active. Chapter 2 modules and live Zoom room links are now unlocked across your account.</p>
-            <div class="row" style="margin-top:6px">
-              <button class="btn" type="button" data-go="profile">Open Student Profile</button>
-              <button class="btn o" type="button" data-go="quizzes">Explore Chapter 2 Modules</button>
-            </div>
-          </div>
-
-          <div class="access-stage">
-            <svg class="lock-emblem" id="lockIcon" viewBox="0 0 64 64" aria-hidden="true">
-              <path class="shackle" d="M21 29v-7a11 11 0 0 1 22 0v7" fill="none" stroke="#0a7d9c" stroke-width="5" stroke-linecap="round"/>
-              <rect class="body-rect" x="14" y="28" width="36" height="28" rx="8"/>
-              <circle cx="32" cy="40" r="3.5" fill="#fff"/>
-              <path d="M32 43v6" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-            </svg>
-            <div>
-              <strong id="lockTitle" style="font-size:.94rem">Chapter 2 Modules Are Currently Locked</strong>
-              <p id="lockSub" class="sub" style="margin:2px 0 0;font-size:.82rem">Once your transfer is confirmed, full Chapter 2 access and live Zoom links unlock automatically.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="glass contact-strip">
-        <div>
-          <span class="tag" style="margin-bottom:6px">Direct Consultation</span>
-          <h3 style="margin:0">Have a question before enrolling?</h3>
-          <p class="sub" style="margin:4px 0 0;font-size:.86rem">Reach Odyssey Learning directly on WhatsApp (<strong>0813-5276-3395</strong>) or open a ready-to-send email draft.</p>
-        </div>
-        <div class="row" style="margin:0">
-          <a class="btn g sm" id="directWaBtn" target="_blank" rel="noopener" href="#">Chat on WhatsApp</a>
-          <a class="btn o sm" id="directMailBtn" href="#">Open Email Draft</a>
-        </div>
-      </div>
-    </div>
-  </section>
+  </div>
+  <div class="glass box" style="margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap"><div><h3>Questions before enrolling?</h3><p class="sub">Message us on WhatsApp (<b>0813-5276-3395</b>) or open a ready-to-send email.</p></div><div class="row" style="margin:0"><a class="btn g s" id="wa3" target="_blank" rel="noopener" href="#">Chat on WhatsApp</a><a class="btn o s" id="ml1" href="#">Email draft</a></div></div>
+</div></section>
 </main>
 
-<footer id="footer">
-  <div class="w">
-    <p><strong>Odyssey Learning</strong> · <span class="dom">aufa60.github.io</span></p>
-    <p>Structured online tutoring for high school and UTBK/SNBT learners.</p>
-    <div class="foot-links" aria-label="Footer Internal Links">
-      <a href="#home" data-go="home">Home</a>
-      <a href="#packages" data-go="packages">Packages</a>
-      <a href="#quizzes" data-go="quizzes">Quiz Bank</a>
-      <a href="#profile" data-go="profile">Student Profile</a>
-      <a href="#enroll" data-go="enroll">Enroll &amp; Contact</a>
-      <a id="footMailBtn" href="#">Email Us</a>
-    </div>
-  </div>
-</footer>
+<footer><div class="w"><p><b>Odyssey Learning</b> · <span class="dom">aufa60.github.io</span></p><p>Structured online tutoring for high school and UTBK/SNBT learners.</p>
+<div class="fl"><a href="#home" data-go="home">Home</a><a href="#packages" data-go="packages">Packages</a><a href="#quizzes" data-go="quizzes">Quiz Bank</a><a href="#profile" data-go="profile">Profile</a><a href="#enroll" data-go="enroll">Enroll</a><a id="ml2" href="#">Email us</a></div></div></footer>
 
-<nav class="glass frosted mob-dock" aria-label="Mobile Navigation">
-  <button type="button" data-go="home" class="on"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg>Home</button>
-  <button type="button" data-go="packages"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>Packages</button>
-  <button type="button" data-go="quizzes"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Quizzes</button>
-  <button type="button" data-go="profile"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>Profile</button>
-  <button type="button" data-go="enroll"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20"/></svg>Enroll</button>
+<nav class="dock glass" aria-label="Mobile">
+  <button data-go="home" class="on"><span>🏠</span>Home</button><button data-go="packages"><span>📅</span>Packages</button><button data-go="quizzes"><span>✅</span>Quizzes</button><button data-go="profile"><span>🙂</span>Profile</button><button data-go="enroll"><span>💳</span>Enroll</button>
 </nav>
 
-<dialog id="testiModal" class="sheet">
-  <div class="sheet-head">
-    <h3 style="margin:0">Share Your Review</h3>
-    <button class="btn o sm" type="button" data-close="testiModal" aria-label="Close review form">Close</button>
-  </div>
-  <div class="sheet-body">
-    <form id="tForm" novalidate>
-      <label for="tn">Your name</label><input id="tn" required maxlength="60" placeholder="e.g., Raka Pratama">
-      <label for="tc">Class &amp; school</label><input id="tc" required maxlength="60" placeholder="e.g., Grade 11, SMAN 1 Balikpapan">
-      <label for="tr">Rating</label>
-      <select id="tr">
-        <option value="5">★★★★★ — Excellent (5/5)</option>
-        <option value="4">★★★★ — Very Good (4/5)</option>
-        <option value="3">★★★ — Good (3/5)</option>
-        <option value="2">★★ — Fair (2/5)</option>
-        <option value="1">★ — Needs Improvement (1/5)</option>
-      </select>
-      <label for="tm">Your feedback</label><textarea id="tm" rows="3" required maxlength="400" placeholder="Share your learning experience at Odyssey Learning…"></textarea>
-      <div class="row">
-        <button class="btn" id="tSubBtn" type="submit">Submit Testimonial</button>
-        <button class="btn o" type="button" data-close="testiModal">Cancel</button>
-      </div>
-    </form>
-  </div>
-</dialog>
+<dialog id="tModal"><div class="db"><div style="display:flex;justify-content:space-between;align-items:center"><h3>Share your review</h3><button class="btn o s" data-close type="button">Close</button></div>
+<form id="tForm" novalidate><label for="tn">Your name</label><input id="tn" maxlength="60" placeholder="e.g., Raka Pratama"><label for="tc">Class &amp; school</label><input id="tc" maxlength="60" placeholder="e.g., Grade 11, SMAN 1 Balikpapan"><label for="tr">Rating</label><select id="tr"><option value="5">★★★★★ Excellent</option><option value="4">★★★★ Very good</option><option value="3">★★★ Good</option><option value="2">★★ Fair</option><option value="1">★ Needs work</option></select><label for="tm">Your feedback</label><textarea id="tm" rows="3" maxlength="400" placeholder="How was your experience?"></textarea>
+<div class="row"><button class="btn" id="tBtn" type="submit">Submit review</button><button class="btn o" data-close type="button">Cancel</button></div></form></div></dialog>
 
-<button class="btn" id="chatBtn" data-chat>
-  <svg width="20" height="20" aria-hidden="true"><use href="#mon"/></svg>Ask Odyssey
-</button>
-<div class="glass frosted" id="chat" hidden>
-  <header>
-    <svg aria-hidden="true"><use href="#mon"/></svg>Odyssey Assistant
-    <button class="btn o sm" data-chat aria-label="Close assistant">✕</button>
-  </header>
-  <div class="msgs" id="msgs" aria-live="polite"></div>
-  <div class="bot-quick" id="botQuick" aria-label="Quick topics">
-    <button type="button" data-ask="What are the package prices?">Prices</button>
-    <button type="button" data-ask="Show live class schedule">Schedule</button>
-    <button type="button" data-ask="I want to try the practice quiz">Quiz Bank</button>
-    <button type="button" data-ask="How do I enroll and pay?">How to Enroll</button>
-    <button type="button" data-ask="I want to chat on WhatsApp">WhatsApp</button>
-  </div>
-  <form class="cf" id="chatForm">
-    <input id="chatIn" placeholder="Ask about prices, schedule, quiz…" aria-label="Ask Odyssey Assistant" autocomplete="off">
-    <button class="btn sm" type="submit">Send</button>
-  </form>
-</div>
+<button class="btn" id="chatBtn" data-chat><span class="mon" style="width:22px;height:22px;display:inline-block"></span>Ask Odyssey</button>
+<div class="glass" id="chat" hidden><div class="ch-h"><span class="mon" style="width:28px;height:28px"></span>Odyssey Assistant<button class="btn o s" data-chat aria-label="Close">✕</button></div><div class="msgs" id="msgs" aria-live="polite"></div>
+<div class="bq" id="bq"><button data-ask="What are the package prices?">Prices</button><button data-ask="Show live class schedule">Schedule</button><button data-ask="I want to try the practice quiz">Quiz Bank</button><button data-ask="How do I enroll and pay?">How to enroll</button><button data-ask="I want to chat on WhatsApp">WhatsApp</button></div>
+<form class="cf" id="cForm"><input id="cIn" placeholder="Ask about prices, schedule, quiz…" aria-label="Ask the assistant" autocomplete="off"><button class="btn s" type="submit">Send</button></form></div>
 
 <script>
-// ===== CONFIGURATION =====
-const SUPABASE_URL = "https://khbwjnsalwemxxmvhalu.supabase.co";
-const SUPABASE_ANON_KEY = "sb_publishable_z0zacVsyrKmvE34lmhAxGQ_EuvAGs90";
-const SUPABASE_REST_URL = `${SUPABASE_URL}/rest/v1`;
-const WEB3FORMS_ACCESS_KEY = "PASTE_ACCESS_KEY_WEB3FORMS_DISINI"; // Get free key at web3forms.com
-const ADMIN_WA = "6281352763395";
-const ADMIN_EMAIL = "odysseylearning@gmail.com"; // Change to your own Gmail address
-const SITE_DOMAIN = (location.host && !location.host.startsWith("localhost")) ? location.host : "aufa60.github.io";
-
+// ===== CONFIG =====
+const SUPABASE_URL="https://khbwjnsalwemxxmvhalu.supabase.co",SUPABASE_ANON_KEY="sb_publishable_z0zacVsyrKmvE34lmhAxGQ_EuvAGs90",SB=`${SUPABASE_URL}/rest/v1`;
+const WEB3FORMS_ACCESS_KEY="PASTE_ACCESS_KEY_WEB3FORMS_DISINI"; // free key at web3forms.com
+const ADMIN_WA="6281352763395",ADMIN_EMAIL="odysseylearning@gmail.com";
+const DOMAIN=(location.host&&!location.host.startsWith("localhost"))?location.host:"aufa60.github.io";
 // ===== HELPERS =====
-const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
-const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const ls = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
-const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
-const rp = n => "Rp " + Number(n || 0).toLocaleString("id-ID");
-const hm = s => new Date(s || Date.now()).toLocaleTimeString("en-GB", {hour:"2-digit", minute:"2-digit"});
-const waUrl = text => `https://wa.me/${ADMIN_WA}?text=${encodeURIComponent(text)}`;
-const mailUrl = (subject, body) => `mailto:${ADMIN_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-
-function toast(msg) {
-  const el = document.createElement("div");
-  el.className = "toast glass frosted";
-  el.textContent = msg;
-  $("#toasts").append(el);
-  setTimeout(() => el.remove(), 3800);
-}
-
-async function sbFetch(path, options = {}) {
-  const headers = {
-    apikey: SUPABASE_ANON_KEY,
-    "Content-Type": "application/json",
-    ...(SUPABASE_ANON_KEY.startsWith("eyJ") ? { Authorization: `Bearer ${SUPABASE_ANON_KEY}` } : {}),
-    ...(options.headers || {})
-  };
-  const res = await fetch(SUPABASE_REST_URL + path, { ...options, headers });
-  const text = await res.text();
-  let parsed = null;
-  if (text) { try { parsed = JSON.parse(text); } catch { parsed = text; } }
-  if (!res.ok) { const err = new Error(`HTTP ${res.status}`); err.code = parsed?.code || null; throw err; }
-  return parsed ?? [];
-}
-
-async function sendWeb3Form(subject, fields) {
-  if (!WEB3FORMS_ACCESS_KEY || WEB3FORMS_ACCESS_KEY.includes("PASTE_ACCESS_KEY")) return false;
-  try {
-    const res = await fetch("https://api.web3forms.com/submit", {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify({ access_key: WEB3FORMS_ACCESS_KEY, subject, from_name: "Odyssey Learning Website", ...fields })
-    });
-    const data = await res.json();
-    return Boolean(data && data.success);
-  } catch { return false; }
-}
-
-const card = h => `<article class="card glass">${h}</article>`;
-
-// ===== CORE DATA =====
-const PAGES = ["home", "packages", "quizzes", "profile", "enroll"];
-const PACKS = [
-  {n:"Study Pass", p:75000, t:"Most Popular", dur:"30 Days", d:"Full access to all study modules, Chapter 2 unlocking, and unlimited practice across the quiz bank."},
-  {n:"Live Class Pass", p:250000, t:"Live Zoom", dur:"30 Days · 8 Live Sessions", d:"Includes everything in Study Pass plus 8 interactive weekly Zoom sessions with subject tutors."},
-  {n:"UTBK Booster", p:350000, t:"UTBK / SNBT", dur:"30 Days · Intensive", d:"Focused UTBK/SNBT quantitative and literacy drills, timed tryouts, and live problem-solving reviews."}
-];
-const SCHED = [
-  {day:"Monday", time:"16:00 WITA", title:"Mathematics Core", topic:"Algebra & Quadratic Functions", tutor:"Mr. Dimas Pratama", room:"Zoom Room A1"},
-  {day:"Wednesday", time:"19:30 WITA", title:"Science Workshop", topic:"Newton's Laws & Chemical Stoichiometry", tutor:"Ms. Clara Wijaya", room:"Zoom Room B2"},
-  {day:"Friday", time:"17:30 WITA", title:"English Academic Clinic", topic:"Grammar Precision & Academic Reading", tutor:"Mr. Reza Mahendra", room:"Zoom Room C1"},
-  {day:"Saturday", time:"09:00 WITA", title:"UTBK Reasoning Lab", topic:"Deductive Logic & Quantitative Analysis", tutor:"Ms. Nadia Kusuma", room:"Zoom Room S4"}
-];
-const MODS = [
-  ["Algebra Foundations", "Linear equations and inequalities", "Quadratic functions and graphing"],
-  ["Physics & Motion", "Forces, mass, and Newton's Laws", "Work, mechanical energy, and power"],
-  ["Academic English", "Core verb tenses and agreement", "Passive voice and academic reading strategies"]
-];
-const QZ_BANK = [
-  {id:1, cat:"Mathematics", lvl:"Easy", q:"Solve for x in the linear equation: 2x + 6 = 14.", o:["3","4","5","8"], a:1, e:"Subtract 6 from both sides to get 2x = 8, then divide by 2 to find x = 4."},
-  {id:2, cat:"Mathematics", lvl:"Easy", q:"What is 15% of 200?", o:["15","20","30","45"], a:2, e:"15% equals 0.15, and 0.15 × 200 = 30."},
-  {id:3, cat:"Mathematics", lvl:"Medium", q:"What are the roots of the quadratic equation x² − 5x + 6 = 0?", o:["1 and 6","2 and 3","-2 and -3","-1 and 6"], a:1, e:"Factoring gives (x − 2)(x − 3) = 0, so the roots are x = 2 and x = 3."},
-  {id:4, cat:"Mathematics", lvl:"Hard", q:"Given f(x) = 3x − 2 and g(x) = x² + 1, evaluate (f ∘ g)(2).", o:["11","13","15","17"], a:1, e:"Compute g(2) = 2² + 1 = 5, then f(5) = 3(5) − 2 = 13."},
-  {id:5, cat:"English", lvl:"Easy", q:"Choose the correct verb: She ___ to the library every morning.", o:["go","goes","going","gone"], a:1, e:"Third-person singular subjects in Simple Present take -es ('goes')."},
-  {id:6, cat:"English", lvl:"Medium", q:"Passive voice of: 'The instructor explained the concept clearly.'", o:["The concept is explained clearly by the instructor.","The concept was explained clearly by the instructor.","The concept explains clearly by the instructor.","The instructor was explained the concept clearly."], a:1, e:"Simple Past passive uses 'was + past participle (explained)'."},
-  {id:7, cat:"English", lvl:"Medium", q:"Complete: If I ___ more time, I would review every practice test.", o:["have","has","had","will have"], a:2, e:"Second conditional uses: If + Simple Past (had), subject + would + base verb."},
-  {id:8, cat:"English", lvl:"Hard", q:"The adjective 'meticulous' is closest in meaning to which phrase?", o:["Hasty and approximate","Extremely careful and attentive to detail","Loud and persuasive","Uncertain and ambiguous"], a:1, e:"'Meticulous' means very careful and attentive to small details."},
-  {id:9, cat:"Science", lvl:"Easy", q:"Which SI unit is used to measure force?", o:["Joule","Watt","Newton","Pascal"], a:2, e:"Force is measured in Newtons (N)."},
-  {id:10, cat:"Science", lvl:"Easy", q:"Which cell organelle primarily produces cellular energy (ATP)?", o:["Ribosome","Mitochondrion","Lysosome","Golgi apparatus"], a:1, e:"Mitochondria carry out aerobic respiration to generate ATP."},
-  {id:11, cat:"Science", lvl:"Medium", q:"A 4 kg box is pushed with a net force of 20 N on a frictionless surface. What is its acceleration?", o:["2 m/s²","4 m/s²","5 m/s²","80 m/s²"], a:2, e:"By Newton's Second Law (F = m × a), a = 20 N / 4 kg = 5 m/s²."},
-  {id:12, cat:"Science", lvl:"Hard", q:"An aqueous strong acid solution has pH = 3. What is its [H⁺] concentration?", o:["10⁻¹ M","10⁻³ M","3 × 10⁻¹ M","10⁻¹¹ M"], a:1, e:"Since pH = −log₁₀[H⁺], pH 3 corresponds to [H⁺] = 10⁻³ M."},
-  {id:13, cat:"World History", lvl:"Easy", q:"Which ancient civilization built the Great Pyramid of Giza?", o:["Mesopotamia","Ancient Egypt","Classical Greece","The Roman Empire"], a:1, e:"It was built during Egypt's Old Kingdom for Pharaoh Khufu."},
-  {id:14, cat:"World History", lvl:"Medium", q:"Which 15th-century invention by Johannes Gutenberg accelerated European literacy?", o:["Magnetic compass","Movable-type printing press","Steam engine","Astronomical telescope"], a:1, e:"Gutenberg's movable-type printing press made books widely accessible."},
-  {id:15, cat:"World History", lvl:"Hard", q:"The 1955 Asian-African Conference was hosted in which city?", o:["Cairo","New Delhi","Bandung","Manila"], a:2, e:"It was held in Bandung, Indonesia, laying groundwork for the Non-Aligned Movement."},
-  {id:16, cat:"UTBK Reasoning", lvl:"Easy", q:"Identify the next number in the sequence: 3, 6, 12, 24, …", o:["36","42","48","54"], a:2, e:"Each term is multiplied by 2, so 24 × 2 = 48."},
-  {id:17, cat:"UTBK Reasoning", lvl:"Medium", q:"All Odyssey participants complete weekly quizzes. Some Grade 12 students are Odyssey participants. What follows?", o:["All Grade 12 students complete weekly quizzes.","Some Grade 12 students complete weekly quizzes.","No Grade 12 students participate in Odyssey.","Only Grade 12 students complete weekly quizzes."], a:1, e:"A subset of Grade 12 students belongs to Odyssey participants, so that subset completes weekly quizzes."},
-  {id:18, cat:"UTBK Reasoning", lvl:"Hard", q:"6 technicians finish a project in 10 days. How many ADDITIONAL technicians are needed to finish in 4 days?", o:["6 technicians","9 technicians","12 technicians","15 technicians"], a:1, e:"Total needed = (6 × 10) / 4 = 15. Additional needed = 15 − 6 = 9."}
-];
-const TESTI0 = [
-  {nama:"Raka Pratama", info_kelas:"Grade 12 · SMAN 1 Balikpapan", rating:5, komentar:"Clear explanations and well-organized quizzes. Sorting questions by difficulty helped me prepare steadily for exams."},
-  {nama:"Siti Rahmawati", info_kelas:"Grade 11 · SMAN 2 Samarinda", rating:5, komentar:"Everything feels clean, fast, and easy to navigate on my phone. The live Zoom schedule keeps my week structured."},
-  {nama:"Salsa Nabila", info_kelas:"UTBK / SNBT Candidate", rating:5, komentar:"The Saturday reasoning sessions gave me a clear method for tackling long analytical problems without rushing."},
-  {nama:"Bintang Mahendra", info_kelas:"Grade 10 · SMAN 5 Balikpapan", rating:5, komentar:"Having a dedicated profile schedule keeps my weekly study routine on track after school hours."},
-  {nama:"Aulia Zahra", info_kelas:"Grade 12 · MAN 1 Samarinda", rating:4, komentar:"The layout is calm and comfortable to read, and the consultation process via WhatsApp is very responsive."},
-  {nama:"Fajar Nugroho", info_kelas:"UTBK / SNBT Candidate", rating:5, komentar:"Great balance of live tutoring and self-paced drills. The explanations after each quiz question are very helpful."}
-];
-const DUMMY_PROFILE = {nama:"Nadia Putri Pratama", wa:"6281299001122", sekolah:"SMAN 1 Balikpapan", kelas:"Grade 12", paket:"Live Class Pass", total:250000, status:"preview_dummy", orderId:"#ODY-2609", isDummy:true};
-
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ls=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const rp=n=>"Rp "+Number(n||0).toLocaleString("id-ID"),hm=()=>new Date().toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"});
+const waUrl=t=>`https://wa.me/${ADMIN_WA}?text=${encodeURIComponent(t)}`,mailUrl=(s,b)=>`mailto:${ADMIN_EMAIL}?subject=${encodeURIComponent(s)}&body=${encodeURIComponent(b)}`;
+const MON='<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="width:100%;height:100%;display:block"><path d="M28 28 22 8l16 12z" fill="#ffe3b3" stroke="#2a7c8c" stroke-width="3" stroke-linejoin="round"/><path d="M72 28 78 8 62 20z" fill="#ffe3b3" stroke="#2a7c8c" stroke-width="3" stroke-linejoin="round"/><ellipse cx="50" cy="58" rx="36" ry="34" fill="#46c2d4" stroke="#2a7c8c" stroke-width="3"/><circle cx="38" cy="50" r="10" fill="#fff"/><circle cx="62" cy="50" r="10" fill="#fff"/><circle cx="40" cy="51.5" r="5.2" fill="#14303a"/><circle cx="60" cy="51.5" r="5.2" fill="#14303a"/><circle cx="41.8" cy="49.5" r="1.8" fill="#fff"/><circle cx="61.8" cy="49.5" r="1.8" fill="#fff"/><path d="M30 68q20 20 40 0z" fill="#14303a" stroke="#14303a" stroke-width="3" stroke-linejoin="round"/><path d="M42 74l4-6 4 6z" fill="#fff"/></svg>';
+$$(".mon").forEach(e=>e.innerHTML=MON);
+function toast(m){const e=document.createElement("div");e.className="toast glass";e.textContent=m;$("#toasts").append(e);setTimeout(()=>e.remove(),3600)}
+async function sbFetch(p,o={}){const h={apikey:SUPABASE_ANON_KEY,"Content-Type":"application/json",...(SUPABASE_ANON_KEY.startsWith("eyJ")?{Authorization:`Bearer ${SUPABASE_ANON_KEY}`}:{}),...(o.headers||{})};const r=await fetch(SB+p,{...o,headers:h}),t=await r.text();let j=null;if(t){try{j=JSON.parse(t)}catch{j=t}}if(!r.ok){const e=new Error("HTTP "+r.status);e.code=j?.code||null;throw e}return j??[]}
+async function sendWeb3Form(subject,f){if(!WEB3FORMS_ACCESS_KEY||WEB3FORMS_ACCESS_KEY.includes("PASTE_ACCESS_KEY"))return false;try{const r=await fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({access_key:WEB3FORMS_ACCESS_KEY,subject,from_name:"Odyssey Learning Website",...f})});const d=await r.json();return !!(d&&d.success)}catch{return false}}
+// ===== SOUND (Web Audio) =====
+let AC=null,soundOn=ls("ob_snd",true);
+function tone(f,d=.12,type="sine",v=.07,at=0){if(!soundOn)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const t=AC.currentTime+at,o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.setValueAtTime(f,t);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(AC.destination);o.start(t);o.stop(t+d+.02)}catch{}}
+const SFX={tap:()=>tone(620,.07,"sine",.05),boing:()=>{[330,520,420,640].forEach((f,i)=>tone(f,.1,"triangle",.07,i*.07))},ok:()=>{tone(660,.14,"sine",.08);tone(990,.22,"sine",.07,.1)},bad:()=>{tone(220,.22,"triangle",.07);tone(165,.26,"triangle",.06,.12)},win:()=>{[523,659,784,1047].forEach((f,i)=>tone(f,.2,"sine",.07,i*.11))}};
+function syncSnd(){$("#snd").textContent=soundOn?"🔊 On":"🔇 Mute"}
+$("#snd").onclick=()=>{soundOn=!soundOn;store("ob_snd",soundOn);syncSnd();SFX.tap()};syncSnd();
+// ===== DATA =====
+const PAGES=["home","packages","quizzes","profile","enroll"];
+const PACKS=[{n:"Study Pass",p:75000,t:"Most popular",dur:"30 days",d:"Full access to all study modules, Chapter 2 unlocking and unlimited quiz practice."},{n:"Live Class Pass",p:250000,t:"Live Zoom",dur:"30 days · 8 live sessions",d:"Everything in Study Pass plus 8 interactive Zoom sessions with subject tutors."},{n:"UTBK Booster",p:350000,t:"UTBK / SNBT",dur:"30 days · intensive",d:"Focused quantitative and literacy drills, timed tryouts and live problem-solving reviews."}];
+const SCHED=[{day:"Monday",time:"16:00 WITA",title:"Mathematics Core",topic:"Algebra & quadratic functions",tutor:"Mr. Dimas Pratama",room:"Zoom Room A1"},{day:"Wednesday",time:"19:30 WITA",title:"Science Workshop",topic:"Newton's Laws & stoichiometry",tutor:"Ms. Clara Wijaya",room:"Zoom Room B2"},{day:"Friday",time:"17:30 WITA",title:"English Academic Clinic",topic:"Grammar precision & academic reading",tutor:"Mr. Reza Mahendra",room:"Zoom Room C1"},{day:"Saturday",time:"09:00 WITA",title:"UTBK Reasoning Lab",topic:"Deductive logic & quantitative analysis",tutor:"Ms. Nadia Kusuma",room:"Zoom Room S4"}];
+const MODS=[["Algebra Foundations","Linear equations and inequalities","Quadratic functions and graphing"],["Physics & Motion","Forces, mass and Newton's Laws","Work, energy and power"],["Academic English","Core verb tenses and agreement","Passive voice and academic reading"]];
+// [subject, level, question, options, answerIndex, explanation]
+const QR=[
+["Mathematics","Easy","Solve for x: 2x + 6 = 14.",["3","4","5","8"],1,"Subtract 6 to get 2x = 8, then divide by 2: x = 4."],
+["Mathematics","Easy","What is 15% of 200?",["15","20","30","45"],2,"0.15 × 200 = 30."],
+["Mathematics","Medium","What are the roots of x² − 5x + 6 = 0?",["1 and 6","2 and 3","-2 and -3","-1 and 6"],1,"(x − 2)(x − 3) = 0, so x = 2 or x = 3."],
+["Mathematics","Hard","Given f(x) = 3x − 2 and g(x) = x² + 1, find (f ∘ g)(2).",["11","13","15","17"],1,"g(2) = 5, then f(5) = 3(5) − 2 = 13."],
+["English","Easy","Choose the correct verb: She ___ to the library every morning.",["go","goes","going","gone"],1,"Third-person singular in Simple Present takes -es."],
+["English","Medium","Passive voice of: 'The instructor explained the concept clearly.'",["The concept is explained clearly by the instructor.","The concept was explained clearly by the instructor.","The concept explains clearly by the instructor.","The instructor was explained the concept clearly."],1,"Simple Past passive: was + past participle."],
+["English","Medium","Complete: If I ___ more time, I would review every practice test.",["have","has","had","will have"],2,"Second conditional: If + Simple Past, would + base verb."],
+["English","Hard","'Meticulous' is closest in meaning to which phrase?",["Hasty and approximate","Extremely careful about detail","Loud and persuasive","Uncertain and ambiguous"],1,"Meticulous means very careful and attentive to small details."],
+["Science","Easy","Which SI unit measures force?",["Joule","Watt","Newton","Pascal"],2,"Force is measured in newtons (N)."],
+["Science","Easy","Which organelle mainly produces cellular energy (ATP)?",["Ribosome","Mitochondrion","Lysosome","Golgi apparatus"],1,"Mitochondria carry out aerobic respiration to make ATP."],
+["Science","Medium","A 4 kg box gets a net force of 20 N on a frictionless surface. What is its acceleration?",["2 m/s²","4 m/s²","5 m/s²","80 m/s²"],2,"F = m × a, so a = 20 / 4 = 5 m/s²."],
+["Science","Hard","A strong acid solution has pH = 3. What is [H⁺]?",["10⁻¹ M","10⁻³ M","3 × 10⁻¹ M","10⁻¹¹ M"],1,"pH = −log[H⁺], so [H⁺] = 10⁻³ M."],
+["World History","Easy","Which ancient civilization built the Great Pyramid of Giza?",["Mesopotamia","Ancient Egypt","Classical Greece","The Roman Empire"],1,"It was built in Egypt's Old Kingdom for Pharaoh Khufu."],
+["World History","Medium","Which 15th-century invention by Gutenberg boosted European literacy?",["Magnetic compass","Movable-type printing press","Steam engine","Telescope"],1,"Movable type made books widely available."],
+["World History","Hard","The 1955 Asian-African Conference was hosted in which city?",["Cairo","New Delhi","Bandung","Manila"],2,"It took place in Bandung, Indonesia."],
+["UTBK Reasoning","Easy","Next number: 3, 6, 12, 24, …",["36","42","48","54"],2,"Each term doubles: 24 × 2 = 48."],
+["UTBK Reasoning","Medium","All Odyssey participants complete weekly quizzes. Some Grade 12 students are Odyssey participants. What follows?",["All Grade 12 students complete weekly quizzes.","Some Grade 12 students complete weekly quizzes.","No Grade 12 students participate in Odyssey.","Only Grade 12 students complete weekly quizzes."],1,"That subset of Grade 12 students are participants, so they complete weekly quizzes."],
+["UTBK Reasoning","Hard","6 technicians finish a project in 10 days. How many ADDITIONAL technicians finish it in 4 days?",["6","9","12","15"],1,"Total needed = 60 / 4 = 15, so 15 − 6 = 9 more."]
+].map((r,i)=>({id:i+1,cat:r[0],lvl:r[1],q:r[2],o:r[3],a:r[4],e:r[5]}));
+const TESTI0=[["Raka Pratama","Grade 12 · SMAN 1 Balikpapan",5,"Clear explanations and well-organized quizzes. Sorting by difficulty helped me prepare steadily."],["Siti Rahmawati","Grade 11 · SMAN 2 Samarinda",5,"Clean, fast and easy on my phone. The live Zoom schedule keeps my week structured."],["Salsa Nabila","UTBK / SNBT candidate",5,"The Saturday reasoning sessions gave me a clear method for long analytical problems."],["Bintang Mahendra","Grade 10 · SMAN 5 Balikpapan",5,"The profile schedule keeps my study routine on track after school."],["Aulia Zahra","Grade 12 · MAN 1 Samarinda",4,"Calm, comfortable layout, and the WhatsApp consultation is very responsive."],["Fajar Nugroho","UTBK / SNBT candidate",5,"Great balance of live tutoring and self-paced drills. The quiz explanations really help."]].map(t=>({nama:t[0],info_kelas:t[1],rating:t[2],komentar:t[3]}));
+const DUMMY={nama:"Nadia Putri Pratama",wa:"6281299001122",sekolah:"SMAN 1 Balikpapan",kelas:"Grade 12",paket:"Live Class Pass",total:250000,orderId:"#ODY-2609"};
 // ===== STATE =====
-let P = ls("ob_profile", null), busy = false, currentPage = "home", coPreviewMode = "real";
-let allTesti = [...TESTI0], lastQuizScore = ls("ob_qscore", null), botInitialized = false;
-let qCat = "All", qLvl = "All", qSort = "default", qList = [], qi = 0, qAnswers = {};
-const active = () => P && P.status === "active";
-
-// ===== HERO MASCOT & BUBBLES =====
-const MASCOT_LINES = ["Hi! Tap a bubble to explore", "Let's ace your next exam!", "Try sorting our 18-quiz bank!", "Need help? Tap Ask Me!", "You've got this today!"];
-let mascotIdx = 0;
-function setMascotSay(text) {
-  const el = $("#mascotSay"); if (!el) return;
-  el.textContent = text; el.classList.remove("pop"); void el.offsetWidth; el.classList.add("pop");
-  setTimeout(() => el.classList.remove("pop"), 260);
-}
-function bounceMascot() {
-  const mon = $("#heroMascot"); if (!mon) return;
-  mon.classList.remove("boing"); void mon.offsetWidth; mon.classList.add("boing");
-  mascotIdx = (mascotIdx + 1) % MASCOT_LINES.length;
-  setMascotSay(MASCOT_LINES[mascotIdx]);
-  setTimeout(() => mon.classList.remove("boing"), 520);
-}
-$("#heroMascot").onclick = bounceMascot;
-$("#heroMascot").onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); bounceMascot(); } };
-$$(".orb-bubble").forEach(b => {
-  b.addEventListener("mouseenter", () => { if (b.dataset.say) setMascotSay(b.dataset.say); });
-  b.addEventListener("focus", () => { if (b.dataset.say) setMascotSay(b.dataset.say); });
-  b.addEventListener("mouseleave", () => setMascotSay(MASCOT_LINES[mascotIdx]));
-});
-
-// ===== CONTACT LINKS =====
-const consultWa = waUrl("Hello Odyssey Learning, I would like a free consultation regarding your study packages and live class schedule.");
-const consultMail = mailUrl("Study Consultation Inquiry — Odyssey Learning", "Hello Odyssey Learning Team,\n\nI am interested in learning more about your study packages and live Zoom classes.\n\nName:\nGrade / School:\nPreferred Package:\nQuestion:\n\nThank you!");
-["#topWaBtn","#heroWaBtn","#directWaBtn"].forEach(s => $(s).href = consultWa);
-["#directMailBtn","#footMailBtn"].forEach(s => $(s).href = consultMail);
-
-// ===== NAVIGATION & THEME =====
-function goPage(page, updateHash = true) {
-  if (!PAGES.includes(page)) page = "home";
-  currentPage = page;
-  $$(".page-view").forEach(el => el.classList.toggle("active", el.id === `view-${page}`));
-  $$(".desk-nav a, .mob-dock button").forEach(el => el.classList.toggle("on", el.dataset.go === page));
-  if (updateHash && location.hash !== `#${page}`) history.replaceState(null, "", `#${page}`);
-  window.scrollTo({top:0, behavior:"smooth"});
-  if (page === "profile") renderProfilePage();
-}
-window.addEventListener("hashchange", () => { const h = location.hash.replace("#",""); if (PAGES.includes(h) && h !== currentPage) goPage(h, false); });
-
-function syncThemeBtn() {
-  const isDark = document.documentElement.dataset.theme === "dark";
-  $("#theme").textContent = isDark ? "☀ Light" : "☾ Dark";
-  const meta = $("#metaScheme"); if (meta) meta.setAttribute("content", isDark ? "dark" : "light");
-}
-$("#theme").onclick = () => {
-  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-  document.documentElement.dataset.theme = next;
-  try { localStorage.setItem("ob_theme_v2", next); } catch {}
-  syncThemeBtn();
-};
-syncThemeBtn();
-$$(".dom").forEach(el => el.textContent = SITE_DOMAIN);
-
+let P=ls("ob_profile",null),busy=false,cur="home",pv="real",allT=[...TESTI0],lastScore=ls("ob_qscore",null),botInit=false;
+let qCat="All",qLvl="All",qSort="default",qList=[],qi=0,qA={};
+const active=()=>P&&P.status==="active";
+const consultWa=waUrl("Hello Odyssey Learning, I would like a free consultation about your study packages and live classes."),
+consultMail=mailUrl("Study consultation — Odyssey Learning","Hello Odyssey Learning Team,\n\nI would like to learn more about your packages and live Zoom classes.\n\nName:\nGrade / School:\nQuestion:\n\nThank you!");
+["#wa1","#wa2","#wa3"].forEach(s=>$(s).href=consultWa);["#ml1","#ml2"].forEach(s=>$(s).href=consultMail);$$(".dom").forEach(e=>e.textContent=DOMAIN);
+// ===== NAV =====
+function goPage(p,hash=true){if(!PAGES.includes(p))p="home";cur=p;$$(".page").forEach(e=>e.classList.toggle("on",e.id==="v-"+p));$$(".dnav a,.dock button").forEach(e=>e.classList.toggle("on",e.dataset.go===p));if(hash&&location.hash!=="#"+p)history.replaceState(null,"","#"+p);window.scrollTo({top:0,behavior:"smooth"});if(p==="profile")renderProfile()}
+addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(PAGES.includes(h)&&h!==cur)goPage(h,false)});
+// ===== MASCOT =====
+const LINES=["Hi! Tap a bubble to explore","Let's ace your next exam!","Try our 18-question quiz bank!","Need help? Tap Ask Me!","You've got this!"];let mi=0;
+const say=t=>{$("#say").textContent=t};
+function bounce(){const a=$("#art");a.classList.remove("bo");void a.offsetWidth;a.classList.add("bo");SFX.boing();mi=(mi+1)%LINES.length;say(LINES[mi]);setTimeout(()=>a.classList.remove("bo"),500)}
+$("#mascot").onclick=bounce;$("#mascot").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();bounce()}};
+$$(".bub").forEach(b=>{b.addEventListener("mouseenter",()=>say(b.dataset.say));b.addEventListener("focus",()=>say(b.dataset.say));b.addEventListener("mouseleave",()=>say(LINES[mi]))});
 // ===== STATIC RENDER =====
-$("#packs").innerHTML = PACKS.map(k => card(`<span class="tag">${esc(k.t)}</span><h3>${esc(k.n)}</h3><div class="price">${rp(k.p)}</div><small style="color:var(--mut)">${esc(k.dur)}</small><p>${esc(k.d)}</p><button class="btn" type="button" data-pack="${esc(k.n)}">Select ${esc(k.n)}</button>`)).join("");
-$("#regPack").innerHTML = PACKS.map(k => `<option value="${esc(k.n)}">${esc(k.n)} — ${rp(k.p)}</option>`).join("");
-$("#sched").innerHTML = SCHED.map(s => card(`<span class="tag">${esc(s.day)} · ${esc(s.time)}</span><h3>${esc(s.title)}</h3><p>${esc(s.topic)}</p><div class="meta-row"><span>Tutor: ${esc(s.tutor)}</span><span>·</span><span>${esc(s.room)}</span></div><button class="btn o sm" type="button" data-go="profile">View in My Schedule</button>`)).join("");
-
+const card=h=>`<article class="card glass">${h}</article>`;
+$("#packs").innerHTML=PACKS.map(k=>card(`<span class="tag">${esc(k.t)}</span><h3>${esc(k.n)}</h3><div class="price">${rp(k.p)}</div><small class="mut">${esc(k.dur)}</small><p class="sub">${esc(k.d)}</p><button class="btn" data-pack="${esc(k.n)}">Select plan</button>`)).join("");
+$("#regPack").innerHTML=PACKS.map(k=>`<option value="${esc(k.n)}">${esc(k.n)} — ${rp(k.p)}</option>`).join("");
+$("#sched").innerHTML=SCHED.map(s=>card(`<span class="tag">${esc(s.day)} · ${esc(s.time)}</span><h3>${esc(s.title)}</h3><p class="sub">${esc(s.topic)}</p><small class="mut">${esc(s.tutor)} · ${esc(s.room)}</small><button class="btn o s" data-go="profile">View in my schedule</button>`)).join("");
 // ===== MODALS =====
-const openModal = id => { const d = $("#" + id); if (d && !d.open) d.showModal(); };
-const closeModal = id => { const d = $("#" + id); if (d && d.open) d.close(); };
-$$("dialog.sheet").forEach(dlg => dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); }));
-
-// ===== SORTABLE QUIZ BANK =====
-const CATS = ["All", ...new Set(QZ_BANK.map(x => x.cat))], LVLS = ["All", "Easy", "Medium", "Hard"], LVL_RANK = {Easy:1, Medium:2, Hard:3};
-function renderQuizControls() {
-  $("#catFilters").innerHTML = CATS.map(c => `<button type="button" class="pill-btn ${qCat === c ? "on" : ""}" data-qcat="${esc(c)}">${esc(c)} (${c === "All" ? QZ_BANK.length : QZ_BANK.filter(x => x.cat === c).length})</button>`).join("");
-  $("#lvlFilters").innerHTML = LVLS.map(l => `<button type="button" class="pill-btn ${qLvl === l ? "on" : ""}" data-qlvl="${esc(l)}">${esc(l === "All" ? "All Levels" : l)}</button>`).join("");
-}
-function rebuildQuiz(reset = true) {
-  let list = QZ_BANK.filter(x => (qCat === "All" || x.cat === qCat) && (qLvl === "All" || x.lvl === qLvl));
-  if (qSort === "easy_hard") list.sort((a,b) => LVL_RANK[a.lvl] - LVL_RANK[b.lvl] || a.id - b.id);
-  else if (qSort === "hard_easy") list.sort((a,b) => LVL_RANK[b.lvl] - LVL_RANK[a.lvl] || a.id - b.id);
-  else if (qSort === "subject") list.sort((a,b) => a.cat.localeCompare(b.cat) || LVL_RANK[a.lvl] - LVL_RANK[b.lvl]);
-  else if (qSort === "random") { for (let i = list.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [list[i], list[j]] = [list[j], list[i]]; } }
-  else list.sort((a,b) => a.id - b.id);
-  qList = list;
-  if (reset) { qi = 0; qAnswers = {}; }
-  renderQuizControls(); renderQuizUI();
-}
-const getQuizScore = () => qList.reduce((sum, it) => sum + (qAnswers[it.id] === it.a ? 1 : 0), 0);
-
-function renderQuizUI() {
-  const box = $("#quiz"), total = qList.length, answered = qList.filter(q => qAnswers[q.id] !== undefined).length, score = getQuizScore();
-  $("#quizCountBadge").textContent = `${total} Question${total === 1 ? "" : "s"} Active`;
-  $("#quizScorePill").textContent = `Score ${score} / ${total}`;
-  $("#quizFilterSummary").textContent = `Subject: ${qCat} · Level: ${qLvl === "All" ? "All Levels" : qLvl} · Answered: ${answered}/${total}`;
-  $("#quizDots").innerHTML = qList.map((q, idx) => {
-    const p = qAnswers[q.id], cls = p === undefined ? (idx === qi ? "cur" : "") : (p === q.a ? "ok" : "no");
-    return `<button type="button" class="q-dot ${cls}" data-qjump="${idx}" aria-label="Question ${idx + 1}">${idx + 1}</button>`;
-  }).join("");
-
-  if (!total) {
-    box.innerHTML = `<h3>No questions match this filter combination</h3><p class="sub" style="margin:8px 0">Please select “All Levels” or choose another subject category.</p><button type="button" class="btn sm" id="qClearFilter">Show All Questions</button>`;
-    $("#qClearFilter").onclick = () => { qCat = "All"; qLvl = "All"; qSort = "default"; $("#qSort").value = "default"; rebuildQuiz(true); };
-    return;
-  }
-  if (qi >= total) {
-    const pct = Math.round((score / total) * 100);
-    lastQuizScore = `${score} / ${total} (${pct}%) · ${qCat}`; store("ob_qscore", lastQuizScore);
-    box.innerHTML = `<span class="tag ${pct >= 75 ? "ok" : "warn"}">Quiz Complete</span><h2 style="margin-top:8px">Final Score: ${score} / ${total} (${pct}%)</h2><div class="pgb"><i style="width:100%"></i></div><p style="margin:10px 0">${pct === 100 ? "Outstanding work. You answered every question correctly." : pct >= 70 ? "Well done! Consider trying Hard difficulty next." : "Good practice session. Review the explanations and try again."}</p><div class="row"><button class="btn" type="button" id="qr">Restart Quiz</button><button class="btn o" type="button" id="qShuffle">Shuffle &amp; Retry</button><button class="btn soft" type="button" data-go="profile">View in Profile</button></div>`;
-    $("#qr").onclick = () => rebuildQuiz(true);
-    $("#qShuffle").onclick = () => { qSort = "random"; $("#qSort").value = "random"; rebuildQuiz(true); };
-    return;
-  }
-  const item = qList[qi], picked = qAnswers[item.id], isDone = picked !== undefined;
-  const lvlCls = item.lvl === "Easy" ? "ok" : item.lvl === "Medium" ? "warn" : "bad";
-  box.innerHTML = `
-    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
-      <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">${esc(item.cat)}</span><span class="tag ${lvlCls}">${esc(item.lvl)}</span></div>
-      <small style="color:var(--mut);font-weight:700">Question ${qi + 1} of ${total}</small>
-    </div>
-    <div class="pgb"><i style="width:${((qi + (isDone ? 1 : 0)) / total) * 100}%"></i></div>
-    <h3 style="margin-top:8px;font-size:1.08rem">${esc(item.q)}</h3>
-    ${item.o.map((t, i) => `<button type="button" class="opt ${isDone ? (i === item.a ? "ok" : (i === picked ? "no" : "")) : ""}" data-qopt="${i}">${String.fromCharCode(65 + i)}. ${esc(t)}</button>`).join("")}
-    ${isDone ? `<div class="explain-box fade-in"><strong>${picked === item.a ? "Correct." : "Not quite."}</strong> ${esc(item.e)}</div>` : ""}
-    <div class="row" style="justify-content:space-between">
-      <button type="button" class="btn o sm" id="qPrev" ${qi === 0 ? "disabled" : ""}>&larr; Previous</button>
-      <button type="button" class="btn sm" id="qNext">${qi === total - 1 ? "Finish &amp; See Score" : "Next Question &rarr;"}</button>
-    </div>`;
-  $$("[data-qopt]").forEach(btn => btn.onclick = () => {
-    if (qAnswers[item.id] !== undefined) return;
-    qAnswers[item.id] = +btn.dataset.qopt;
-    lastQuizScore = `${getQuizScore()} / ${total} · ${qCat}`; store("ob_qscore", lastQuizScore);
-    renderQuizUI();
-  });
-  $("#qPrev").onclick = () => { if (qi > 0) { qi--; renderQuizUI(); } };
-  $("#qNext").onclick = () => { qi++; renderQuizUI(); };
-}
-$("#catFilters").onclick = e => { const b = e.target.closest("[data-qcat]"); if (b) { qCat = b.dataset.qcat; rebuildQuiz(true); } };
-$("#lvlFilters").onclick = e => { const b = e.target.closest("[data-qlvl]"); if (b) { qLvl = b.dataset.qlvl; rebuildQuiz(true); } };
-$("#qSort").onchange = e => { qSort = e.target.value; rebuildQuiz(true); };
-$("#qResetBtn").onclick = () => { rebuildQuiz(true); toast("Quiz session has been reset."); };
-$("#quizDots").onclick = e => { const b = e.target.closest("[data-qjump]"); if (b) { qi = +b.dataset.qjump; renderQuizUI(); } };
-
-// ===== STUDENT PROFILE PAGE =====
-function renderProfilePage() {
-  const isReal = !!P, prof = isReal ? P : DUMMY_PROFILE, st = isReal ? (P.status || "waiting_payment") : "preview_dummy";
-  const badgeText = st === "active" ? "Active · Verified" : st === "waiting_verification" ? "Pending Verification" : st === "waiting_payment" ? "Awaiting Payment" : "Sample Profile Preview (Unverified)";
-  const unlocked = st === "active";
-  $("#profHint").textContent = isReal ? "Displaying your registered student details and personalized weekly class schedule." : "Showing ready-to-view sample data so you can inspect the profile and schedule layout prior to registration or verification.";
-  $("#profTopCta").textContent = isReal ? "View Checkout & Status" : "Enroll with My Details";
-  $("#profilePageBody").innerHTML = `
-    <div class="prof-hero">
-      <div class="prof-av"><svg aria-hidden="true"><use href="#mon"/></svg></div>
-      <div style="flex:1;min-width:180px">
-        <span class="tag ${unlocked ? "ok" : "warn"}">${badgeText}</span>
-        <h3 style="margin:6px 0 2px;font-size:1.18rem">${esc(prof.nama)}</h3>
-        <small style="color:var(--mut)">${esc(prof.kelas || "Grade 12")} · ${esc(prof.sekolah || "SMAN 1 Balikpapan")}</small>
-      </div>
-    </div>
-    <div class="prof-grid">
-      <div class="stat-pill"><small>Selected Package</small><strong>${esc(prof.paket || "Live Class Pass")}</strong></div>
-      <div class="stat-pill"><small>WhatsApp Number</small><strong>${esc(prof.wa || "-")}</strong></div>
-      <div class="stat-pill"><small>Chapter 2 Access</small><strong style="color:${unlocked ? "var(--ok)" : "var(--warn)"}">${unlocked ? "Unlocked" : "Locked (Preview)"}</strong></div>
-      <div class="stat-pill"><small>Latest Quiz Score</small><strong>${lastQuizScore ? esc(lastQuizScore) : "No attempt yet"}</strong></div>
-    </div>
-    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px">
-      <h3 style="margin:0">Personal Class Schedule</h3><span class="tag">${SCHED.length} Weekly Sessions</span>
-    </div>
-    <p class="sub" style="margin:4px 0 10px;font-size:.85rem">${unlocked ? "Your Zoom room links are active." : "Preview of your weekly sessions. Live Zoom buttons activate once enrollment is confirmed."}</p>
-    <div class="sched-list">
-      ${SCHED.map((s, idx) => `<div class="sched-item"><div><span class="tag ${idx === 0 ? "ok" : ""}">${esc(s.day)} · ${esc(s.time)}</span><h3 style="margin:6px 0 2px;font-size:.98rem">${esc(s.title)}</h3><small style="color:var(--mut)">${esc(s.topic)} · ${esc(s.tutor)} · ${esc(s.room)}</small></div>${unlocked ? `<button type="button" class="btn g sm" data-join-zoom="${esc(s.title)}">Join Zoom</button>` : `<span class="tag warn">${idx === 0 ? "Upcoming Preview" : "Preview"}</span>`}</div>`).join("")}
-    </div>
-    <div class="row" style="margin-top:16px">
-      <button type="button" class="btn" data-go="enroll">${isReal ? "View Checkout Details" : "Register Your Own Profile"}</button>
-      <button type="button" class="btn o" data-go="quizzes">Practice in Quiz Bank</button>
-      <a class="btn soft" target="_blank" rel="noopener" href="${esc(consultWa)}">WhatsApp Support</a>
-    </div>`;
-}
-
+$("#openT").onclick=()=>{SFX.tap();$("#tModal").showModal()};
+$("#tModal").addEventListener("click",e=>{if(e.target===e.currentTarget||e.target.closest("[data-close]"))e.currentTarget.close()});
+// ===== QUIZ =====
+const CATS=["All",...new Set(QR.map(x=>x.cat))],LVLS=["All","Easy","Medium","Hard"],RK={Easy:1,Medium:2,Hard:3};
+function ctrls(){$("#cF").innerHTML=CATS.map(c=>`<button class="pill ${qCat===c?"on":""}" data-qc="${esc(c)}">${esc(c)} (${c==="All"?QR.length:QR.filter(x=>x.cat===c).length})</button>`).join("");$("#lF").innerHTML=LVLS.map(l=>`<button class="pill ${qLvl===l?"on":""}" data-ql="${l}">${l==="All"?"All levels":l}</button>`).join("")}
+function rebuild(reset=true){let l=QR.filter(x=>(qCat==="All"||x.cat===qCat)&&(qLvl==="All"||x.lvl===qLvl));
+if(qSort==="eh")l.sort((a,b)=>RK[a.lvl]-RK[b.lvl]||a.id-b.id);else if(qSort==="he")l.sort((a,b)=>RK[b.lvl]-RK[a.lvl]||a.id-b.id);else if(qSort==="subject")l.sort((a,b)=>a.cat.localeCompare(b.cat)||RK[a.lvl]-RK[b.lvl]);else if(qSort==="random"){for(let i=l.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[l[i],l[j]]=[l[j],l[i]]}}else l.sort((a,b)=>a.id-b.id);
+qList=l;if(reset){qi=0;qA={}}ctrls();drawQuiz()}
+const score=()=>qList.reduce((s,x)=>s+(qA[x.id]===x.a?1:0),0);
+function drawQuiz(){const box=$("#quiz"),n=qList.length,done=qList.filter(x=>qA[x.id]!==undefined).length,sc=score();
+$("#qBadge").textContent=`${n} question${n===1?"":"s"} active`;$("#qScore").textContent=`Score ${sc} / ${n}`;$("#qSum").textContent=`${qCat} · ${qLvl==="All"?"All levels":qLvl} · Answered ${done}/${n}`;
+$("#dots").innerHTML=qList.map((q,i)=>{const p=qA[q.id],c=p===undefined?(i===qi?"cur":""):(p===q.a?"ok":"no");return `<button class="dot ${c}" data-qj="${i}" aria-label="Question ${i+1}">${i+1}</button>`}).join("");
+if(!n){box.innerHTML='<h3>No questions match these filters</h3><p class="sub" style="margin:8px 0">Choose “All levels” or another subject.</p><button class="btn s" id="qClr">Show all questions</button>';$("#qClr").onclick=()=>{qCat="All";qLvl="All";qSort="default";$("#qSort").value="default";rebuild()};return}
+if(qi>=n){const pct=Math.round(sc/n*100);lastScore=`${sc} / ${n} (${pct}%) · ${qCat}`;store("ob_qscore",lastScore);
+box.innerHTML=`<span class="tag ${pct>=75?"ok":"warn"}">Quiz complete</span><h2 style="margin-top:8px">Final score: ${sc} / ${n} (${pct}%)</h2><div class="pg"><i style="width:100%"></i></div><p style="margin:10px 0">${pct===100?"Perfect score. Outstanding work!":pct>=70?"Well done! Try Hard difficulty next.":"Good practice. Review the explanations and try again."}</p><div class="row"><button class="btn" id="qr">Restart</button><button class="btn o" id="qsh">Shuffle &amp; retry</button><button class="btn o" data-go="profile">View in profile</button></div>`;
+$("#qr").onclick=()=>rebuild();$("#qsh").onclick=()=>{qSort="random";$("#qSort").value="random";rebuild()};if(!drawQuiz.fin){SFX.win()}drawQuiz.fin=true;return}
+drawQuiz.fin=false;const it=qList[qi],pk=qA[it.id],d=pk!==undefined,lc=it.lvl==="Easy"?"ok":it.lvl==="Medium"?"warn":"bad";
+box.innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><div style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">${esc(it.cat)}</span><span class="tag ${lc}">${it.lvl}</span></div><small class="mut"><b>Question ${qi+1} of ${n}</b></small></div><div class="pg"><i style="width:${(qi+(d?1:0))/n*100}%"></i></div><h3 style="margin-top:8px;font-size:1.08rem">${esc(it.q)}</h3>${it.o.map((t,i)=>`<button class="opt ${d?(i===it.a?"ok":i===pk?"no":""):""}" data-qo="${i}">${"ABCD"[i]}. ${esc(t)}</button>`).join("")}${d?`<div class="ex"><b>${pk===it.a?"Correct.":"Not quite."}</b> ${esc(it.e)}</div>`:""}<div class="row" style="justify-content:space-between"><button class="btn o s" id="qP" ${qi===0?"disabled":""}>← Previous</button><button class="btn s" id="qN">${qi===n-1?"Finish &amp; see score":"Next →"}</button></div>`;
+$$("[data-qo]").forEach(b=>b.onclick=()=>{if(qA[it.id]!==undefined)return;qA[it.id]=+b.dataset.qo;(qA[it.id]===it.a?SFX.ok:SFX.bad)();lastScore=`${score()} / ${n} · ${qCat}`;store("ob_qscore",lastScore);drawQuiz()});
+$("#qP").onclick=()=>{if(qi>0){SFX.tap();qi--;drawQuiz()}};$("#qN").onclick=()=>{SFX.tap();qi++;drawQuiz()}}
+$("#cF").onclick=e=>{const b=e.target.closest("[data-qc]");if(b){SFX.tap();qCat=b.dataset.qc;rebuild()}};
+$("#lF").onclick=e=>{const b=e.target.closest("[data-ql]");if(b){SFX.tap();qLvl=b.dataset.ql;rebuild()}};
+$("#qSort").onchange=e=>{qSort=e.target.value;rebuild()};$("#qReset").onclick=()=>{rebuild();toast("Quiz session reset.")};
+$("#dots").onclick=e=>{const b=e.target.closest("[data-qj]");if(b){SFX.tap();qi=+b.dataset.qj;drawQuiz()}};
+// ===== PROFILE =====
+function renderProfile(){const real=!!P,p=real?P:DUMMY,st=real?(P.status||"waiting_payment"):"preview",un=st==="active";
+$("#pHint").textContent=real?"Your registered details and personal weekly schedule.":"Sample data so you can preview the layout. Register to see your own details here.";
+$("#pCta").textContent=real?"View checkout":"Enroll with my details";
+$("#pBody").innerHTML=`<div class="pf"><div><span class="mon" style="display:block;width:56px;height:56px">${MON}</span></div><div style="flex:1;min-width:180px"><span class="tag ${un?"ok":"warn"}">${un?"Active · verified":st==="waiting_verification"?"Pending verification":st==="waiting_payment"?"Awaiting payment":"Sample profile (unverified)"}</span><h3 style="margin:6px 0 2px;font-size:1.2rem">${esc(p.nama)}</h3><small class="mut">${esc(p.kelas||"Grade 12")} · ${esc(p.sekolah||"")}</small></div></div>
+<div class="sg"><div class="st"><small>Package</small><strong>${esc(p.paket||"Live Class Pass")}</strong></div><div class="st"><small>WhatsApp</small><strong>${esc(p.wa||"-")}</strong></div><div class="st"><small>Chapter 2</small><strong style="color:${un?"var(--ok)":"var(--warn)"}">${un?"Unlocked":"Locked (preview)"}</strong></div><div class="st"><small>Latest quiz score</small><strong>${lastScore?esc(lastScore):"No attempt yet"}</strong></div></div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><h3 style="margin:0">Personal class schedule</h3><span class="tag">${SCHED.length} weekly sessions</span></div><p class="sub" style="margin:4px 0">${un?"Your Zoom links are active.":"Join buttons activate once your enrollment is confirmed."}</p>
+${SCHED.map((s,i)=>`<div class="si"><div><span class="tag ${i===0?"ok":""}">${esc(s.day)} · ${esc(s.time)}</span><h3 style="margin:6px 0 2px">${esc(s.title)}</h3><small class="mut">${esc(s.topic)} · ${esc(s.tutor)} · ${esc(s.room)}</small></div>${un?`<button class="btn g s" data-zoom="${esc(s.title)}">Join Zoom</button>`:`<span class="tag warn">${i===0?"Up next (preview)":"Preview"}</span>`}</div>`).join("")}
+<div class="row"><button class="btn" data-go="enroll">${real?"View checkout":"Register your profile"}</button><button class="btn o" data-go="quizzes">Practice in Quiz Bank</button><a class="btn o" target="_blank" rel="noopener" href="${esc(consultWa)}">WhatsApp support</a></div>`}
 // ===== SEARCH =====
-function runSearch() {
-  const raw = $("#q").value.trim(), q = raw.toLowerCase(), resBox = $("#sResults");
-  if (!q) { $("#qinfo").textContent = ""; $("#empty").hidden = true; resBox.hidden = true; resBox.innerHTML = ""; return; }
-  const hits = [];
-  PACKS.forEach(k => { if (`${k.n} ${k.d} ${k.t} package pass price`.toLowerCase().includes(q)) hits.push({tag:"Package", title:`${k.n} (${rp(k.p)})`, sub:k.d, page:"packages"}); });
-  SCHED.forEach(s => { if (`${s.day} ${s.time} ${s.title} ${s.topic} ${s.tutor} schedule live zoom class`.toLowerCase().includes(q)) hits.push({tag:"Live Schedule", title:`${s.title} · ${s.day} ${s.time}`, sub:`${s.topic} (${s.tutor})`, page:"packages"}); });
-  CATS.filter(c => c !== "All").forEach(c => { const items = QZ_BANK.filter(x => x.cat === c); if (c.toLowerCase().includes(q) || items.some(x => `${x.q} ${x.lvl} quiz question`.toLowerCase().includes(q))) hits.push({tag:"Quiz Bank", title:`${c} Practice Set (${items.length} questions)`, sub:"Open with this subject filtered", page:"quizzes", cat:c}); });
-  MODS.forEach(m => { if (`${m.join(" ")} module chapter`.toLowerCase().includes(q)) hits.push({tag:"Study Module", title:m[0], sub:`Chapter 1: ${m[1]}`, page:"quizzes"}); });
-  allTesti.forEach(t => { if (`${t.nama} ${t.info_kelas} ${t.komentar} review testimonial`.toLowerCase().includes(q)) hits.push({tag:"Testimonial", title:`${t.nama} (${t.info_kelas})`, sub:t.komentar, page:"home"}); });
-  $("#qinfo").textContent = `Found ${hits.length} result${hits.length === 1 ? "" : "s"} for “${raw}”`;
-  $("#empty").hidden = hits.length > 0; resBox.hidden = hits.length === 0;
-  resBox.innerHTML = hits.slice(0, 6).map(h => `<button type="button" class="s-item" data-sgo="${esc(h.page)}" ${h.cat ? `data-scat="${esc(h.cat)}"` : ""}><div><span class="tag" style="margin-bottom:4px">${esc(h.tag)}</span><strong style="display:block">${esc(h.title)}</strong><small style="color:var(--mut)">${esc(h.sub)}</small></div><span style="color:var(--pri);font-weight:800">&rarr;</span></button>`).join("");
-}
-$("#q").oninput = runSearch; $("#sForm").onsubmit = e => { e.preventDefault(); runSearch(); };
-
-// ===== RENDER STATUS & CHECKOUT =====
-function render() {
-  const realSt = P?.status || "none", viewSt = coPreviewMode === "real" ? realSt : coPreviewMode, isPreview = coPreviewMode !== "real", isActiveView = viewSt === "active";
-  $("#stat").textContent = active() ? "Active" : realSt === "waiting_verification" ? "Pending Verification" : realSt === "waiting_payment" ? "Awaiting Payment" : "Not Enrolled";
-  $("#stat").className = "tag " + (active() ? "ok" : realSt === "none" ? "" : "warn");
-  $("#mods").innerHTML = MODS.map(m => card(`<span class="tag">Module</span><h3>${esc(m[0])}</h3><ul class="ch"><li>Chapter 1: ${esc(m[1])} <strong>(Free)</strong></li><li>Chapter 2: <span class="${active() ? "" : "lock"}">${esc(m[2])}</span> ${active() ? '<span class="tag ok">Unlocked</span>' : '<span class="tag warn">Locked</span>'}</li></ul>${active() ? '<span class="tag ok">Full Access Active</span>' : '<button class="btn o sm" type="button" data-go="enroll">Unlock Chapter 2</button>'}`)).join("");
-
-  const pkObj = PACKS.find(k => k.n === (P?.paket || $("#regPack").value)) || PACKS[0];
-  const orderCode = P?.orderId || ("#ODY-" + (P?.wa ? P.wa.slice(-4) : "2609"));
-  $("#coModeBadge").textContent = isPreview ? "Preview Mode" : "Live Status";
-  $("#coModeBadge").className = "tag " + (isPreview ? "warn" : active() ? "ok" : "");
-  $("#coOrderId").textContent = orderCode;
-  $("#coStudent").textContent = P ? `${P.nama} (${P.kelas || "Student"})` : (isPreview ? `${DUMMY_PROFILE.nama} (Sample)` : "Not registered yet");
-  $("#coPack").textContent = `${pkObj.n} · ${pkObj.dur}`;
-  $("#coAmt").textContent = rp(P?.total || pkObj.p);
-  $("#st1").className = "step " + (viewSt === "none" ? "on" : "done");
-  $("#st2").className = "step " + (viewSt === "waiting_payment" ? "on" : (viewSt === "waiting_verification" || viewSt === "active") ? "done" : "");
-  $("#st3").className = "step " + (viewSt === "active" ? "done" : viewSt === "waiting_verification" ? "on" : "");
-  $("#coNone").hidden = viewSt !== "none"; $("#coPay").hidden = viewSt !== "waiting_payment";
-  $("#coWait").hidden = viewSt !== "waiting_verification"; $("#coDone").hidden = !isActiveView;
-  $("#lockIcon").classList.toggle("open", isActiveView);
-  $("#lockTitle").textContent = isActiveView ? "Chapter 2 Modules Are Unlocked" : "Chapter 2 Modules Are Currently Locked";
-  $("#lockSub").textContent = isActiveView ? "Your account is active. You now have full access to every chapter module and live class." : "Once your transfer is confirmed, full Chapter 2 access and live Zoom links unlock automatically.";
-
-  const sName = P?.nama || DUMMY_PROFILE.nama, sWa = P?.wa || DUMMY_PROFILE.wa, sSchool = P?.sekolah || DUMMY_PROFILE.sekolah, sGrade = P?.kelas || DUMMY_PROFILE.kelas, sProof = P?.bukti || "Nadia Putri (QRIS)", sTotal = rp(P?.total || pkObj.p);
-  $("#coProofText").textContent = `Submitted sender reference: ${sProof}`;
-  $("#waLink").href = waUrl(`Hello Odyssey Learning! I am ${sName} (${sGrade}, ${sSchool} | WA: ${sWa}). I have transferred ${sTotal} for ${pkObj.n} (${orderCode}). Sender: ${sProof}. Here is my receipt:`);
-  $("#mailLink").href = mailUrl(`Payment Confirmation ${orderCode} — ${sName} (${pkObj.n})`, `Hello Odyssey Learning Team,\n\nOrder Reference: ${orderCode}\nStudent: ${sName} (${sGrade}, ${sSchool})\nWhatsApp: ${sWa}\nPackage: ${pkObj.n} (${sTotal})\nSender: ${sProof}\n\nI have attached my transfer receipt. Thank you!`);
-  renderProfilePage();
-}
-
-// ===== GLOBAL CLICKS & CHECKOUT TABS =====
-document.addEventListener("click", e => {
-  const goBtn = e.target.closest("[data-go]");
-  if (goBtn) { e.preventDefault(); if (goBtn.closest("#chat")) $("#chat").hidden = true; goPage(goBtn.dataset.go); return; }
-  const sHit = e.target.closest("[data-sgo]");
-  if (sHit) { if (sHit.dataset.scat) { qCat = sHit.dataset.scat; qLvl = "All"; rebuildQuiz(true); } goPage(sHit.dataset.sgo); return; }
-  const closeBtn = e.target.closest("[data-close]"); if (closeBtn) closeModal(closeBtn.dataset.close);
-  const packBtn = e.target.closest("[data-pack]");
-  if (packBtn) { $("#regPack").value = packBtn.dataset.pack; coPreviewMode = "real"; syncPreviewTabs(); render(); goPage("enroll"); toast(`${packBtn.dataset.pack} selected. Complete your registration below.`); }
-  if (e.target.closest("[data-chat]")) toggleChat();
-  const copyBtn = e.target.closest("[data-copy]"); if (copyBtn) { navigator.clipboard?.writeText(copyBtn.dataset.copy).catch(() => {}); toast(`Copied ${copyBtn.dataset.copy} to clipboard.`); }
-  const zoomBtn = e.target.closest("[data-join-zoom]"); if (zoomBtn) toast(`Launching Zoom session for ${zoomBtn.dataset.joinZoom}…`);
-});
-$("#openTestiBtn").onclick = () => openModal("testiModal");
-
-function syncPreviewTabs() { $$("#coPreviewSeg button").forEach(b => b.classList.toggle("on", b.dataset.coMode === coPreviewMode)); }
-$("#coPreviewSeg").onclick = e => { const b = e.target.closest("[data-co-mode]"); if (b) { coPreviewMode = b.dataset.coMode; syncPreviewTabs(); render(); } };
-$("#tryPreviewPay").onclick = () => { coPreviewMode = "waiting_payment"; syncPreviewTabs(); render(); };
-$("#payMethodSeg").onclick = e => { const b = e.target.closest("[data-pay]"); if (b) { $$("#payMethodSeg button").forEach(x => x.classList.toggle("on", x === b)); $("#payQris").hidden = b.dataset.pay !== "qris"; $("#payBank").hidden = b.dataset.pay !== "bank"; } };
-$("#regPack").onchange = () => { if (!P) render(); };
-
-// ===== SUPABASE + WEB3FORMS SUBMISSION =====
-async function save(patch) {
-  P = { ...(P || {}), ...patch }; store("ob_profile", P); render();
-  try {
-    await sbFetch("/odyssey_students?on_conflict=wa", {
-      method:"POST", headers:{Prefer:"resolution=merge-duplicates,return=minimal"},
-      body: JSON.stringify({wa:P.wa, nama:P.nama, sekolah:P.sekolah, kelas:P.kelas, data_json:P, updated_at:new Date().toISOString()})
-    });
-  } catch {}
-}
-
-$("#regForm").onsubmit = async e => {
-  e.preventDefault(); if (busy) return;
-  const f = new FormData(e.target), nama = String(f.get("nama") || "").trim(), wa = String(f.get("wa") || "").replace(/\D/g, ""), sekolah = String(f.get("sekolah") || "").trim(), brief = String(f.get("brief") || "").trim();
-  if (nama.length < 2) return toast("Please enter your full name.");
-  if (wa.length < 9 || wa.length > 15) return toast("Please enter a valid WhatsApp number (9–15 digits).");
-  if (sekolah.length < 2) return toast("Please enter your school name.");
-
-  busy = true; $("#regBtn").disabled = true; $("#regBtn").textContent = "Saving…";
-  const pk = PACKS.find(k => k.n === f.get("paket")) || PACKS[0], orderId = "#ODY-" + wa.slice(-4);
-  coPreviewMode = "real"; syncPreviewTabs();
-  await save({nama, wa, sekolah, kelas:f.get("kelas"), paket:pk.n, total:pk.p, orderId, brief, status:"waiting_payment", bukti:""});
-  await sendWeb3Form(`New Student Registration — ${nama} (${pk.n})`, {
-    Type: "Student Registration",
-    Order_ID: orderId,
-    Name: nama,
-    WhatsApp: wa,
-    School: sekolah,
-    Grade: f.get("kelas"),
-    Package: `${pk.n} (${rp(pk.p)})`,
-    Brief: brief || "-"
-  });
-  busy = false; $("#regBtn").disabled = false; $("#regBtn").textContent = "Register & Continue";
-  toast("Registration saved! Please review payment details in Checkout.");
-  $("#checkout").scrollIntoView({behavior:"smooth"});
-};
-
-$("#sendBtn").onclick = async () => {
-  if (busy) return;
-  if (!P) { toast("You are in preview mode. Please complete the registration form first."); $("#rn").focus(); return; }
-  const sender = $("#sender").value.trim(), via = $("#payVia").value, note = $("#payNote").value.trim();
-  if (sender.length < 2) return toast("Please enter the sender name shown on your transfer receipt.");
-
-  busy = true; $("#sendBtn").disabled = true; $("#sendBtn").textContent = "Submitting…";
-  const proofStr = `${sender} (${via}${note ? " · " + note : ""})`;
-  coPreviewMode = "real"; syncPreviewTabs();
-  await save({status:"waiting_verification", bukti:proofStr});
-  const sentEmail = await sendWeb3Form(`Payment Submitted ${P.orderId} — ${P.nama}`, {
-    Type: "Payment Verification Submission",
-    Order_ID: P.orderId,
-    Name: P.nama,
-    WhatsApp: P.wa,
-    Package: `${P.paket} (${rp(P.total)})`,
-    Sender_Name: sender,
-    Channel: via,
-    Note: note || "-"
-  });
-  busy = false; $("#sendBtn").disabled = false; $("#sendBtn").textContent = "I Have Transferred — Submit for Verification";
-  $("#sender").value = ""; $("#payNote").value = "";
-  toast(sentEmail ? "Submitted & email notification sent to Odyssey team!" : "Submitted! Send your receipt via WhatsApp or Email Draft below.");
-};
-
+function runSearch(){const raw=$("#q").value.trim(),q=raw.toLowerCase(),box=$("#sRes");if(!q){$("#qinfo").textContent="";box.innerHTML="";return}
+const h=[];PACKS.forEach(k=>{if(`${k.n} ${k.d} ${k.t} package pass price`.toLowerCase().includes(q))h.push({t:"Package",ti:`${k.n} (${rp(k.p)})`,s:k.d,pg:"packages"})});
+SCHED.forEach(s=>{if(`${s.day} ${s.time} ${s.title} ${s.topic} ${s.tutor} schedule live zoom class`.toLowerCase().includes(q))h.push({t:"Live class",ti:`${s.title} · ${s.day} ${s.time}`,s:`${s.topic} (${s.tutor})`,pg:"packages"})});
+CATS.filter(c=>c!=="All").forEach(c=>{const it=QR.filter(x=>x.cat===c);if(c.toLowerCase().includes(q)||it.some(x=>`${x.q} ${x.lvl} quiz`.toLowerCase().includes(q)))h.push({t:"Quiz bank",ti:`${c} (${it.length} questions)`,s:"Open with this subject selected",pg:"quizzes",c})});
+MODS.forEach(m=>{if(`${m.join(" ")} module chapter`.toLowerCase().includes(q))h.push({t:"Module",ti:m[0],s:"Chapter 1: "+m[1],pg:"quizzes"})});
+allT.forEach(t=>{if(`${t.nama} ${t.info_kelas} ${t.komentar} review`.toLowerCase().includes(q))h.push({t:"Review",ti:`${t.nama} (${t.info_kelas})`,s:t.komentar,pg:"home"})});
+$("#qinfo").textContent=h.length?`Found ${h.length} result${h.length===1?"":"s"} for “${raw}”`:`No results for “${raw}”. Try “Study Pass”, “Mathematics”, “UTBK” or “Zoom”.`;
+box.innerHTML=h.slice(0,6).map(x=>`<button class="hit" data-sgo="${x.pg}" ${x.c?`data-sc="${esc(x.c)}"`:""}><div><span class="tag" style="margin-bottom:4px">${x.t}</span><strong style="display:block">${esc(x.ti)}</strong><small class="mut">${esc(x.s)}</small></div><b style="color:var(--pri)">→</b></button>`).join("")}
+$("#q").oninput=runSearch;$("#sForm").onsubmit=e=>{e.preventDefault();runSearch()};
+// ===== CHECKOUT RENDER =====
+function render(){const real=P?.status||"none",v=pv==="real"?real:pv,prev=pv!=="real",un=v==="active";
+$("#stat").textContent=active()?"Active":real==="waiting_verification"?"Pending Verification":real==="waiting_payment"?"Awaiting Payment":"Not Enrolled";$("#stat").className="tag "+(active()?"ok":real==="none"?"":"warn");
+$("#mods").innerHTML=MODS.map(m=>card(`<span class="tag">Module</span><h3>${esc(m[0])}</h3><ul class="ch"><li>Chapter 1: ${esc(m[1])} <b>(Free)</b></li><li>Chapter 2: <span class="${active()?"":"lock"}">${esc(m[2])}</span> ${active()?'<span class="tag ok">Unlocked</span>':'<span class="tag warn">Locked</span>'}</li></ul>${active()?'<span class="tag ok">Full access active</span>':'<button class="btn o s" data-go="enroll">Unlock Chapter 2</button>'}`)).join("");
+const pk=PACKS.find(k=>k.n===(P?.paket||$("#regPack").value))||PACKS[0],oc=P?.orderId||("#ODY-"+(P?.wa?P.wa.slice(-4):"2609"));
+$("#mode").textContent=prev?"Preview mode":"Live status";$("#mode").className="tag "+(prev?"warn":active()?"ok":"");$("#oId").textContent=oc;$("#oStu").textContent=P?`${P.nama} (${P.kelas||"Student"})`:(prev?DUMMY.nama+" (sample)":"Not registered yet");$("#oPack").textContent=`${pk.n} · ${pk.dur}`;$("#oAmt").textContent=rp(P?.total||pk.p);
+$("#s1").className="step "+(v==="none"?"on":"done");$("#s2").className="step "+(v==="waiting_payment"?"on":(v==="waiting_verification"||un)?"done":"");$("#s3").className="step "+(un?"done":v==="waiting_verification"?"on":"");
+$("#cNone").hidden=v!=="none";$("#cPay").hidden=v!=="waiting_payment";$("#cWait").hidden=v!=="waiting_verification";$("#cDone").hidden=!un;
+$("#lockT").textContent=un?"🔓 Chapter 2 modules are unlocked. You have full access to every chapter and live class.":"🔒 Chapter 2 modules are locked until your payment is confirmed.";
+const nm=P?.nama||DUMMY.nama,wa=P?.wa||DUMMY.wa,sc=P?.sekolah||DUMMY.sekolah,gr=P?.kelas||DUMMY.kelas,pf=P?.bukti||"Nadia Putri (QRIS)",tt=rp(P?.total||pk.p);
+$("#proof").textContent="Sender reference: "+pf;
+$("#waLink").href=waUrl(`Hello Odyssey Learning! I am ${nm} (${gr}, ${sc} | WA: ${wa}). I paid ${tt} for ${pk.n} (${oc}). Sender: ${pf}. Here is my receipt:`);
+$("#mailLink").href=mailUrl(`Payment confirmation ${oc} — ${nm} (${pk.n})`,`Hello Odyssey Learning Team,\n\nOrder: ${oc}\nStudent: ${nm} (${gr}, ${sc})\nWhatsApp: ${wa}\nPackage: ${pk.n} (${tt})\nSender: ${pf}\n\nMy receipt is attached. Thank you!`);
+if(cur==="profile")renderProfile()}
+const syncPv=()=>$$("#pvSeg button").forEach(b=>b.classList.toggle("on",b.dataset.pv===pv));
+$("#pvSeg").onclick=e=>{const b=e.target.closest("[data-pv]");if(b){SFX.tap();pv=b.dataset.pv;syncPv();render()}};
+$("#tryPay").onclick=()=>{pv="waiting_payment";syncPv();render()};
+$("#pmSeg").onclick=e=>{const b=e.target.closest("[data-pm]");if(b){SFX.tap();$$("#pmSeg button").forEach(x=>x.classList.toggle("on",x===b));$("#pQ").hidden=b.dataset.pm!=="qris";$("#pB").hidden=b.dataset.pm!=="bank"}};
+$("#regPack").onchange=()=>{if(!P)render()};
+// ===== GLOBAL CLICKS =====
+document.addEventListener("click",e=>{
+const g=e.target.closest("[data-go]");if(g){e.preventDefault();SFX.tap();if(g.closest("#chat"))$("#chat").hidden=true;goPage(g.dataset.go);return}
+const s=e.target.closest("[data-sgo]");if(s){SFX.tap();if(s.dataset.sc){qCat=s.dataset.sc;qLvl="All";rebuild()}goPage(s.dataset.sgo);return}
+const pb=e.target.closest("[data-pack]");if(pb){SFX.tap();$("#regPack").value=pb.dataset.pack;pv="real";syncPv();render();goPage("enroll");toast(pb.dataset.pack+" selected. Complete your registration.")}
+if(e.target.closest(".bub"))SFX.tap();
+if(e.target.closest("[data-chat]")){SFX.tap();toggleChat()}
+const c=e.target.closest("[data-copy]");if(c){navigator.clipboard?.writeText(c.dataset.copy).catch(()=>{});toast("Copied "+c.dataset.copy)}
+const z=e.target.closest("[data-zoom]");if(z)toast("Launching Zoom for "+z.dataset.zoom+"…")});
+// ===== SAVE / FORMS =====
+async function save(patch){P={...(P||{}),...patch};store("ob_profile",P);render();try{await sbFetch("/odyssey_students?on_conflict=wa",{method:"POST",headers:{Prefer:"resolution=merge-duplicates,return=minimal"},body:JSON.stringify({wa:P.wa,nama:P.nama,sekolah:P.sekolah,kelas:P.kelas,data_json:P,updated_at:new Date().toISOString()})})}catch{}}
+$("#regForm").onsubmit=async e=>{e.preventDefault();if(busy)return;const f=new FormData(e.target),nama=String(f.get("nama")||"").trim(),wa=String(f.get("wa")||"").replace(/\D/g,""),sekolah=String(f.get("sekolah")||"").trim(),brief=String(f.get("brief")||"").trim();
+if(nama.length<2)return toast("Please enter your full name.");if(wa.length<9||wa.length>15)return toast("Please enter a valid WhatsApp number (9–15 digits).");if(sekolah.length<2)return toast("Please enter your school name.");
+busy=true;$("#regBtn").disabled=true;$("#regBtn").textContent="Saving…";const pk=PACKS.find(k=>k.n===f.get("paket"))||PACKS[0],orderId="#ODY-"+wa.slice(-4);pv="real";syncPv();
+await save({nama,wa,sekolah,kelas:f.get("kelas"),paket:pk.n,total:pk.p,orderId,brief,status:"waiting_payment",bukti:""});
+await sendWeb3Form(`New student registration — ${nama} (${pk.n})`,{Type:"Student Registration",Order_ID:orderId,Name:nama,WhatsApp:wa,School:sekolah,Grade:f.get("kelas"),Package:`${pk.n} (${rp(pk.p)})`,Brief:brief||"-"});
+busy=false;$("#regBtn").disabled=false;$("#regBtn").textContent="Register & continue";SFX.win();toast("Registration saved! Review your payment details.");$("#checkout").scrollIntoView({behavior:"smooth"})};
+$("#sendBtn").onclick=async()=>{if(busy)return;if(!P){toast("Preview mode: complete the registration form first.");$("#rn").focus();return}
+const sender=$("#sender").value.trim(),via=$("#payVia").value,note=$("#payNote").value.trim();if(sender.length<2)return toast("Enter the sender name shown on your receipt.");
+busy=true;$("#sendBtn").disabled=true;$("#sendBtn").textContent="Submitting…";pv="real";syncPv();
+await save({status:"waiting_verification",bukti:`${sender} (${via}${note?" · "+note:""})`});
+const ok=await sendWeb3Form(`Payment submitted ${P.orderId} — ${P.nama}`,{Type:"Payment Verification",Order_ID:P.orderId,Name:P.nama,WhatsApp:P.wa,Package:`${P.paket} (${rp(P.total)})`,Sender_Name:sender,Channel:via,Note:note||"-"});
+busy=false;$("#sendBtn").disabled=false;$("#sendBtn").textContent="I have paid — submit for verification";$("#sender").value="";$("#payNote").value="";SFX.win();
+toast(ok?"Submitted! Email notification sent to the Odyssey team.":"Submitted! Send your receipt via WhatsApp or email below.")};
 // ===== TESTIMONIALS =====
-function renderTestimonials(list) {
-  allTesti = list;
-  $("#testiList").innerHTML = list.map(t => card(`<div class="stars" aria-label="Rating ${Math.min(5, Math.max(1, +t.rating || 5))} out of 5">${"★".repeat(Math.min(5, Math.max(1, +t.rating || 5)))}</div><p>“${esc(t.komentar)}”</p><div style="margin-top:auto;padding-top:6px"><strong style="display:block">${esc(t.nama)}</strong><small style="color:var(--mut)">${esc(t.info_kelas)}</small></div>`)).join("");
-}
-async function loadT() {
-  renderTestimonials([...ls("ob_local_testi", []), ...TESTI0]);
-  try {
-    const r = await sbFetch("/odyssey_testimonials?select=id,nama,info_kelas,rating,komentar,created_at&order=created_at.desc&limit=12");
-    if (Array.isArray(r) && r.length) renderTestimonials([...r, ...TESTI0]);
-  } catch {}
-}
-$("#tForm").onsubmit = async e => {
-  e.preventDefault(); if (busy) return;
-  const nama = $("#tn").value.trim(), info_kelas = $("#tc").value.trim(), rating = +$("#tr").value || 5, komentar = $("#tm").value.trim();
-  if (nama.length < 2) return toast("Please enter your name.");
-  if (info_kelas.length < 2) return toast("Please enter your class and school.");
-  if (komentar.length < 5) return toast("Please write a short comment (at least 5 characters).");
-  busy = true; $("#tSubBtn").disabled = true; $("#tSubBtn").textContent = "Submitting…";
-  const payload = {nama, info_kelas, rating, komentar};
-  try { await sbFetch("/odyssey_testimonials", {method:"POST", headers:{Prefer:"return=minimal"}, body:JSON.stringify(payload)}); }
-  catch { const localT = ls("ob_local_testi", []); localT.unshift(payload); store("ob_local_testi", localT); }
-  e.target.reset(); closeModal("testiModal"); toast("Thank you! Your review has been added.");
-  await loadT(); busy = false; $("#tSubBtn").disabled = false; $("#tSubBtn").textContent = "Submit Testimonial";
-};
-
-// ===== NEWSLETTER SUBSCRIBER OPT-IN (WEB3FORMS + SUPABASE) =====
-$("#subForm").onsubmit = async e => {
-  e.preventDefault(); if (busy) return;
-  const nama = $("#sn").value.trim(), email = $("#se").value.trim().toLowerCase(), ok = $("#subOk");
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return toast("Please enter a valid email address.");
-  const subs = ls("ob_subs", []);
-  if (subs.includes(email)) { ok.hidden = false; ok.textContent = "You are already subscribed to Odyssey Newsletter."; return; }
-  busy = true; $("#subBtn").disabled = true; $("#subBtn").textContent = "Subscribing…";
-  await Promise.allSettled([
-    sbFetch("/odyssey_subscribers", {method:"POST", headers:{Prefer:"return=minimal"}, body:JSON.stringify({email, nama, minat:"Newsletter Opt-In"})}),
-    sendWeb3Form("New Newsletter Subscriber — Odyssey Learning", {Type:"Newsletter Subscriber (Free Quizzes & Promo)", Name:nama || "-", Email:email})
-  ]);
-  subs.push(email); store("ob_subs", subs);
-  ok.hidden = false; ok.textContent = "Subscribed! Free practice sets and study updates are on the way.";
-  toast("Subscribed to Odyssey Newsletter!"); e.target.reset();
-  busy = false; $("#subBtn").disabled = false; $("#subBtn").textContent = "Subscribe";
-};
-
-// ===== SMART BOT ASSISTANT =====
-function appendBotMsg(text, isUser = false, actionsHtml = "") {
-  const area = $("#msgs");
-  area.insertAdjacentHTML("beforeend", `<div class="m ${isUser ? "me" : "bo"}">${esc(text)}${actionsHtml ? `<div class="bot-actions">${actionsHtml}</div>` : ""}<small>${isUser ? "You" : "Odyssey Bot"} · ${hm()}</small></div>`);
-  area.scrollTop = area.scrollHeight;
-}
-function getBotReply(raw) {
-  const q = raw.toLowerCase();
-  if (/(price|harga|cost|paket|package|pass|utbk|biaya|murah)/.test(q))
-    return {text:"We offer three 30-day plans: Study Pass (Rp 75.000), Live Class Pass with 8 Zoom sessions (Rp 250.000), and UTBK Booster (Rp 350.000).", actions:`<button type="button" class="btn sm" data-go="packages">Open Packages &rarr;</button><a class="btn o sm" target="_blank" rel="noopener" href="${esc(waUrl("Hello Odyssey Learning, I would like to ask about your study packages."))}">Ask on WhatsApp</a>`};
-  if (/(schedule|jadwal|zoom|live|class|kelas|tutor|time|jam)/.test(q))
-    return {text:"Live Zoom classes run every Monday (Math), Wednesday (Science), Friday (English), and Saturday (UTBK Reasoning) in WITA.", actions:`<button type="button" class="btn sm" data-go="packages">View Schedule &rarr;</button><button type="button" class="btn o sm" data-go="profile">Student Profile</button>`};
-  if (/(quiz|kuis|soal|practice|latihan|test|module|modul|chapter|bab)/.test(q))
-    return {text:"Our Quiz Bank includes 18 interactive questions across 5 subjects with difficulty filters and instant explanations.", actions:`<button type="button" class="btn sm" data-go="quizzes">Open Quiz Bank &rarr;</button>`};
-  if (/(profile|profil|account|akun|score|skor)/.test(q))
-    return {text:"You can preview your Student Profile, latest quiz score, and personal weekly schedule anytime.", actions:`<button type="button" class="btn sm" data-go="profile">Open Student Profile &rarr;</button>`};
-  if (/(enroll|register|daftar|order|pesan|pay|bayar|qris|transfer|checkout|beli)/.test(q))
-    return {text:"Fill out the registration form, scan QRIS or transfer details, and confirm via WhatsApp or Email.", actions:`<button type="button" class="btn sm" data-go="enroll">Go to Enroll &amp; Checkout &rarr;</button>`};
-  if (/(email|mail|draft|newsletter|subscribe|promo)/.test(q))
-    return {text:"Open a pre-filled Email Draft right away, or join the Newsletter Opt-In on the Home page for free practice sets.", actions:`<a class="btn sm" href="${esc(consultMail)}">Open Email Draft</a><button type="button" class="btn o sm" data-go="home">Go to Newsletter</button>`};
-  return {text:"For more specific questions, chat with our team directly on WhatsApp (0813-5276-3395) or send an Email Draft—we reply promptly.", actions:`<a class="btn g sm" target="_blank" rel="noopener" href="${esc(waUrl(`Hello Odyssey Learning! I wanted to ask: "${raw}"`))}">WhatsApp (0813-5276-3395)</a><a class="btn o sm" href="${esc(mailUrl("Question from Odyssey Learning Website", `Hello Odyssey Learning Team,\n\nI have a question:\n${raw}\n\nThank you!`))}">Email Draft</a>`};
-}
-function handleBotQuery(text) {
-  const clean = text.trim(); if (!clean) return;
-  appendBotMsg(clean, true);
-  const reply = getBotReply(clean);
-  setTimeout(() => appendBotMsg(reply.text, false, reply.actions), 200);
-}
-function toggleChat() {
-  const box = $("#chat"), opening = box.hidden; box.hidden = !opening;
-  if (opening) {
-    if (!botInitialized) { botInitialized = true; appendBotMsg("Hello! I am the Odyssey Assistant. Tap a topic below or ask about prices, schedules, quizzes, or enrollment.", false); }
-    $("#chatIn").focus();
-  }
-}
-$("#botQuick").onclick = e => { const b = e.target.closest("[data-ask]"); if (b) handleBotQuery(b.dataset.ask); };
-$("#chatForm").onsubmit = e => { e.preventDefault(); const i = $("#chatIn"), t = i.value.trim(); if (!t) return; i.value = ""; handleBotQuery(t); };
-
+function renderT(l){allT=l;$("#testi").innerHTML=l.map(t=>{const r=Math.min(5,Math.max(1,+t.rating||5));return card(`<div class="stars" aria-label="Rating ${r} of 5">${"★".repeat(r)}</div><p>“${esc(t.komentar)}”</p><div style="margin-top:auto"><strong style="display:block">${esc(t.nama)}</strong><small class="mut">${esc(t.info_kelas)}</small></div>`)}).join("")}
+async function loadT(){renderT([...ls("ob_local_testi",[]),...TESTI0]);try{const r=await sbFetch("/odyssey_testimonials?select=id,nama,info_kelas,rating,komentar,created_at&order=created_at.desc&limit=12");if(Array.isArray(r)&&r.length)renderT([...r,...TESTI0])}catch{}}
+$("#tForm").onsubmit=async e=>{e.preventDefault();if(busy)return;const nama=$("#tn").value.trim(),info_kelas=$("#tc").value.trim(),rating=+$("#tr").value||5,komentar=$("#tm").value.trim();
+if(nama.length<2)return toast("Please enter your name.");if(info_kelas.length<2)return toast("Please enter your class and school.");if(komentar.length<5)return toast("Please write at least 5 characters.");
+busy=true;$("#tBtn").disabled=true;$("#tBtn").textContent="Submitting…";const pl={nama,info_kelas,rating,komentar};
+try{await sbFetch("/odyssey_testimonials",{method:"POST",headers:{Prefer:"return=minimal"},body:JSON.stringify(pl)})}catch{const l=ls("ob_local_testi",[]);l.unshift(pl);store("ob_local_testi",l)}
+e.target.reset();$("#tModal").close();SFX.win();toast("Thank you! Your review was added.");await loadT();busy=false;$("#tBtn").disabled=false;$("#tBtn").textContent="Submit review"};
+$("#subForm").onsubmit=async e=>{e.preventDefault();if(busy)return;const nama=$("#sn").value.trim(),email=$("#se").value.trim().toLowerCase(),ok=$("#subOk");
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email))return toast("Please enter a valid email address.");
+const subs=ls("ob_subs",[]);if(subs.includes(email)){ok.hidden=false;ok.textContent="You are already subscribed.";return}
+busy=true;$("#subBtn").disabled=true;$("#subBtn").textContent="Subscribing…";
+await Promise.allSettled([sbFetch("/odyssey_subscribers",{method:"POST",headers:{Prefer:"return=minimal"},body:JSON.stringify({email,nama,minat:"Newsletter Opt-In"})}),sendWeb3Form("New newsletter subscriber — Odyssey Learning",{Type:"Newsletter Subscriber",Name:nama||"-",Email:email})]);
+subs.push(email);store("ob_subs",subs);ok.hidden=false;ok.textContent="Subscribed! Free practice sets are on the way.";SFX.win();toast("Subscribed to the Odyssey newsletter!");e.target.reset();busy=false;$("#subBtn").disabled=false;$("#subBtn").textContent="Subscribe"};
+// ===== BOT =====
+function botMsg(t,user=false,act=""){const a=$("#msgs");a.insertAdjacentHTML("beforeend",`<div class="mg ${user?"me":"bo"}">${esc(t)}${act?`<div class="ba">${act}</div>`:""}<small>${user?"You":"Odyssey Bot"} · ${hm()}</small></div>`);a.scrollTop=a.scrollHeight}
+function reply(raw){const q=raw.toLowerCase(),B=(p,l,c="")=>`<button class="btn ${c} s" data-go="${p}">${l}</button>`;
+if(/(price|harga|cost|paket|package|pass|utbk|biaya)/.test(q))return{t:"We offer three 30-day plans: Study Pass (Rp 75.000), Live Class Pass with 8 Zoom sessions (Rp 250.000) and UTBK Booster (Rp 350.000).",a:B("packages","Open packages")};
+if(/(schedule|jadwal|zoom|live|class|kelas|tutor|time)/.test(q))return{t:"Live Zoom classes run every Monday (Math), Wednesday (Science), Friday (English) and Saturday (UTBK Reasoning), in WITA.",a:B("packages","View schedule")+B("profile","My profile","o")};
+if(/(quiz|kuis|soal|practice|test|module|chapter)/.test(q))return{t:"The Quiz Bank has 18 questions across 5 subjects, with difficulty filters and instant explanations.",a:B("quizzes","Open quiz bank")};
+if(/(profile|account|score|skor)/.test(q))return{t:"Preview your student profile, latest quiz score and weekly schedule anytime.",a:B("profile","Open profile")};
+if(/(enroll|register|daftar|order|pay|bayar|qris|transfer|checkout)/.test(q))return{t:"Fill in the registration form, pay by QRIS or transfer, then confirm on WhatsApp or by email.",a:B("enroll","Go to enroll & checkout")};
+if(/(email|mail|newsletter|subscribe|promo)/.test(q))return{t:"Open a pre-filled email draft, or join the newsletter on the Home page for free practice sets.",a:`<a class="btn s" href="${esc(consultMail)}">Email draft</a>`+B("home","Newsletter","o")};
+return{t:"For other questions, chat with our team on WhatsApp (0813-5276-3395) or send an email. We reply promptly.",a:`<a class="btn g s" target="_blank" rel="noopener" href="${esc(waUrl(`Hello Odyssey Learning! I wanted to ask: "${raw}"`))}">WhatsApp</a><a class="btn o s" href="${esc(mailUrl("Question from Odyssey Learning website",`Hello Odyssey Learning Team,\n\n${raw}\n\nThank you!`))}">Email draft</a>`}}
+function ask(t){t=t.trim();if(!t)return;botMsg(t,true);const r=reply(t);setTimeout(()=>botMsg(r.t,false,r.a),200)}
+function toggleChat(){const b=$("#chat"),o=b.hidden;b.hidden=!o;if(o){if(!botInit){botInit=true;botMsg("Hello! I'm the Odyssey Assistant. Tap a topic or ask about prices, schedules, quizzes or enrollment.")}$("#cIn").focus()}}
+$("#bq").onclick=e=>{const b=e.target.closest("[data-ask]");if(b){SFX.tap();ask(b.dataset.ask)}};
+$("#cForm").onsubmit=e=>{e.preventDefault();const i=$("#cIn"),t=i.value.trim();if(!t)return;i.value="";SFX.tap();ask(t)};
 // ===== INIT =====
-if (P) { $("#rn").value = P.nama || ""; $("#rw").value = P.wa || ""; $("#rs").value = P.sekolah || ""; if (P.kelas) $("#rk").value = P.kelas; if (P.paket) $("#regPack").value = P.paket; if (P.brief) $("#rNote").value = P.brief; }
-rebuildQuiz(true); render(); loadT();
-const initHash = location.hash.replace("#", "");
-goPage(PAGES.includes(initHash) ? initHash : "home", false);
+if(P){$("#rn").value=P.nama||"";$("#rw").value=P.wa||"";$("#rs").value=P.sekolah||"";if(P.kelas)$("#rk").value=P.kelas;if(P.paket)$("#regPack").value=P.paket;if(P.brief)$("#rNote").value=P.brief}
+rebuild();render();loadT();const h0=location.hash.slice(1);goPage(PAGES.includes(h0)?h0:"home",false);
 </script>
 </body>
 </html>
