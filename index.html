@@ -4,171 +4,182 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light only">
-<meta name="description" content="Odyssey Learning: online tutoring, live Zoom classes, a practice quiz bank and chapter modules for high school and UTBK students.">
-<title>Odyssey Learning — Online Tutoring, Practice Quizzes &amp; Live Classes</title>
+<meta name="theme-color" content="#f5f9fc">
+<meta name="description" content="Odyssey Learning: online tutoring with live Zoom classes, an 18-question practice quiz bank and chapter modules for high school and UTBK students.">
+<title>Odyssey Learning | Online Tutoring, Practice Quizzes &amp; Live Classes</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cellipse cx='50' cy='58' rx='36' ry='34' fill='%2346c2d4'/%3E%3Ccircle cx='38' cy='50' r='10' fill='%23fff'/%3E%3Ccircle cx='62' cy='50' r='10' fill='%23fff'/%3E%3Ccircle cx='40' cy='52' r='5' fill='%2314303a'/%3E%3Ccircle cx='60' cy='52' r='5' fill='%2314303a'/%3E%3C/svg%3E">
 <style>
-:root{color-scheme:light only;--ink:#132a33;--mut:#56727d;--pri:#0b7b99;--pri2:#3bb8d0;--ok:#1f8f63;--warn:#b67312;--bad:#c24645;--bd:rgba(11,123,153,.13);--glass:rgba(255,255,255,.62);--ease:cubic-bezier(.22,1,.36,1);--sh:0 10px 30px -14px rgba(20,70,90,.22)}
+:root{color-scheme:light only;--ink:#132a33;--mut:#55717c;--pri:#0b7b99;--pri2:#3bb8d0;--ok:#1f8f63;--warn:#b67312;--bad:#c24645;--bd:rgba(11,123,153,.14);--e:cubic-bezier(.22,1,.36,1);--sh:0 12px 32px -16px rgba(20,70,90,.28)}
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
+html,body{color-scheme:light only;background-color:#f5f9fc!important;color:#132a33!important}
 html{max-width:100%;overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font:16px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,"Plus Jakarta Sans",sans-serif;color:var(--ink);background:#eaf6fb;min-height:100dvh;overflow-x:clip;padding-bottom:calc(100px + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 10% 0,#bfeaf3,transparent 45%),radial-gradient(circle at 92% 14%,#e6dcff80,transparent 40%),radial-gradient(circle at 50% 100%,#d4f5e8,transparent 50%),radial-gradient(circle at 85% 85%,#fff1d8,transparent 35%)}
-@media(min-width:920px){body{padding-bottom:30px}}
-h1,h2,h3{font-family:-apple-system,"SF Pro Display","Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.025em;line-height:1.15}
-h1{font-size:clamp(2rem,7vw,3.4rem);font-weight:800}h2{font-size:clamp(1.35rem,4vw,1.8rem);font-weight:800}h3{font-size:1.05rem;font-weight:700;margin-bottom:4px}
-.grad{background:linear-gradient(120deg,#0b7b99,#3bb8d0 60%,#7c6be0);-webkit-background-clip:text;background-clip:text;color:transparent}
-.w{width:min(1100px,90%);margin:auto}
-.sub{color:var(--mut);font-size:.93rem;max-width:62ch}
-.sec{padding:30px 0}.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
-.glass{background:var(--glass);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border:1px solid var(--bd);border-top:1px solid #fffffff0;border-radius:24px;box-shadow:var(--sh),inset 0 1px 0 #fff}
+body{font:16px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Display","Plus Jakarta Sans","Inter",system-ui,sans-serif;min-height:100dvh;overflow-x:clip;padding-bottom:calc(112px + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 8% 0,rgba(191,234,243,.8),transparent 45%),radial-gradient(circle at 96% 14%,rgba(224,214,255,.5),transparent 40%),radial-gradient(circle at 50% 100%,rgba(212,245,232,.65),transparent 50%)}
+main,footer{position:relative}
+@media(min-width:920px){body{padding-bottom:36px}}
+h1,h2,h3{font-family:-apple-system,"SF Pro Display","Plus Jakarta Sans","Inter",sans-serif;letter-spacing:-.025em;line-height:1.15}
+h1{font-size:clamp(2.1rem,8.4vw,3.7rem);font-weight:800}h2{font-size:clamp(1.4rem,4.4vw,1.9rem);font-weight:800}h3{font-size:1.05rem;font-weight:700;margin-bottom:4px}
+.grad{background:linear-gradient(120deg,#0b7b99,#3bb8d0 55%,#7c6be0);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.w{width:min(1100px,92%);margin:auto}
+.sub{color:var(--mut);font-size:.95rem;max-width:62ch}.mut{color:var(--mut)}
+.sec{padding:34px 0}@media(min-width:860px){.sec{padding:52px 0}}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:20px}.sh>*{min-width:0}
+.glass{background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border:1px solid var(--bd);border-top-color:rgba(255,255,255,.95);border-radius:26px;box-shadow:var(--sh),inset 0 1px 0 #fff}
 :focus-visible{outline:3px solid var(--pri2);outline-offset:2px}
-header.top{position:sticky;top:max(8px,env(safe-area-inset-top));z-index:50;width:min(1100px,94%);margin:8px auto 0;border-radius:99px;padding:6px 8px 6px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
-.brand{display:flex;align-items:center;gap:8px;font:800 1.05rem "Plus Jakarta Sans",sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap}
-.brand svg{width:34px;height:34px;flex:none}.brand b{color:var(--pri)}
-.dnav{display:none;gap:2px}.dnav a{padding:8px 13px;border-radius:99px;color:var(--mut);font-weight:700;font-size:.86rem;text-decoration:none;transition:.2s var(--ease)}.dnav a.on{background:#fff;color:var(--pri);box-shadow:0 3px 10px -4px #0b7b9955}
+.i{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.mon{display:block;width:100%;height:100%}
+.lid{transform-box:fill-box;transform-origin:50% 0;transform:scaleY(0);animation:bl 4.6s infinite}
+@keyframes bl{0%,91%,100%{transform:scaleY(0)}94%,97%{transform:scaleY(1)}}
+header.top{position:sticky;top:max(8px,env(safe-area-inset-top));z-index:50;width:min(1100px,94%);margin:8px auto 0;border-radius:99px;padding:6px 6px 6px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.brand{display:flex;align-items:center;gap:8px;font:800 1.02rem "Plus Jakarta Sans",-apple-system,sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap;min-width:0}
+.brand .mon{width:34px;height:34px;flex:none}.brand b{color:var(--pri)}
+.dnav{display:none;gap:2px}.dnav a{padding:8px 13px;border-radius:99px;color:var(--mut);font-weight:700;font-size:.86rem;text-decoration:none;transition:background .2s var(--e),color .2s var(--e)}.dnav a.on{background:#fff;color:var(--pri);box-shadow:0 3px 10px -4px rgba(11,123,153,.4)}
 @media(min-width:920px){.dnav{display:flex}}
-.act{display:flex;gap:6px;align-items:center;flex:none}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:10px 18px;border:0;border-radius:99px;font:700 .9rem inherit;font-family:inherit;cursor:pointer;color:#fff;background:linear-gradient(135deg,var(--pri2),var(--pri));text-decoration:none;white-space:nowrap;box-shadow:0 8px 18px -8px var(--pri);transition:transform .18s var(--ease),box-shadow .18s}
+.lgt{display:none}@media(min-width:640px){.smt{display:none}.lgt{display:inline}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:10px 20px;border:0;border-radius:99px;font-family:inherit;font-weight:700;font-size:.9rem;line-height:1.1;cursor:pointer;color:#fff;background:linear-gradient(135deg,#3bb8d0,#0b7b99);text-decoration:none;white-space:nowrap;box-shadow:0 8px 18px -8px #0b7b99;transition:transform .18s var(--e),box-shadow .18s var(--e)}
 .btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.96)}
-.btn.o{background:#ffffffa0;color:var(--pri);border:1.5px solid var(--bd);box-shadow:none}.btn.g{background:var(--ok)}.btn.s{min-height:38px;padding:6px 14px;font-size:.82rem}.btn:disabled{opacity:.5}
-.hide-m{display:none}@media(min-width:640px){.hide-m{display:inline-flex}}
-.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-.page{display:none}.page.on{display:block;animation:pi .24s var(--ease)}@keyframes pi{from{opacity:0;transform:translateY(8px)}}
-.hero{display:grid;gap:10px;align-items:center;padding:28px 0 8px}@media(min-width:860px){.hero{grid-template-columns:1.1fr 1fr;padding:50px 0 20px}}
-.hero>*{min-width:0}.hero p{margin-top:14px}
-.chip{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:99px;background:#ffffffb0;border:1px solid var(--bd);font-weight:700;font-size:.82rem;color:var(--pri);margin-bottom:14px;max-width:100%}
+.btn.o{background:rgba(255,255,255,.88);color:var(--pri);border:1.5px solid var(--bd);box-shadow:none}
+.btn.g{background:linear-gradient(135deg,#34b988,#1f8f63);box-shadow:0 8px 18px -8px #1f8f63}
+.btn.s{min-height:38px;padding:7px 15px;font-size:.82rem}.btn:disabled{opacity:.55;pointer-events:none}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.page{display:none}.page.on{display:block;animation:pi .24s var(--e)}@keyframes pi{from{opacity:0;transform:translateY(8px)}}
+.hero{display:grid;gap:22px;align-items:center;padding:34px 0 8px}@media(min-width:860px){.hero{grid-template-columns:1.1fr 1fr;padding:64px 0 24px;gap:30px}}
+.hero>*{min-width:0}.hero .sub{margin-top:16px}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:6px 14px;border-radius:99px;background:rgba(255,255,255,.85);border:1px solid var(--bd);font-weight:700;font-size:.82rem;color:var(--pri);margin-bottom:16px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .art{position:relative;width:min(340px,100%);height:330px;margin:0 auto}
-.art .m{position:absolute;left:50%;top:52%;width:170px;height:170px;margin:-85px 0 0 -85px;cursor:pointer;animation:fl 5s ease-in-out infinite}.art .m svg{width:100%;height:100%;display:block}
-.art.bo .m{animation:bo .45s var(--ease)}
+.m{position:absolute;left:50%;top:54%;width:156px;height:156px;margin:-78px 0 0 -78px;cursor:pointer;animation:fl 5s ease-in-out infinite}
+.art.bo .m{animation:bo .45s var(--e)}
 @keyframes fl{50%{transform:translateY(-7px)}}@keyframes bo{40%{transform:scale(1.12,.9) translateY(-6px)}70%{transform:scale(.95,1.06)}}
-.ring{position:absolute;left:50%;top:52%;border-radius:50%;border:2px dashed #3bb8d066;transform:translate(-50%,-50%);animation:sp 30s linear infinite;pointer-events:none}
+.ring{position:absolute;left:50%;top:54%;border-radius:50%;border:2px dashed rgba(59,184,208,.4);transform:translate(-50%,-50%);animation:sp 32s linear infinite;pointer-events:none}
 @keyframes sp{to{transform:translate(-50%,-50%) rotate(360deg)}}
-.say{position:absolute;top:0;left:50%;transform:translateX(-50%);padding:6px 14px;font-size:.78rem;font-weight:700;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis;border-radius:99px;z-index:3}
-.bub{position:absolute;z-index:4;display:inline-flex;align-items:center;gap:5px;padding:7px 12px;border-radius:99px;font:700 .76rem inherit;font-family:inherit;color:var(--ink);cursor:pointer;background:#ffffffd0;border:1px solid var(--bd);box-shadow:var(--sh);transition:transform .18s var(--ease)}
+.say{position:absolute;top:0;left:50%;transform:translateX(-50%);padding:4px 12px;font-size:12px;line-height:1.5;font-weight:700;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis;border-radius:99px;z-index:3}
+.bub{position:absolute;z-index:4;display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:99px;font-family:inherit;font-weight:700;font-size:12.5px;color:var(--ink);cursor:pointer;background:rgba(255,255,255,.92);border:1px solid var(--bd);box-shadow:var(--sh);transition:transform .18s var(--e)}
 .bub:hover{transform:scale(1.06)}.bub:active{transform:scale(.94)}.bub i{width:7px;height:7px;border-radius:50%;background:var(--pri2)}
-.b1{top:19%;left:0}.b2{top:19%;right:0}.b3{bottom:2%;left:0}.b4{bottom:2%;right:0}.b2 i{background:var(--ok)}.b3 i{background:#f59e0b}
-.search{display:flex;gap:8px;padding:6px 6px 6px 16px;border-radius:99px}.search input{flex:1;min-width:0;border:0;background:transparent;font-size:16px;color:var(--ink)}.search input:focus{outline:0}
-.res{display:grid;gap:8px;margin-top:10px}.hit{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;padding:12px 16px;border-radius:18px;border:1px solid var(--bd);background:#ffffffc0;font:inherit;color:var(--ink);cursor:pointer;width:100%}
-.bento{display:grid;gap:14px;grid-template-columns:1fr 1fr}@media(min-width:860px){.bento{grid-template-columns:repeat(4,1fr)}}
-.hub{padding:18px;text-align:left;font:inherit;color:var(--ink);cursor:pointer;display:flex;flex-direction:column;gap:4px;transition:transform .2s var(--ease)}.hub:hover{transform:translateY(-3px)}.hub small{color:var(--mut)}
-.ic{font-size:1.5rem}
+.b1{top:14%;left:0}.b2{top:14%;right:0}.b3{bottom:3%;left:0}.b4{bottom:3%;right:0}.b2 i{background:var(--ok)}.b3 i{background:#f59e0b}.b4 i{background:#7c6be0}
+.search{display:flex;gap:8px;padding:6px 6px 6px 18px;border-radius:99px;align-items:center}.search .i{color:var(--mut)}.search input{flex:1;min-width:0;border:0;background:transparent;box-shadow:none;min-height:38px;padding:0}.search input:focus{box-shadow:none}
+.res{display:grid;gap:8px;margin-top:10px}.hit{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;padding:12px 16px;border-radius:18px;border:1px solid var(--bd);background:rgba(255,255,255,.85);font-family:inherit;font-size:.9rem;color:var(--ink);cursor:pointer;width:100%}.hit>*{min-width:0}.hit .i{color:var(--pri)}
+.box{padding:22px;width:100%;overflow:hidden}@media(min-width:700px){.box{padding:28px}}
+.about{display:grid;gap:22px;align-items:center}@media(min-width:860px){.about{grid-template-columns:1.3fr 1fr}}.about>*{min-width:0}.about h2{margin:8px 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.st{padding:13px;border-radius:18px;background:rgba(255,255,255,.85);border:1px solid var(--bd);min-width:0}.st small{display:block;color:var(--mut);font-size:.76rem;line-height:1.3}.st strong{word-break:break-word}.stats .st strong{font-size:1.5rem;color:var(--pri)}
+.bento{display:grid;gap:14px;grid-template-columns:1fr 1fr}@media(min-width:860px){.bento{grid-template-columns:repeat(4,1fr)}}.bento>*{min-width:0}
+.hub{padding:18px;text-align:left;font-family:inherit;font-size:1rem;color:var(--ink);cursor:pointer;display:flex;flex-direction:column;gap:5px;transition:transform .2s var(--e)}.hub:hover{transform:translateY(-3px)}.hub small{color:var(--mut);line-height:1.4}.hub .i{width:26px;height:26px;color:var(--pri);margin-bottom:4px}
 .shelf{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;scrollbar-width:none}.shelf::-webkit-scrollbar{display:none}
 .shelf>*{flex:0 0 82%;scroll-snap-align:start;min-width:0}@media(min-width:600px){.shelf>*{flex-basis:calc(50% - 7px)}}
 @media(min-width:980px){.shelf{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible}.shelf>*{flex:none}.shelf.four{grid-template-columns:repeat(4,1fr)}}
 .card{padding:22px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}.card .btn{margin-top:auto}
-.vis{width:100%;aspect-ratio:16/9;border-radius:16px;background:linear-gradient(135deg,#3bb8d033,#fff);display:grid;place-items:center;font-size:2.6rem}
-.tag{display:inline-flex;align-items:center;font-size:.74rem;font-weight:800;padding:4px 11px;border-radius:99px;background:#3bb8d022;color:var(--pri)}
-.tag.ok{background:#1f8f6322;color:var(--ok)}.tag.warn{background:#b6731222;color:var(--warn)}.tag.bad{background:#c2464522;color:var(--bad)}
-.price{font-size:1.5rem;font-weight:800}.mut{color:var(--mut)}.stars{color:#e5a922;letter-spacing:2px}
-.lock{filter:blur(4px)}ul.ch{list-style:none;padding:0;display:grid;gap:6px;font-size:.9rem}
-.opt{display:block;width:100%;min-height:46px;text-align:left;margin-top:9px;padding:11px 14px;border-radius:16px;border:1.5px solid var(--bd);background:#ffffffc8;color:var(--ink);font:600 .92rem inherit;font-family:inherit;cursor:pointer;word-break:break-word;transition:.18s var(--ease)}
-.opt:active{transform:scale(.97)}.opt.ok{border-color:var(--ok);background:#1f8f6322}.opt.no{border-color:var(--bad);background:#c2464522}
-.pg{height:8px;border-radius:99px;background:#3bb8d033;overflow:hidden;margin:10px 0}.pg i{display:block;height:100%;background:linear-gradient(90deg,var(--pri2),var(--pri));transition:width .3s}
-.ex{margin-top:12px;padding:12px 14px;border-radius:16px;background:#3bb8d018;font-size:.9rem}
-.qt{padding:16px;display:grid;gap:12px;margin-bottom:16px;width:100%;overflow:hidden}
+.vis{width:100%;aspect-ratio:16/9;border-radius:18px;background:linear-gradient(135deg,rgba(59,184,208,.2),#fff);display:grid;place-items:center;overflow:hidden}.vis svg{width:80%;height:auto;max-height:100%}
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:.74rem;font-weight:800;padding:4px 11px;border-radius:99px;background:rgba(59,184,208,.16);color:var(--pri);max-width:100%}
+.tag.ok{background:rgba(31,143,99,.14);color:var(--ok)}.tag.warn{background:rgba(182,115,18,.14);color:var(--warn)}.tag.bad{background:rgba(194,70,69,.14);color:var(--bad)}
+.price{font-size:1.5rem;font-weight:800}.stars{display:flex;gap:2px;color:#e5a922}
+.opt{display:flex;gap:6px;width:100%;min-height:46px;text-align:left;margin-top:9px;padding:11px 14px;border-radius:16px;border:1.5px solid var(--bd);background:rgba(255,255,255,.9);color:var(--ink);font-family:inherit;font-weight:600;font-size:.92rem;cursor:pointer;word-break:break-word;transition:background .18s var(--e),border-color .18s var(--e),transform .18s var(--e)}
+.opt:active{transform:scale(.98)}.opt.ok{border-color:var(--ok);background:#e3f4ec}.opt.no{border-color:var(--bad);background:#f9e4e3}
+.pg{height:8px;border-radius:99px;background:rgba(59,184,208,.2);overflow:hidden;margin:10px 0}.pg i{display:block;height:100%;background:linear-gradient(90deg,#3bb8d0,#0b7b99);transition:width .24s var(--e)}
+.ex{margin-top:12px;padding:12px 14px;border-radius:16px;background:#e8f6fa;font-size:.9rem}
+.qt{padding:16px;display:grid;gap:12px;margin-bottom:16px;width:100%;max-width:100%;overflow:hidden}.qt>*{min-width:0}
 .pills{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;max-width:100%;padding:2px 0}.pills::-webkit-scrollbar{display:none}
-.pill{flex:none;border:1px solid var(--bd);background:#ffffffb0;color:var(--mut);padding:7px 13px;border-radius:99px;font:700 .8rem inherit;font-family:inherit;cursor:pointer}.pill.on{background:linear-gradient(135deg,var(--pri2),var(--pri));color:#fff;border-color:transparent}
+.pill{flex:none;border:1px solid var(--bd);background:#fff;color:var(--mut);padding:7px 13px;border-radius:99px;font-family:inherit;font-weight:700;font-size:.8rem;cursor:pointer;transition:background .18s var(--e)}.pill.on{background:linear-gradient(135deg,#3bb8d0,#0b7b99);color:#fff;border-color:transparent}
 .ql{display:grid;gap:16px;align-items:start}.ql>*{min-width:0}@media(min-width:920px){.ql{grid-template-columns:1.4fr .9fr}}
-.box{padding:20px;width:100%;overflow:hidden}
-.dots{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.dot{width:32px;height:32px;border-radius:11px;border:1px solid var(--bd);background:#fff;color:var(--mut);font:700 .78rem inherit;cursor:pointer}.dot.cur{border-color:var(--pri);color:var(--pri)}.dot.ok{background:var(--ok);color:#fff}.dot.no{background:var(--bad);color:#fff}
-label{display:block;font-weight:600;font-size:.83rem;margin:10px 0 4px;color:var(--mut)}
-input,select,textarea{width:100%;min-height:44px;padding:10px 13px;border-radius:14px;border:1.5px solid var(--bd);background:#ffffffd8;color:var(--ink);font:16px inherit;font-family:inherit}
-input:focus,select:focus,textarea:focus{border-color:var(--pri);outline:0;box-shadow:0 0 0 3px #3bb8d030}
+.dots{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.dot{width:34px;height:34px;border-radius:11px;border:1px solid var(--bd);background:#fff;color:var(--mut);font-family:inherit;font-weight:700;font-size:.78rem;cursor:pointer}.dot.cur{border-color:var(--pri);color:var(--pri)}.dot.ok{background:var(--ok);color:#fff}.dot.no{background:var(--bad);color:#fff}
+.chl{display:grid;gap:8px;width:100%;margin-top:4px}.chb{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:10px 12px;border-radius:16px;border:1px solid var(--bd);background:#fff;color:var(--ink);font-family:inherit;font-size:.86rem;line-height:1.3;cursor:pointer;transition:transform .18s var(--e)}.chb:active{transform:scale(.98)}.chb>span{flex:1;min-width:0}.chb b{display:block;font-size:.76rem;color:var(--mut)}.chb.lk{background:#f3f7f9}.chb .i{color:var(--pri)}.chb.lk .i{color:var(--warn)}
+label{display:block;font-weight:600;font-size:.83rem;margin:12px 0 4px;color:var(--mut)}
+input,select,textarea{width:100%;min-height:44px;padding:10px 13px;border-radius:14px;border:1.5px solid var(--bd);background:#fff;color:var(--ink);font-family:inherit;font-size:16px}
+input:focus,select:focus,textarea:focus{border-color:var(--pri);outline:0;box-shadow:0 0 0 3px rgba(59,184,208,.25)}
 .g2{display:grid;gap:0 14px}@media(min-width:620px){.g2{grid-template-columns:1fr 1fr}}.g2>*{min-width:0}
-.two{display:grid;gap:16px;align-items:start}.two>*{min-width:0}@media(min-width:900px){.two{grid-template-columns:1fr 1.1fr}}
-.sum{padding:14px;border-radius:18px;background:#3bb8d014;display:grid;gap:6px;font-size:.9rem;margin:10px 0}.sl{display:flex;justify-content:space-between;gap:10px}.tot{border-top:1px dashed var(--bd);padding-top:8px;font-weight:800}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0}.step{padding:8px 4px;border-radius:12px;text-align:center;font-size:.73rem;font-weight:700;background:#3bb8d018;color:var(--mut)}.step.on{background:#3bb8d033;color:var(--pri)}.step.done{background:#1f8f6322;color:var(--ok)}
-.seg{display:inline-flex;gap:4px;padding:4px;border-radius:99px;background:#3bb8d018;max-width:100%;overflow-x:auto;scrollbar-width:none}.seg button{flex:none;border:0;background:transparent;color:var(--mut);padding:7px 12px;border-radius:99px;font:700 .79rem inherit;font-family:inherit;cursor:pointer}.seg button.on{background:#fff;color:var(--pri)}
-.pay{padding:14px;border-radius:18px;background:#ffffffb0;border:1px solid var(--bd);margin-top:10px}.qr{width:150px;max-width:100%;border-radius:16px;background:#fff;padding:6px;border:2px solid var(--pri2)}
-.bk{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border-radius:14px;background:#3bb8d014;margin-top:8px}
-.pf{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px;border-radius:20px;background:#3bb8d018}.pf svg{width:56px;height:56px}
-.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:14px 0}.st{padding:13px;border-radius:16px;background:#ffffffb8;border:1px solid var(--bd);min-width:0}.st small{display:block;color:var(--mut);font-size:.76rem}.st strong{word-break:break-word}
-.si{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px;border-radius:18px;background:#ffffffb8;border:1px solid var(--bd);margin-top:10px}
-.opt-box{padding:24px;display:grid;gap:16px;align-items:center}@media(min-width:800px){.opt-box{grid-template-columns:1fr 1.1fr;padding:30px}}.opt-box>*{min-width:0}
+.two{display:grid;gap:18px;align-items:start}.two>*{min-width:0}@media(min-width:900px){.two{grid-template-columns:1fr 1.1fr}}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.sum{padding:14px;border-radius:18px;background:#eaf6fa;display:grid;gap:6px;font-size:.9rem;margin:10px 0}.sl{display:flex;justify-content:space-between;gap:10px}.sl strong{text-align:right;word-break:break-word}.tot{border-top:1px dashed var(--bd);padding-top:8px;font-weight:800;align-items:center}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0}.step{padding:8px 4px;border-radius:12px;text-align:center;font-size:.73rem;font-weight:700;background:#eaf6fa;color:var(--mut)}.step.on{background:#cdeef5;color:var(--pri)}.step.done{background:#dff2e9;color:var(--ok)}
+.seg{display:inline-flex;gap:4px;padding:4px;border-radius:99px;background:#eaf6fa;max-width:100%;overflow-x:auto;scrollbar-width:none;margin-top:6px}.seg button{flex:none;border:0;background:transparent;color:var(--mut);padding:7px 14px;border-radius:99px;font-family:inherit;font-weight:700;font-size:.8rem;cursor:pointer}.seg button.on{background:#fff;color:var(--pri)}
+.pay{padding:14px;border-radius:18px;background:#fff;border:1px solid var(--bd);margin-top:10px}.qr{width:150px;max-width:100%;border-radius:16px;background:#fff;padding:6px;border:2px solid var(--pri2)}
+.bk{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border-radius:14px;background:#eaf6fa;margin-top:8px}.bk>*{min-width:0}
+.pf{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px;border-radius:20px;background:#eaf6fa}.pf .mon{width:58px;height:58px;flex:none}
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.si{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px;border-radius:18px;background:#fff;border:1px solid var(--bd);margin-top:10px}.si>*{min-width:0}
+.opt-box{padding:26px;display:grid;gap:18px;align-items:center}@media(min-width:800px){.opt-box{grid-template-columns:1fr 1.1fr;padding:34px}}.opt-box>*{min-width:0}
 .nf{display:grid;gap:8px}@media(min-width:540px){.nf{grid-template-columns:1fr 1.3fr auto}}
-.dock{position:fixed;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));z-index:58;display:grid;grid-template-columns:repeat(5,1fr);gap:4px;padding:6px;border-radius:28px}
-.dock button{border:0;background:transparent;color:var(--mut);border-radius:20px;padding:6px 2px;font:700 .68rem inherit;font-family:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:1px;transition:.18s var(--ease)}.dock button span{font-size:1.15rem}.dock button.on{background:#3bb8d030;color:var(--pri)}.dock button:active{transform:scale(.92)}
+.dock{position:fixed;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));z-index:58;display:grid;grid-template-columns:repeat(5,1fr);gap:4px;padding:6px;border-radius:30px}
+.dock button{border:0;background:transparent;color:var(--mut);border-radius:22px;padding:7px 2px;font-family:inherit;font-weight:700;font-size:.68rem;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;transition:background .18s var(--e),color .18s var(--e),transform .18s var(--e)}.dock .i{width:22px;height:22px}.dock button.on{background:rgba(59,184,208,.2);color:var(--pri)}.dock button:active{transform:scale(.92)}
 @media(min-width:920px){.dock{display:none}}
-footer{padding:26px 0 10px;text-align:center;color:var(--mut);font-size:.88rem}.fl{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:8px}.fl a{color:var(--pri);font-weight:700;text-decoration:none}
-#chatBtn{position:fixed;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:60;min-height:40px;padding:8px 14px}
-#chat{position:fixed;right:12px;bottom:calc(132px + env(safe-area-inset-bottom));width:min(360px,calc(100vw - 24px));z-index:62;overflow:hidden}
-@media(min-width:920px){#chatBtn{bottom:18px}#chat{bottom:72px}}
-.ch-h{display:flex;align-items:center;gap:8px;padding:10px 14px;font-weight:700;border-bottom:1px solid var(--bd)}.ch-h svg{width:28px;height:28px}.ch-h button{margin-left:auto}
-.msgs{height:240px;overflow-y:auto;padding:12px}.mg{max-width:88%;padding:9px 13px;border-radius:18px;margin:7px 0;font-size:.88rem;line-height:1.45;word-break:break-word}.mg small{display:block;opacity:.6;font-size:.68rem;margin-top:4px}.mg.me{margin-left:auto;background:var(--pri);color:#fff}.mg.bo{background:#3bb8d022}
-.ba{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.bq{display:flex;gap:6px;overflow-x:auto;padding:8px 10px 4px;scrollbar-width:none}.bq button{flex:none;border:1px solid var(--bd);background:#fff;color:var(--pri);padding:5px 11px;border-radius:99px;font:700 .76rem inherit;font-family:inherit;cursor:pointer}
+footer{padding:34px 0 14px;text-align:center;color:var(--mut);font-size:.88rem}.fl{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:10px}.fl a{color:var(--pri);font-weight:700;text-decoration:none}
+#chatBtn{position:fixed;right:12px;bottom:calc(86px + env(safe-area-inset-bottom));z-index:60;min-height:40px;padding:6px 16px 6px 8px}#chatBtn .mon{width:26px;height:26px}
+#chat{position:fixed;right:12px;bottom:calc(134px + env(safe-area-inset-bottom));width:min(360px,calc(100vw - 24px));z-index:62;overflow:hidden}
+@media(min-width:920px){#chatBtn{bottom:18px}#chat{bottom:70px}}
+.ch-h{display:flex;align-items:center;gap:8px;padding:10px 14px;font-weight:700;font-size:.92rem;border-bottom:1px solid var(--bd)}.ch-h .mon{width:30px;height:30px;flex:none}.ch-h small{display:block;font-weight:500;color:var(--mut);font-size:.72rem;line-height:1.2}.ch-h .btn{margin-left:auto}
+.msgs{height:min(240px,34dvh);overflow-y:auto;padding:12px}.mg{max-width:90%;padding:9px 13px;border-radius:18px;margin:7px 0;font-size:.88rem;line-height:1.45;word-break:break-word}.mg small{display:block;opacity:.6;font-size:.68rem;margin-top:4px}.mg.me{margin-left:auto;background:var(--pri);color:#fff}.mg.bo{background:#e4f4f8}
+.ba{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.bq{display:flex;gap:6px;overflow-x:auto;padding:8px 10px 4px;scrollbar-width:none}.bq button{flex:none;border:1px solid var(--bd);background:#fff;color:var(--pri);padding:5px 11px;border-radius:99px;font-family:inherit;font-weight:700;font-size:.76rem;cursor:pointer}
 .cf{display:flex;gap:8px;padding:8px 10px 10px}.cf input{flex:1;min-width:0;min-height:40px}
-#toasts{position:fixed;top:calc(76px + env(safe-area-inset-top));left:12px;right:12px;z-index:95;display:grid;gap:8px;justify-items:end;pointer-events:none}.toast{padding:10px 16px;max-width:340px;font-weight:600;font-size:.87rem;border-radius:18px;animation:pi .24s var(--ease)}
-dialog{border:0;border-radius:28px;padding:0;width:min(440px,92vw);max-height:88dvh;background:#fff;color:var(--ink);margin:auto;box-shadow:0 24px 60px -16px #0006}dialog::backdrop{background:#0b2a3380;backdrop-filter:blur(8px)}.db{padding:20px;overflow-y:auto;max-height:88dvh}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#toasts{position:fixed;top:calc(68px + env(safe-area-inset-top));left:12px;right:12px;z-index:95;display:grid;gap:6px;justify-items:center;pointer-events:none}.toast{padding:7px 14px;max-width:min(320px,100%);font-weight:600;font-size:12.5px;line-height:1.4;border-radius:99px;text-align:center;animation:pi .2s var(--e)}
+dialog{border:0;border-radius:28px;padding:0;width:min(460px,92vw);max-height:88dvh;background:#fff;color:#132a33;margin:auto;box-shadow:0 24px 60px -16px rgba(0,0,0,.4)}dialog.wide{width:min(580px,94vw)}dialog::backdrop{background:rgba(11,42,51,.5);backdrop-filter:blur(8px)}.db{padding:22px;overflow-y:auto;max-height:88dvh}
+.rd h3{margin:16px 0 6px}.rd p,.rd li{font-size:.95rem}.rd ol,.rd ul{padding-left:20px;display:grid;gap:4px}.rd .ex{margin-top:6px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <div id="toasts" aria-live="polite"></div>
 <header class="top glass">
   <a class="brand" href="#home" data-go="home" aria-label="Odyssey Learning home"><span class="mon"></span><span>Odyssey <b>Learning</b></span></a>
-  <nav class="dnav" aria-label="Primary">
-    <a href="#home" data-go="home">Home</a><a href="#packages" data-go="packages">Packages &amp; Schedule</a><a href="#quizzes" data-go="quizzes">Quiz Bank</a><a href="#profile" data-go="profile">Student Profile</a><a href="#enroll" data-go="enroll">Enroll &amp; Contact</a>
-  </nav>
-  <div class="act"><a class="btn s hide-m" id="wa1" target="_blank" rel="noopener" href="#">Free Consultation</a><button class="btn o s" id="snd" type="button" aria-label="Toggle sound">🔊 On</button></div>
+  <nav class="dnav" aria-label="Primary"><a href="#home" data-go="home">Home</a><a href="#packages" data-go="packages">Packages &amp; Schedule</a><a href="#quizzes" data-go="quizzes">Quiz Bank</a><a href="#profile" data-go="profile">Student Profile</a><a href="#enroll" data-go="enroll">Enroll &amp; Contact</a></nav>
+  <a class="btn s" id="wa1" target="_blank" rel="noopener" href="#"><span class="lgt">Free Consultation</span><span class="smt">Consult</span></a>
 </header>
 
 <main class="w">
 <section id="v-home" class="page on">
   <div class="hero">
     <div>
-      <div class="chip">🌐 <span class="dom">aufa60.github.io</span></div>
+      <div class="chip"><i data-i="globe"></i><span class="dom"></span></div>
       <h1>Study smarter, <span class="grad">feel confident</span> on exam day.</h1>
-      <p class="sub">Odyssey Learning is an online tutoring platform for high school and UTBK/SNBT students, with live Zoom classes, an 18-question practice quiz bank, and guided chapter modules you can follow from any device.</p>
-      <div class="row"><button class="btn" data-go="packages">Explore Packages</button><button class="btn o" data-go="quizzes">Try Free Quiz</button><a class="btn o" id="wa2" target="_blank" rel="noopener" href="#">Free Consultation</a></div>
+      <p class="sub">Odyssey Learning is an online tutoring platform for high school and UTBK/SNBT students. Join live Zoom classes, practice with an 18-question quiz bank and follow guided chapter modules from any device.</p>
+      <div class="row"><button class="btn" data-go="packages">Explore Packages<i data-i="arrow"></i></button><button class="btn o" data-go="quizzes">Try Free Quiz</button><a class="btn o" id="wa2" target="_blank" rel="noopener" href="#">Free Consultation</a></div>
     </div>
     <div class="art" id="art">
-      <div class="say glass" id="say">Hi! Tap a bubble to explore</div>
-      <div class="ring" style="width:300px;height:300px"></div><div class="ring" style="width:240px;height:240px;animation-direction:reverse"></div>
-      <div class="m" id="mascot" role="button" tabindex="0" aria-label="Tap the Odyssey mascot"><span class="mon"></span></div>
+      <div class="say glass" id="say">Hi, I’m Boo! Tap a bubble.</div>
+      <div class="ring" style="width:290px;height:290px"></div><div class="ring" style="width:228px;height:228px;animation-direction:reverse"></div>
+      <div class="m" id="mascot" role="button" tabindex="0" aria-label="Tap Boo, the Odyssey mascot"><span class="mon"></span></div>
       <button class="bub b1" data-go="quizzes" data-say="Ready for 18 practice questions?"><i></i>Quizzes</button>
-      <button class="bub b2" data-go="packages" data-say="Check our weekly live Zoom classes!"><i></i>Live Zoom</button>
-      <button class="bub b3" data-go="profile" data-say="Preview your student profile!"><i></i>Profile</button>
-      <button class="bub b4" data-chat data-say="Have a question? Ask me!"><i></i>Ask Me!</button>
+      <button class="bub b2" data-go="packages" data-say="Weekly live Zoom classes await!"><i></i>Live Zoom</button>
+      <button class="bub b3" data-go="profile" data-say="Check your student profile."><i></i>Profile</button>
+      <button class="bub b4" data-chat data-say="Got a question? Ask me!"><i></i>Ask Boo!</button>
     </div>
   </div>
 
-  <div class="sec">
-    <form class="search glass" id="sForm" role="search"><input id="q" type="search" placeholder="Search packages, classes, quizzes, modules…" aria-label="Search"><button class="btn s" type="submit">Search</button></form>
+  <div class="sec" style="padding-top:20px">
+    <form class="search glass" id="sForm" role="search"><i data-i="search"></i><input id="q" type="search" placeholder="Search packages, classes, quizzes, modules, reviews" aria-label="Search the website"><button class="btn s" type="submit">Search</button></form>
     <p class="sub" id="qinfo" style="margin:8px 6px 0"></p><div class="res" id="sRes"></div>
   </div>
 
-  <div class="sec"><div class="sh"><div><h2>Your learning workspace</h2><p class="sub">Everything you need, one tap away.</p></div></div>
+  <div class="sec"><div class="glass box about">
+    <div><span class="tag">About Odyssey Learning</span><h2>Quality tutoring that fits your week</h2><p class="sub">We help students build strong foundations and exam confidence through small live classes, structured chapter modules and daily practice. Our goal is simple: make clear, affordable and reliable tutoring available to every learner in Indonesia.</p></div>
+    <div class="stats"><div class="st"><strong>4</strong><small>live classes every week</small></div><div class="st"><strong>18</strong><small>practice questions</small></div><div class="st"><strong>4</strong><small>readable study modules</small></div></div>
+  </div></div>
+
+  <div class="sec" style="padding-top:0"><div class="sh"><div><h2>Your learning workspace</h2><p class="sub">Everything you need, one tap away.</p></div></div>
     <div class="bento">
-      <button class="glass hub" data-go="packages"><span class="ic">📅</span><strong>Packages &amp; Schedule</strong><small>Compare plans and weekly live classes.</small></button>
-      <button class="glass hub" data-go="quizzes"><span class="ic">✅</span><strong>Quiz Bank</strong><small>18 questions, 5 subjects, 2 chapter modules.</small></button>
-      <button class="glass hub" data-go="profile"><span class="ic">🙂</span><strong>Student Profile</strong><small>Your card, scores and class schedule.</small></button>
-      <button class="glass hub" data-go="enroll"><span class="ic">💳</span><strong>Enroll &amp; Contact</strong><small>Register, pay by QRIS, or message us.</small></button>
+      <button class="glass hub" data-go="packages"><i data-i="cal"></i><strong>Packages &amp; Schedule</strong><small>Compare plans and see weekly live classes.</small></button>
+      <button class="glass hub" data-go="quizzes"><i data-i="quiz"></i><strong>Quiz Bank</strong><small>18 questions, 5 subjects and 4 study modules.</small></button>
+      <button class="glass hub" data-go="profile"><i data-i="user"></i><strong>Student Profile</strong><small>Your status, quiz score and class schedule.</small></button>
+      <button class="glass hub" data-go="enroll"><i data-i="card"></i><strong>Enroll &amp; Contact</strong><small>Register, pay with QRIS or message us.</small></button>
     </div>
   </div>
 
-  <div class="sec"><div class="sh"><div><h2>Inside Odyssey Learning</h2><p class="sub">A quick look at classes, quizzes and your dashboard.</p></div></div>
-    <div class="shelf">
-      <article class="glass card"><div class="vis">🎥</div><span class="tag">Live Classes</span><h3>Weekly Zoom sessions</h3><p class="sub">Small groups in Math, Science, English and UTBK Reasoning with live Q&amp;A.</p><button class="btn o s" data-go="packages">See live schedule</button></article>
-      <article class="glass card"><div class="vis">🧠</div><span class="tag ok">Quiz Studio</span><h3>Sortable quiz bank</h3><p class="sub">Filter by subject and difficulty, with a clear explanation after every answer.</p><button class="btn o s" data-go="quizzes">Try a practice quiz</button></article>
-      <article class="glass card"><div class="vis">📊</div><span class="tag warn">Dashboard</span><h3>Student profile</h3><p class="sub">Track your package, quiz score and upcoming classes in one clean view.</p><button class="btn o s" data-go="profile">Preview profile</button></article>
-    </div>
+  <div class="sec" style="padding-top:0"><div class="sh"><div><h2>Inside Odyssey Learning</h2><p class="sub">A quick look at our classes, quizzes and dashboard.</p></div></div>
+    <div class="shelf" id="inside"></div>
   </div>
 
-  <div class="sec"><div class="sh"><div><h2>Student stories &amp; reviews</h2><p class="sub">Swipe to read feedback from our students.</p></div><button class="btn o s" id="openT" type="button">+ Write a Review</button></div><div class="shelf" id="testi"></div></div>
+  <div class="sec" id="revSec" style="padding-top:0"><div class="sh"><div><h2>Student stories &amp; reviews</h2><p class="sub">Swipe to read feedback from our students.</p></div><button class="btn o s" id="openT" type="button">+ Write a Review</button></div><div class="shelf" id="testi"></div></div>
 
-  <div class="sec"><div class="glass opt-box">
-    <div><span class="tag" style="margin-bottom:8px">Newsletter · Subscriber Opt-In</span><h2>Not ready to enroll yet?</h2><p class="sub" style="margin-top:6px">Leave your email for free UTBK practice sets, weekly study tips and class promos.</p></div>
-    <div><form class="nf" id="subForm" novalidate><input id="sn" placeholder="Name (optional)" aria-label="Your name" autocomplete="name"><input id="se" type="email" required placeholder="Your email" aria-label="Email" autocomplete="email"><button class="btn" id="subBtn" type="submit">Subscribe</button></form>
-    <p class="sub" style="font-size:.8rem;margin-top:6px">No spam. Unsubscribe anytime.</p><p class="tag ok" id="subOk" hidden style="margin-top:8px"></p></div>
+  <div class="sec" style="padding-top:0"><div class="glass opt-box">
+    <div><span class="tag">Newsletter · Subscriber Opt-In</span><h2 style="margin-top:8px">Not ready to enroll today?</h2><p class="sub" style="margin-top:6px">Leave your email for free UTBK practice sets, weekly study tips and class updates.</p></div>
+    <div><form class="nf" id="subForm" novalidate><input id="sn" placeholder="Name (optional)" aria-label="Your name" autocomplete="name"><input id="se" type="email" placeholder="Email address" aria-label="Email address" autocomplete="email"><button class="btn" id="subBtn" type="submit">Subscribe</button></form>
+    <p class="sub" style="font-size:.8rem;margin-top:8px">No spam. Unsubscribe anytime.</p><p class="tag ok" id="subOk" hidden style="margin-top:8px"></p></div>
   </div></div>
 </section>
 
 <section id="v-packages" class="page">
   <div class="sec"><div class="sh"><div><h2>Study packages</h2><p class="sub">Pick a plan and we will pre-fill your enrollment.</p></div><button class="btn o s" data-go="enroll">Go to checkout</button></div><div class="shelf" id="packs"></div></div>
-  <div class="sec"><div class="sh"><div><h2>Weekly live class schedule</h2><p class="sub">Interactive Zoom sessions with our tutors (WITA).</p></div><button class="btn o s" data-go="profile">My schedule</button></div><div class="shelf four" id="sched"></div></div>
+  <div class="sec" style="padding-top:0"><div class="sh"><div><h2>Weekly live class schedule</h2><p class="sub">Interactive Zoom sessions with our tutors, in WITA.</p></div><button class="btn o s" data-go="profile">My schedule</button></div><div class="shelf four" id="sched"></div></div>
 </section>
 
 <section id="v-quizzes" class="page">
@@ -176,250 +187,282 @@ dialog{border:0;border-radius:28px;padding:0;width:min(440px,92vw);max-height:88
     <div class="glass qt">
       <div><small class="mut"><b>Subject</b></small><div class="pills" id="cF"></div></div>
       <div><small class="mut"><b>Difficulty</b></small><div class="pills" id="lF"></div></div>
-      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><label for="qSort" style="margin:0">Sort:</label><select id="qSort" style="flex:1 1 150px;min-height:38px"><option value="default">Default order</option><option value="random">Shuffle</option><option value="subject">Subject (A–Z)</option><option value="eh">Easy to Hard</option><option value="he">Hard to Easy</option></select><button class="btn o s" id="qReset" type="button">Reset</button></div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><label for="qSort" style="margin:0">Sort</label><select id="qSort" style="flex:1 1 150px;min-height:38px;width:auto"><option value="default">Default order</option><option value="random">Shuffle</option><option value="subject">Subject (A to Z)</option><option value="eh">Easy to Hard</option><option value="he">Hard to Easy</option></select><button class="btn o s" id="qReset" type="button">Reset</button></div>
     </div>
     <div class="ql"><article class="glass box" id="quiz"></article>
-      <aside class="glass box"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><h3 style="margin:0">Question map</h3><span class="tag" id="qScore"></span></div><p class="sub" id="qSum" style="font-size:.84rem;margin:6px 0"></p><div class="dots" id="dots"></div><div class="row"><button class="btn o s" data-go="profile">Score in profile</button><button class="btn o s" data-chat>Ask assistant</button></div></aside>
+      <aside class="glass box"><div class="hd"><h3 style="margin:0">Question map</h3><span class="tag" id="qScore"></span></div><p class="sub" id="qSum" style="font-size:.84rem;margin:6px 0"></p><div class="dots" id="dots"></div><div class="row"><button class="btn o s" data-go="profile">Score in profile</button><button class="btn o s" data-chat>Ask Boo</button></div></aside>
     </div>
   </div>
-  <div class="sec"><div class="sh"><div><h2>Chapter study modules</h2><p class="sub">Chapter 1 is free. Chapter 2 unlocks when your status is <span class="tag" id="stat">Not Enrolled</span></p></div></div><div class="shelf" id="mods"></div></div>
+  <div class="sec" id="modSec" style="padding-top:0"><div class="sh"><div><h2>Chapter study modules</h2><p class="sub">Chapter 1 is a free preview. Chapter 2 unlocks when your status is <span class="tag" id="stat">Not Enrolled</span></p></div></div><div class="shelf four" id="mods"></div></div>
 </section>
 
-<section id="v-profile" class="page"><div class="sec"><div class="sh"><div><h2>Student profile &amp; schedule</h2><p class="sub" id="pHint"></p></div><button class="btn s" data-go="enroll" id="pCta">Enroll with my details</button></div><div class="glass box" id="pBody"></div></div></section>
+<section id="v-profile" class="page"><div class="sec"><div class="sh"><div><h2>Student profile &amp; schedule</h2><p class="sub" id="pHint"></p></div><button class="btn s" data-go="enroll" id="pCta">Register Now</button></div><div class="glass box" id="pBody"></div></div></section>
 
 <section id="v-enroll" class="page"><div class="sec">
-  <div class="sh"><div><h2>Enroll, checkout &amp; contact</h2><p class="sub">Register, review your order, then confirm on WhatsApp or by email.</p></div>
-  <div class="seg" id="pvSeg"><button class="on" data-pv="real">Live status</button><button data-pv="waiting_payment">Preview payment</button><button data-pv="waiting_verification">Preview pending</button><button data-pv="active">Preview active</button></div></div>
+  <div class="sh"><div><h2>Enroll, checkout &amp; contact</h2><p class="sub">Register, pay securely, and unlock your modules in three steps.</p></div></div>
   <div class="two">
-    <form class="glass box" id="regForm" novalidate><h3>1. Student registration</h3><p class="sub">Your details personalize your profile and notify our team.</p>
-      <div class="g2"><div><label for="rn">Full name</label><input name="nama" id="rn" required autocomplete="name" placeholder="e.g., Nadia Putri"></div><div><label for="rw">WhatsApp number</label><input name="wa" id="rw" type="tel" inputmode="tel" required placeholder="6281234567890"></div></div>
-      <div class="g2"><div><label for="rs">School</label><input name="sekolah" id="rs" required placeholder="e.g., SMAN 1 Balikpapan"></div><div><label for="rk">Grade</label><select name="kelas" id="rk"><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option><option>UTBK / SNBT</option></select></div></div>
+    <form class="glass box" id="regForm" novalidate><h3>Step 1 · Registration</h3><p class="sub">Your details personalize your profile and notify our team.</p>
+      <div class="g2"><div><label for="rn">Full name</label><input name="nama" id="rn" autocomplete="name" placeholder="e.g., Raka Pratama"></div><div><label for="rw">WhatsApp number</label><input name="wa" id="rw" type="tel" inputmode="tel" placeholder="6281234567890"></div></div>
+      <div class="g2"><div><label for="rs">School</label><input name="sekolah" id="rs" placeholder="e.g., SMAN 1 Balikpapan"></div><div><label for="rk">Grade</label><select name="kelas" id="rk"><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option><option>UTBK / SNBT</option></select></div></div>
       <label for="regPack">Study package</label><select name="paket" id="regPack"></select>
       <label for="rNote">Learning goal (optional)</label><textarea name="brief" id="rNote" rows="2" maxlength="300" placeholder="e.g., UTBK Math and English Reading"></textarea>
-      <div class="row"><button class="btn" id="regBtn" type="submit">Register &amp; continue</button><button class="btn o" type="button" data-go="profile">Open profile</button></div></form>
-    <div class="glass box" id="checkout"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><h3>2. Order summary</h3><span class="tag" id="mode">Live status</span></div>
+      <div class="row"><button class="btn" id="regBtn" type="submit">Register &amp; Continue</button></div></form>
+    <div class="glass box" id="checkout"><div class="hd"><h3>Step 2 · Order &amp; payment</h3><span class="tag" id="oTag">Guest</span></div>
       <div class="steps"><div class="step" id="s1">1. Register</div><div class="step" id="s2">2. Payment</div><div class="step" id="s3">3. Unlocked</div></div>
-      <div class="sum"><div class="sl"><span>Order</span><strong id="oId">#ODY-2609</strong></div><div class="sl"><span>Student</span><strong id="oStu">Not registered yet</strong></div><div class="sl"><span>Package</span><strong id="oPack"></strong></div><div class="sl"><span>Platform fee</span><strong style="color:var(--ok)">Free</strong></div><div class="sl tot"><span>Amount due</span><span class="price" id="oAmt"></span></div></div>
-      <div id="cNone"><p class="sub">Complete the form to get payment details, or preview the QRIS flow.</p><div class="row" style="margin-top:8px"><button class="btn o s" id="tryPay" type="button">Preview payment</button></div></div>
+      <div class="sum"><div class="sl"><span>Order</span><strong id="oId">Created after Step 1</strong></div><div class="sl"><span>Student</span><strong id="oStu">Guest Learner (Not Registered Yet)</strong></div><div class="sl"><span>Package</span><strong id="oPack"></strong></div><div class="sl"><span>Platform fee</span><strong style="color:var(--ok)">Free</strong></div><div class="sl tot"><span>Amount due</span><span class="price" id="oAmt"></span></div></div>
+      <div id="cNone"><p class="sub">Complete Step 1 to receive your order number and payment details.</p></div>
       <div id="cPay" hidden>
         <div class="seg" id="pmSeg"><button class="on" data-pm="qris">QRIS</button><button data-pm="bank">Bank / E-wallet</button></div>
-        <div class="pay" id="pQ"><div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><img class="qr" alt="Odyssey Learning QRIS code" src="qris-odyssey.jpg" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 220 220%22%3E%3Crect width=%22220%22 height=%22220%22 fill=%22%23fff%22/%3E%3Crect x=%2238%22 y=%2238%22 width=%2242%22 height=%2242%22 rx=%226%22 fill=%22%23102a33%22/%3E%3Crect x=%22140%22 y=%2238%22 width=%2242%22 height=%2242%22 rx=%226%22 fill=%22%23102a33%22/%3E%3Crect x=%2238%22 y=%22140%22 width=%2242%22 height=%2242%22 rx=%226%22 fill=%22%23102a33%22/%3E%3Ctext x=%22110%22 y=%22120%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-weight=%22bold%22 font-size=%2215%22 fill=%22%23102a33%22%3EQRIS ODYSSEY%3C/text%3E%3C/svg%3E'"><div style="flex:1;min-width:150px"><strong>Scan to pay</strong><p class="sub" style="font-size:.84rem">Works with GoPay, OVO, DANA, ShopeePay and mobile banking. Transfer the exact amount.</p></div></div></div>
+        <div class="pay" id="pQ"><div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><img class="qr" alt="Odyssey Learning QRIS code" src="qris-odyssey.jpg" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 220 220%22%3E%3Crect width=%22220%22 height=%22220%22 fill=%22%23fff%22/%3E%3Crect x=%2238%22 y=%2238%22 width=%2242%22 height=%2242%22 rx=%226%22 fill=%22%23102a33%22/%3E%3Crect x=%22140%22 y=%2238%22 width=%2242%22 height=%2242%22 rx=%226%22 fill=%22%23102a33%22/%3E%3Crect x=%2238%22 y=%22140%22 width=%2242%22 height=%2242%22 rx=%226%22 fill=%22%23102a33%22/%3E%3Ctext x=%22110%22 y=%22120%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-weight=%22bold%22 font-size=%2215%22 fill=%22%23102a33%22%3EQRIS ODYSSEY%3C/text%3E%3C/svg%3E'"><div style="flex:1;min-width:150px"><strong>Scan to pay</strong><p class="sub" style="font-size:.84rem">Works with GoPay, OVO, DANA, ShopeePay and mobile banking. Please transfer the exact amount.</p></div></div></div>
         <div class="pay" id="pB" hidden><strong>Manual transfer</strong><div class="bk"><div><small class="mut" style="display:block">BCA · Odyssey Learning Education</small><strong>7820 4419 88</strong></div><button class="btn o s" data-copy="7820441988" type="button">Copy</button></div><div class="bk"><div><small class="mut" style="display:block">DANA / GoPay</small><strong>0813 5276 3395</strong></div><button class="btn o s" data-copy="081352763395" type="button">Copy</button></div></div>
         <div class="g2"><div><label for="sender">Sender name</label><input id="sender" maxlength="80" placeholder="Name on your receipt"></div><div><label for="payVia">Channel</label><select id="payVia"><option>QRIS</option><option>BCA Transfer</option><option>DANA / GoPay / OVO</option><option>Other Bank</option></select></div></div>
         <label for="payNote">Reference note (optional)</label><input id="payNote" maxlength="100" placeholder="e.g., Ref #9941, paid 12:15 WITA">
-        <div class="row"><button class="btn g" id="sendBtn" type="button">I have paid — submit for verification</button></div></div>
-      <div id="cWait" hidden><span class="tag warn">Pending verification</span><p style="margin:8px 0">Thank you! Attach your receipt on WhatsApp or email for faster activation.</p><p class="sub" id="proof"></p><div class="row"><a class="btn g" id="waLink" target="_blank" rel="noopener" href="#">Send receipt on WhatsApp</a><a class="btn o" id="mailLink" href="#">Open email draft</a></div></div>
-      <div id="cDone" hidden><span class="tag ok">Active &amp; verified</span><p style="margin:8px 0">Chapter 2 modules and Zoom links are now unlocked.</p><div class="row"><button class="btn" data-go="profile">Open profile</button><button class="btn o" data-go="quizzes">Chapter 2 modules</button></div></div>
+        <div class="row"><button class="btn g" id="sendBtn" type="button">Confirm Payment &amp; Unlock Access</button></div></div>
+      <div id="cDone" hidden><span class="tag ok">Step 3 · Active &amp; unlocked</span><p style="margin:8px 0">Payment confirmed. All Chapter 2 modules and your Zoom access are now unlocked. Send your receipt to speed up our records.</p><p class="sub" id="proof" style="font-size:.84rem"></p>
+        <div class="row" style="margin-top:12px"><a class="btn g s" id="waLink" target="_blank" rel="noopener" href="#">Send Proof via WhatsApp</a><a class="btn o s" id="mailLink" href="#">Email Draft</a><button class="btn s" data-go="profile" type="button">Open Profile</button></div>
+        <h3 style="margin-top:18px">Open your modules</h3><div class="row" id="doneMods" style="margin-top:8px"></div>
+        <div class="row" style="margin-top:16px"><button class="btn o s" data-new type="button">Start New Enrollment</button></div></div>
       <p class="sub" id="lockT" style="margin-top:14px;font-size:.84rem"></p>
     </div>
   </div>
-  <div class="glass box" style="margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap"><div><h3>Questions before enrolling?</h3><p class="sub">Message us on WhatsApp (<b>0813-5276-3395</b>) or open a ready-to-send email.</p></div><div class="row" style="margin:0"><a class="btn g s" id="wa3" target="_blank" rel="noopener" href="#">Chat on WhatsApp</a><a class="btn o s" id="ml1" href="#">Email draft</a></div></div>
+  <div class="glass box" style="margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap"><div><h3>Questions before enrolling?</h3><p class="sub">Message us on WhatsApp (<b>0813-5276-3395</b>) or open a ready-to-send email. You can also ask Boo.</p></div><div class="row" style="margin:0"><a class="btn g s" id="wa3" target="_blank" rel="noopener" href="#">Chat on WhatsApp</a><a class="btn o s" id="ml1" href="#">Email Draft</a><button class="btn o s" data-chat type="button">Ask Boo</button></div></div>
 </div></section>
 </main>
 
-<footer><div class="w"><p><b>Odyssey Learning</b> · <span class="dom">aufa60.github.io</span></p><p>Structured online tutoring for high school and UTBK/SNBT learners.</p>
-<div class="fl"><a href="#home" data-go="home">Home</a><a href="#packages" data-go="packages">Packages</a><a href="#quizzes" data-go="quizzes">Quiz Bank</a><a href="#profile" data-go="profile">Profile</a><a href="#enroll" data-go="enroll">Enroll</a><a id="ml2" href="#">Email us</a></div></div></footer>
+<footer><div class="w"><p><b>Odyssey Learning</b> · <span class="dom"></span></p><p>Structured online tutoring for high school and UTBK/SNBT learners.</p>
+<div class="fl"><a href="#home" data-go="home">Home</a><a href="#packages" data-go="packages">Packages &amp; Schedule</a><a href="#quizzes" data-go="quizzes">Quiz Bank</a><a href="#profile" data-go="profile">Student Profile</a><a href="#enroll" data-go="enroll">Enroll &amp; Contact</a><a id="ml2" href="#">Email us</a></div><p style="margin-top:14px;font-size:.8rem">© 2026 Odyssey Learning. All rights reserved.</p></div></footer>
 
-<nav class="dock glass" aria-label="Mobile">
-  <button data-go="home" class="on"><span>🏠</span>Home</button><button data-go="packages"><span>📅</span>Packages</button><button data-go="quizzes"><span>✅</span>Quizzes</button><button data-go="profile"><span>🙂</span>Profile</button><button data-go="enroll"><span>💳</span>Enroll</button>
+<nav class="dock glass" aria-label="Mobile navigation">
+  <button data-go="home" class="on"><i data-i="home"></i>Home</button><button data-go="packages"><i data-i="cal"></i>Packages</button><button data-go="quizzes"><i data-i="quiz"></i>Quizzes</button><button data-go="profile"><i data-i="user"></i>Profile</button><button data-go="enroll"><i data-i="card"></i>Enroll</button>
 </nav>
 
-<dialog id="tModal"><div class="db"><div style="display:flex;justify-content:space-between;align-items:center"><h3>Share your review</h3><button class="btn o s" data-close type="button">Close</button></div>
-<form id="tForm" novalidate><label for="tn">Your name</label><input id="tn" maxlength="60" placeholder="e.g., Raka Pratama"><label for="tc">Class &amp; school</label><input id="tc" maxlength="60" placeholder="e.g., Grade 11, SMAN 1 Balikpapan"><label for="tr">Rating</label><select id="tr"><option value="5">★★★★★ Excellent</option><option value="4">★★★★ Very good</option><option value="3">★★★ Good</option><option value="2">★★ Fair</option><option value="1">★ Needs work</option></select><label for="tm">Your feedback</label><textarea id="tm" rows="3" maxlength="400" placeholder="How was your experience?"></textarea>
-<div class="row"><button class="btn" id="tBtn" type="submit">Submit review</button><button class="btn o" data-close type="button">Cancel</button></div></form></div></dialog>
+<dialog id="tModal"><div class="db"><div class="hd"><h3>Share your review</h3><button class="btn o s" data-close type="button">Close</button></div>
+<form id="tForm" novalidate><label for="tn">Your name</label><input id="tn" maxlength="60" placeholder="e.g., Raka Pratama"><label for="tc">Class &amp; school</label><input id="tc" maxlength="60" placeholder="e.g., Grade 11, SMAN 1 Balikpapan"><label for="tr">Rating</label><select id="tr"><option value="5">5 stars, excellent</option><option value="4">4 stars, very good</option><option value="3">3 stars, good</option><option value="2">2 stars, fair</option><option value="1">1 star, needs work</option></select><label for="tm">Your feedback</label><textarea id="tm" rows="3" maxlength="400" placeholder="How was your learning experience?"></textarea>
+<div class="row"><button class="btn" id="tBtn" type="submit">Submit Review</button><button class="btn o" data-close type="button">Cancel</button></div></form></div></dialog>
 
-<button class="btn" id="chatBtn" data-chat><span class="mon" style="width:22px;height:22px;display:inline-block"></span>Ask Odyssey</button>
-<div class="glass" id="chat" hidden><div class="ch-h"><span class="mon" style="width:28px;height:28px"></span>Odyssey Assistant<button class="btn o s" data-chat aria-label="Close">✕</button></div><div class="msgs" id="msgs" aria-live="polite"></div>
-<div class="bq" id="bq"><button data-ask="What are the package prices?">Prices</button><button data-ask="Show live class schedule">Schedule</button><button data-ask="I want to try the practice quiz">Quiz Bank</button><button data-ask="How do I enroll and pay?">How to enroll</button><button data-ask="I want to chat on WhatsApp">WhatsApp</button></div>
-<form class="cf" id="cForm"><input id="cIn" placeholder="Ask about prices, schedule, quiz…" aria-label="Ask the assistant" autocomplete="off"><button class="btn s" type="submit">Send</button></form></div>
+<dialog id="mModal" class="wide"><div class="db"><div class="hd" style="margin-bottom:6px"><span class="tag" id="mTag"></span><button class="btn o s" data-close type="button">Close</button></div><div class="rd" id="mBody"></div></div></dialog>
+
+<button class="btn" id="chatBtn" data-chat type="button"><span class="mon"></span>Ask Boo</button>
+<div class="glass" id="chat" hidden><div class="ch-h"><span class="mon"></span><div>Ask Boo<small>Smart Bot Assistant</small></div><button class="btn o s" data-chat type="button">Close</button></div><div class="msgs" id="msgs" aria-live="polite"></div>
+<div class="bq" id="bq"><button data-ask="What are the package prices?">Prices</button><button data-ask="Show the live class schedule">Schedule</button><button data-ask="I want to try the practice quiz">Quiz Bank</button><button data-ask="Show my student profile">Profile</button><button data-ask="How do I enroll and pay?">How to enroll</button></div>
+<form class="cf" id="cForm"><input id="cIn" placeholder="Ask about prices, schedule, quiz" aria-label="Ask Boo" autocomplete="off"><button class="btn s" type="submit">Send</button></form></div>
 
 <script>
 // ===== CONFIG =====
-const SUPABASE_URL="https://khbwjnsalwemxxmvhalu.supabase.co",SUPABASE_ANON_KEY="sb_publishable_z0zacVsyrKmvE34lmhAxGQ_EuvAGs90",SB=`${SUPABASE_URL}/rest/v1`;
-const WEB3FORMS_ACCESS_KEY="PASTE_ACCESS_KEY_WEB3FORMS_DISINI"; // free key at web3forms.com
-const ADMIN_WA="6281352763395",ADMIN_EMAIL="odysseylearning@gmail.com";
-const DOMAIN=(location.host&&!location.host.startsWith("localhost"))?location.host:"aufa60.github.io";
+const SUPABASE_URL="https://khbwjnsalwemxxmvhalu.supabase.co",SUPABASE_ANON_KEY="sb_publishable_z0zacVsyrKmvE34lmhAxGQ_EuvAGs90",SB=SUPABASE_URL+"/rest/v1";
+const WEB3FORMS_ACCESS_KEY="PASTE_ACCESS_KEY_WEB3FORMS_DISINI"; // free key: web3forms.com
+const WA="6281352763395",MAIL="odysseylearning@gmail.com";
+const DOMAIN=(location.host&&!/^(localhost|127\.|0\.0\.0\.0)/.test(location.host))?location.host:"aufa60.github.io";
 // ===== HELPERS =====
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const ls=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const ls=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch{return d}},store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 const rp=n=>"Rp "+Number(n||0).toLocaleString("id-ID"),hm=()=>new Date().toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"});
-const waUrl=t=>`https://wa.me/${ADMIN_WA}?text=${encodeURIComponent(t)}`,mailUrl=(s,b)=>`mailto:${ADMIN_EMAIL}?subject=${encodeURIComponent(s)}&body=${encodeURIComponent(b)}`;
-const MON='<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="width:100%;height:100%;display:block"><path d="M28 28 22 8l16 12z" fill="#ffe3b3" stroke="#2a7c8c" stroke-width="3" stroke-linejoin="round"/><path d="M72 28 78 8 62 20z" fill="#ffe3b3" stroke="#2a7c8c" stroke-width="3" stroke-linejoin="round"/><ellipse cx="50" cy="58" rx="36" ry="34" fill="#46c2d4" stroke="#2a7c8c" stroke-width="3"/><circle cx="38" cy="50" r="10" fill="#fff"/><circle cx="62" cy="50" r="10" fill="#fff"/><circle cx="40" cy="51.5" r="5.2" fill="#14303a"/><circle cx="60" cy="51.5" r="5.2" fill="#14303a"/><circle cx="41.8" cy="49.5" r="1.8" fill="#fff"/><circle cx="61.8" cy="49.5" r="1.8" fill="#fff"/><path d="M30 68q20 20 40 0z" fill="#14303a" stroke="#14303a" stroke-width="3" stroke-linejoin="round"/><path d="M42 74l4-6 4 6z" fill="#fff"/></svg>';
-$$(".mon").forEach(e=>e.innerHTML=MON);
-function toast(m){const e=document.createElement("div");e.className="toast glass";e.textContent=m;$("#toasts").append(e);setTimeout(()=>e.remove(),3600)}
-async function sbFetch(p,o={}){const h={apikey:SUPABASE_ANON_KEY,"Content-Type":"application/json",...(SUPABASE_ANON_KEY.startsWith("eyJ")?{Authorization:`Bearer ${SUPABASE_ANON_KEY}`}:{}),...(o.headers||{})};const r=await fetch(SB+p,{...o,headers:h}),t=await r.text();let j=null;if(t){try{j=JSON.parse(t)}catch{j=t}}if(!r.ok){const e=new Error("HTTP "+r.status);e.code=j?.code||null;throw e}return j??[]}
+const waUrl=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`,mailUrl=(s,b)=>`mailto:${MAIL}?subject=${encodeURIComponent(s)}&body=${encodeURIComponent(b)}`;
+const card=h=>`<article class="card glass">${h}</article>`;
+function toast(m){const e=document.createElement("div");e.className="toast glass";e.textContent=m;$("#toasts").append(e);setTimeout(()=>e.remove(),3200)}
+// ===== ICONS (inline SVG, no emoji) =====
+const IC={home:'<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/>',quiz:'<rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 9l2 2 4-4M8 16h8"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>',card:'<rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/>',lock:'<rect x="5" y="11" width="14" height="10" rx="3"/><path d="M8 11V8a4 4 0 018 0v3"/>',book:'<path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14"/>',star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="currentColor"/>',arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',search:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',check:'<path d="M5 12l5 5 9-10"/>'};
+const ic=(n,s="")=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true" ${s?`style="${s}"`:""}>${IC[n]||""}</svg>`;
+// ===== BOO (inline SVG, blinking eyelids) =====
+const MON='<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="width:100%;height:100%;display:block;overflow:visible"><path d="M28 28L22 8l16 12z" fill="#ffe3b3" stroke="#2a7c8c" stroke-width="3" stroke-linejoin="round"/><path d="M72 28L78 8 62 20z" fill="#ffe3b3" stroke="#2a7c8c" stroke-width="3" stroke-linejoin="round"/><ellipse cx="50" cy="58" rx="36" ry="34" fill="#46c2d4" stroke="#2a7c8c" stroke-width="3"/><circle cx="38" cy="50" r="10" fill="#fff"/><circle cx="62" cy="50" r="10" fill="#fff"/><circle cx="40" cy="51.5" r="5.2" fill="#14303a"/><circle cx="60" cy="51.5" r="5.2" fill="#14303a"/><circle cx="41.8" cy="49.5" r="1.8" fill="#fff"/><circle cx="61.8" cy="49.5" r="1.8" fill="#fff"/><circle class="lid" cx="38" cy="50" r="10.6" fill="#46c2d4"/><circle class="lid" cx="62" cy="50" r="10.6" fill="#46c2d4"/><path d="M30 68q20 20 40 0z" fill="#14303a" stroke="#14303a" stroke-width="3" stroke-linejoin="round"/><path d="M41.5 68.5h9l-4.5 6.5z" fill="#fff"/></svg>';
+$$(".mon").forEach(e=>e.innerHTML=MON);$$("[data-i]").forEach(e=>e.outerHTML=ic(e.dataset.i));
+// ===== SOUND (Web Audio, auto-enabled after first interaction) =====
+let AC=null;
+const au=()=>{try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state==="suspended")AC.resume()}catch{}};
+["pointerdown","keydown","touchstart"].forEach(t=>addEventListener(t,au,{passive:true}));
+function tone(f,d=.12,ty="sine",v=.06,at=0,f2){if(!AC)return;try{const t=AC.currentTime+at,o=AC.createOscillator(),g=AC.createGain();o.type=ty;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+d+.03)}catch{}}
+const SFX={tap:()=>tone(540,.06,"sine",.04,0,420),nav:()=>{tone(300,.16,"sine",.05,0,720);tone(920,.09,"sine",.03,.08,1250)},boing:()=>{tone(260,.22,"triangle",.08,0,640);tone(720,.12,"sine",.05,.16,1000)},pop:()=>tone(420,.1,"sine",.07,0,860),ok:()=>{tone(660,.14,"sine",.07);tone(880,.14,"sine",.07,.09);tone(1175,.24,"sine",.06,.18)},bad:()=>tone(196,.28,"sine",.06,0,150),win:()=>[523,659,784,1047,1319].forEach((f,i)=>tone(f,.22,"sine",.055,i*.09))};
+// ===== NETWORK =====
+async function sbFetch(p,o={}){const h={apikey:SUPABASE_ANON_KEY,"Content-Type":"application/json",...(SUPABASE_ANON_KEY.startsWith("eyJ")?{Authorization:"Bearer "+SUPABASE_ANON_KEY}:{}),...(o.headers||{})};const r=await fetch(SB+p,{...o,headers:h}),t=await r.text();let j=null;if(t){try{j=JSON.parse(t)}catch{j=t}}if(!r.ok)throw new Error("HTTP "+r.status);return j??[]}
 async function sendWeb3Form(subject,f){if(!WEB3FORMS_ACCESS_KEY||WEB3FORMS_ACCESS_KEY.includes("PASTE_ACCESS_KEY"))return false;try{const r=await fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({access_key:WEB3FORMS_ACCESS_KEY,subject,from_name:"Odyssey Learning Website",...f})});const d=await r.json();return !!(d&&d.success)}catch{return false}}
-// ===== SOUND (Web Audio) =====
-let AC=null,soundOn=ls("ob_snd",true);
-function tone(f,d=.12,type="sine",v=.07,at=0){if(!soundOn)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const t=AC.currentTime+at,o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.setValueAtTime(f,t);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(AC.destination);o.start(t);o.stop(t+d+.02)}catch{}}
-const SFX={tap:()=>tone(620,.07,"sine",.05),boing:()=>{[330,520,420,640].forEach((f,i)=>tone(f,.1,"triangle",.07,i*.07))},ok:()=>{tone(660,.14,"sine",.08);tone(990,.22,"sine",.07,.1)},bad:()=>{tone(220,.22,"triangle",.07);tone(165,.26,"triangle",.06,.12)},win:()=>{[523,659,784,1047].forEach((f,i)=>tone(f,.2,"sine",.07,i*.11))}};
-function syncSnd(){$("#snd").textContent=soundOn?"🔊 On":"🔇 Mute"}
-$("#snd").onclick=()=>{soundOn=!soundOn;store("ob_snd",soundOn);syncSnd();SFX.tap()};syncSnd();
 // ===== DATA =====
 const PAGES=["home","packages","quizzes","profile","enroll"];
 const PACKS=[{n:"Study Pass",p:75000,t:"Most popular",dur:"30 days",d:"Full access to all study modules, Chapter 2 unlocking and unlimited quiz practice."},{n:"Live Class Pass",p:250000,t:"Live Zoom",dur:"30 days · 8 live sessions",d:"Everything in Study Pass plus 8 interactive Zoom sessions with subject tutors."},{n:"UTBK Booster",p:350000,t:"UTBK / SNBT",dur:"30 days · intensive",d:"Focused quantitative and literacy drills, timed tryouts and live problem-solving reviews."}];
-const SCHED=[{day:"Monday",time:"16:00 WITA",title:"Mathematics Core",topic:"Algebra & quadratic functions",tutor:"Mr. Dimas Pratama",room:"Zoom Room A1"},{day:"Wednesday",time:"19:30 WITA",title:"Science Workshop",topic:"Newton's Laws & stoichiometry",tutor:"Ms. Clara Wijaya",room:"Zoom Room B2"},{day:"Friday",time:"17:30 WITA",title:"English Academic Clinic",topic:"Grammar precision & academic reading",tutor:"Mr. Reza Mahendra",room:"Zoom Room C1"},{day:"Saturday",time:"09:00 WITA",title:"UTBK Reasoning Lab",topic:"Deductive logic & quantitative analysis",tutor:"Ms. Nadia Kusuma",room:"Zoom Room S4"}];
-const MODS=[["Algebra Foundations","Linear equations and inequalities","Quadratic functions and graphing"],["Physics & Motion","Forces, mass and Newton's Laws","Work, energy and power"],["Academic English","Core verb tenses and agreement","Passive voice and academic reading"]];
-// [subject, level, question, options, answerIndex, explanation]
+const SCHED=[{day:"Monday",time:"16:00 WITA",title:"Mathematics Core",topic:"Algebra and quadratic functions",tutor:"Mr. Dimas Pratama",room:"Zoom Room A1"},{day:"Wednesday",time:"19:30 WITA",title:"Science Workshop",topic:"Newton’s Laws and stoichiometry",tutor:"Ms. Clara Wijaya",room:"Zoom Room B2"},{day:"Friday",time:"17:30 WITA",title:"English Academic Clinic",topic:"Grammar precision and academic reading",tutor:"Mr. Reza Mahendra",room:"Zoom Room C1"},{day:"Saturday",time:"09:00 WITA",title:"UTBK Reasoning Lab",topic:"Deductive logic and quantitative analysis",tutor:"Ms. Nadia Kusuma",room:"Zoom Room S4"}];
+const MODS=[
+{n:"Algebra Foundations",d:"Equations, inequalities and quadratics",ch:[
+{t:"Linear Equations & Inequalities",c:"A linear equation has a variable with power 1. Solve it by applying the same operation to both sides until the variable stands alone. Inequalities work the same way, except the sign flips when you multiply or divide by a negative number.",ex:"Solve 3x − 5 ≥ 7.",st:["Add 5 to both sides: 3x ≥ 12.","Divide both sides by 3: x ≥ 4.","Check x = 5: 15 − 5 = 10, which is ≥ 7."],k:["Keep both sides balanced.","Flip the sign only when dividing by a negative.","Always verify with a test value."]},
+{t:"Quadratic Functions",c:"A quadratic has the form ax² + bx + c = 0. Solve it by factoring, completing the square or the formula x = (−b ± √(b² − 4ac)) / 2a. The discriminant b² − 4ac tells you how many real roots exist.",ex:"Solve x² − 7x + 12 = 0.",st:["Find two numbers that multiply to 12 and add to −7: −3 and −4.","Factor: (x − 3)(x − 4) = 0.","So x = 3 or x = 4."],k:["Discriminant > 0: two real roots; = 0: one; < 0: none.","The parabola opens upward when a > 0.","The vertex lies at x = −b / 2a."]}]},
+{n:"Physics & Motion",d:"Forces, energy and power",ch:[
+{t:"Newton’s Laws of Motion",c:"First law: an object keeps its motion unless a net force acts on it. Second law: F = m × a. Third law: every action force has an equal and opposite reaction force.",ex:"A 4 kg cart is pushed with a net force of 12 N. Find its acceleration.",st:["Write the law: F = m × a.","Rearrange: a = F / m.","Substitute: a = 12 / 4 = 3 m/s²."],k:["Use the net force, not a single force.","Force is measured in newtons (N).","Action and reaction act on different objects."]},
+{t:"Work, Energy & Power",c:"Work is force times displacement in the direction of the force: W = F × d. Kinetic energy is ½mv², and power is work per unit of time: P = W / t.",ex:"A 2 kg ball moves at 3 m/s. What is its kinetic energy?",st:["Use KE = ½ × m × v².","Substitute: ½ × 2 × 3² = 9.","Answer: 9 joules."],k:["Work is measured in joules (J).","Power is measured in watts (W).","Energy is conserved in an isolated system."]}]},
+{n:"Academic English",d:"Tenses, passive voice and reading",ch:[
+{t:"Verb Tenses & Agreement",c:"Simple Present describes habits and facts, and the verb takes -s or -es with he, she or it. Simple Past describes finished actions. Present Perfect (have/has + past participle) links the past to now.",ex:"Choose the correct form: She ___ (study) here since 2023.",st:["‘Since 2023’ signals a period that continues until now.","Use Present Perfect with she: has studied.","Answer: She has studied here since 2023."],k:["Match the verb to its subject.","‘Since’ and ‘for’ often signal Present Perfect.","Check the time marker first."]},
+{t:"Passive Voice & Academic Reading",c:"Passive voice puts the receiver of the action first: be + past participle. Use it when the doer is unknown or less important. In academic reading, find the main idea in the first and last sentences, then check how the evidence supports it.",ex:"Rewrite in passive: The team collected the data.",st:["Move the object to the front: The data …","Add be in the past tense: was collected.","Add the doer if needed: The data was collected by the team."],k:["Passive = be + past participle.","The tense stays the same as the active sentence.","Skim first, then read for evidence."]}]},
+{n:"UTBK Reasoning",d:"Patterns, logic and quantitative skills",ch:[
+{t:"Number Patterns & Logic",c:"For number sequences, test a constant difference first, then a constant ratio, then a second-level difference. For syllogisms, translate each statement into a set relationship before judging the conclusion.",ex:"Find the next number: 2, 5, 10, 17, …",st:["Differences: 3, 5, 7, so the difference grows by 2.","The next difference is 9.","Answer: 17 + 9 = 26."],k:["Check difference, then ratio, then second difference.","‘Some’ never proves ‘all’.","Draw a quick diagram for logic questions."]},
+{t:"Work, Ratio & Quantitative Reasoning",c:"Work problems rely on rates: add the rates of everyone working together. Ratios compare quantities, so convert them into fractions of a whole before calculating.",ex:"Two taps fill a pool in 6 and 12 hours. How long do they take together?",st:["Rates per hour: 1/6 and 1/12.","Add: 2/12 + 1/12 = 3/12 = 1/4.","Time together: 4 hours."],k:["Add rates, not times.","Total work = workers × days.","Convert ratios to fractions of the whole."]}]}];
+// [subject, level, question, options, answer index, explanation]
 const QR=[
 ["Mathematics","Easy","Solve for x: 2x + 6 = 14.",["3","4","5","8"],1,"Subtract 6 to get 2x = 8, then divide by 2: x = 4."],
 ["Mathematics","Easy","What is 15% of 200?",["15","20","30","45"],2,"0.15 × 200 = 30."],
-["Mathematics","Medium","What are the roots of x² − 5x + 6 = 0?",["1 and 6","2 and 3","-2 and -3","-1 and 6"],1,"(x − 2)(x − 3) = 0, so x = 2 or x = 3."],
+["Mathematics","Medium","What are the roots of x² − 5x + 6 = 0?",["1 and 6","2 and 3","−2 and −3","−1 and 6"],1,"(x − 2)(x − 3) = 0, so x = 2 or x = 3."],
 ["Mathematics","Hard","Given f(x) = 3x − 2 and g(x) = x² + 1, find (f ∘ g)(2).",["11","13","15","17"],1,"g(2) = 5, then f(5) = 3(5) − 2 = 13."],
 ["English","Easy","Choose the correct verb: She ___ to the library every morning.",["go","goes","going","gone"],1,"Third-person singular in Simple Present takes -es."],
-["English","Medium","Passive voice of: 'The instructor explained the concept clearly.'",["The concept is explained clearly by the instructor.","The concept was explained clearly by the instructor.","The concept explains clearly by the instructor.","The instructor was explained the concept clearly."],1,"Simple Past passive: was + past participle."],
+["English","Medium","Passive voice of: ‘The instructor explained the concept clearly.’",["The concept is explained clearly by the instructor.","The concept was explained clearly by the instructor.","The concept explains clearly by the instructor.","The instructor was explained the concept clearly."],1,"Simple Past passive: was + past participle."],
 ["English","Medium","Complete: If I ___ more time, I would review every practice test.",["have","has","had","will have"],2,"Second conditional: If + Simple Past, would + base verb."],
-["English","Hard","'Meticulous' is closest in meaning to which phrase?",["Hasty and approximate","Extremely careful about detail","Loud and persuasive","Uncertain and ambiguous"],1,"Meticulous means very careful and attentive to small details."],
+["English","Hard","‘Meticulous’ is closest in meaning to which phrase?",["Hasty and approximate","Extremely careful about detail","Loud and persuasive","Uncertain and ambiguous"],1,"Meticulous means very careful and attentive to small details."],
 ["Science","Easy","Which SI unit measures force?",["Joule","Watt","Newton","Pascal"],2,"Force is measured in newtons (N)."],
 ["Science","Easy","Which organelle mainly produces cellular energy (ATP)?",["Ribosome","Mitochondrion","Lysosome","Golgi apparatus"],1,"Mitochondria carry out aerobic respiration to make ATP."],
 ["Science","Medium","A 4 kg box gets a net force of 20 N on a frictionless surface. What is its acceleration?",["2 m/s²","4 m/s²","5 m/s²","80 m/s²"],2,"F = m × a, so a = 20 / 4 = 5 m/s²."],
 ["Science","Hard","A strong acid solution has pH = 3. What is [H⁺]?",["10⁻¹ M","10⁻³ M","3 × 10⁻¹ M","10⁻¹¹ M"],1,"pH = −log[H⁺], so [H⁺] = 10⁻³ M."],
-["World History","Easy","Which ancient civilization built the Great Pyramid of Giza?",["Mesopotamia","Ancient Egypt","Classical Greece","The Roman Empire"],1,"It was built in Egypt's Old Kingdom for Pharaoh Khufu."],
+["World History","Easy","Which ancient civilization built the Great Pyramid of Giza?",["Mesopotamia","Ancient Egypt","Classical Greece","The Roman Empire"],1,"It was built in Egypt’s Old Kingdom for Pharaoh Khufu."],
 ["World History","Medium","Which 15th-century invention by Gutenberg boosted European literacy?",["Magnetic compass","Movable-type printing press","Steam engine","Telescope"],1,"Movable type made books widely available."],
 ["World History","Hard","The 1955 Asian-African Conference was hosted in which city?",["Cairo","New Delhi","Bandung","Manila"],2,"It took place in Bandung, Indonesia."],
 ["UTBK Reasoning","Easy","Next number: 3, 6, 12, 24, …",["36","42","48","54"],2,"Each term doubles: 24 × 2 = 48."],
 ["UTBK Reasoning","Medium","All Odyssey participants complete weekly quizzes. Some Grade 12 students are Odyssey participants. What follows?",["All Grade 12 students complete weekly quizzes.","Some Grade 12 students complete weekly quizzes.","No Grade 12 students participate in Odyssey.","Only Grade 12 students complete weekly quizzes."],1,"That subset of Grade 12 students are participants, so they complete weekly quizzes."],
 ["UTBK Reasoning","Hard","6 technicians finish a project in 10 days. How many ADDITIONAL technicians finish it in 4 days?",["6","9","12","15"],1,"Total needed = 60 / 4 = 15, so 15 − 6 = 9 more."]
 ].map((r,i)=>({id:i+1,cat:r[0],lvl:r[1],q:r[2],o:r[3],a:r[4],e:r[5]}));
-const TESTI0=[["Raka Pratama","Grade 12 · SMAN 1 Balikpapan",5,"Clear explanations and well-organized quizzes. Sorting by difficulty helped me prepare steadily."],["Siti Rahmawati","Grade 11 · SMAN 2 Samarinda",5,"Clean, fast and easy on my phone. The live Zoom schedule keeps my week structured."],["Salsa Nabila","UTBK / SNBT candidate",5,"The Saturday reasoning sessions gave me a clear method for long analytical problems."],["Bintang Mahendra","Grade 10 · SMAN 5 Balikpapan",5,"The profile schedule keeps my study routine on track after school."],["Aulia Zahra","Grade 12 · MAN 1 Samarinda",4,"Calm, comfortable layout, and the WhatsApp consultation is very responsive."],["Fajar Nugroho","UTBK / SNBT candidate",5,"Great balance of live tutoring and self-paced drills. The quiz explanations really help."]].map(t=>({nama:t[0],info_kelas:t[1],rating:t[2],komentar:t[3]}));
-const DUMMY={nama:"Nadia Putri Pratama",wa:"6281299001122",sekolah:"SMAN 1 Balikpapan",kelas:"Grade 12",paket:"Live Class Pass",total:250000,orderId:"#ODY-2609"};
+const TESTI0=[["Raka Pratama","Grade 12 · SMAN 1 Balikpapan",5,"Clear explanations and well-organized quizzes. Sorting by difficulty helped me prepare steadily."],["Siti Rahmawati","Grade 11 · SMAN 2 Samarinda",5,"Clean, fast and easy on my phone. The live Zoom schedule keeps my week structured."],["Salsa Nabila","UTBK / SNBT candidate",5,"The Saturday reasoning sessions gave me a clear method for long analytical problems."],["Bintang Mahendra","Grade 10 · SMAN 5 Balikpapan",5,"The weekly schedule keeps my study routine on track after school."],["Aulia Zahra","Grade 12 · MAN 1 Samarinda",4,"A calm, comfortable layout, and the WhatsApp consultation is very responsive."],["Fajar Nugroho","UTBK / SNBT candidate",5,"A great balance of live tutoring and self-paced drills. The quiz explanations really help."]].map(t=>({nama:t[0],info_kelas:t[1],rating:t[2],komentar:t[3]}));
+const VIS=[["Live Classes","Weekly Zoom sessions","Small groups in Math, Science, English and UTBK Reasoning with live Q&A.","packages","See live schedule",'<svg viewBox="0 0 200 112"><rect x="14" y="10" width="172" height="92" rx="12" fill="#fff" stroke="#3bb8d0" stroke-width="2"/><rect x="24" y="20" width="100" height="62" rx="8" fill="#d8f1f6"/><circle cx="74" cy="46" r="11" fill="#46c2d4"/><path d="M52 82c3-14 41-14 44 0z" fill="#46c2d4"/><rect x="132" y="20" width="44" height="28" rx="6" fill="#e6f7ee"/><rect x="132" y="54" width="44" height="28" rx="6" fill="#fff1d8"/><rect x="24" y="88" width="30" height="8" rx="4" fill="#0b7b99"/><rect x="60" y="88" width="30" height="8" rx="4" fill="#cfe9ef"/></svg>',""],
+["Quiz Studio","Sortable quiz bank","Filter by subject and difficulty, with a clear explanation after every answer.","quizzes","Try a practice quiz",'<svg viewBox="0 0 200 112"><rect x="40" y="8" width="120" height="96" rx="12" fill="#fff" stroke="#3bb8d0" stroke-width="2"/><g fill="#d8f1f6"><rect x="78" y="26" width="64" height="10" rx="5"/><rect x="78" y="50" width="64" height="10" rx="5"/><rect x="78" y="74" width="64" height="10" rx="5"/></g><circle cx="62" cy="31" r="8" fill="#1f8f63"/><path d="M58 31l3 3 5-6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="62" cy="55" r="8" fill="#3bb8d0"/><circle cx="62" cy="79" r="8" fill="none" stroke="#3bb8d0" stroke-width="2"/></svg>',"ok"],
+["Student Dashboard","Your own profile","Track your package, quiz score and upcoming classes in one clean view.","profile","Open student profile",'<svg viewBox="0 0 200 112"><rect x="14" y="10" width="172" height="92" rx="12" fill="#fff" stroke="#3bb8d0" stroke-width="2"/><circle cx="38" cy="32" r="10" fill="#46c2d4"/><rect x="54" y="26" width="60" height="8" rx="4" fill="#cfe9ef"/><g fill="#3bb8d0"><rect x="30" y="64" width="18" height="28" rx="4"/><rect x="56" y="52" width="18" height="40" rx="4" fill="#0b7b99"/><rect x="82" y="72" width="18" height="20" rx="4"/></g><rect x="116" y="52" width="58" height="40" rx="8" fill="#e6f7ee"/><path d="M124 80l12-12 10 8 18-18" stroke="#1f8f63" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>',"warn"]];
 // ===== STATE =====
-let P=ls("ob_profile",null),busy=false,cur="home",pv="real",allT=[...TESTI0],lastScore=ls("ob_qscore",null),botInit=false;
+let P=ls("ob_profile",null),busy=false,cur="home",allT=[...TESTI0],lastScore=ls("ob_qscore",null),botInit=false;
 let qCat="All",qLvl="All",qSort="default",qList=[],qi=0,qA={};
-const active=()=>P&&P.status==="active";
+const active=()=>!!(P&&P.status==="active");
 const consultWa=waUrl("Hello Odyssey Learning, I would like a free consultation about your study packages and live classes."),
-consultMail=mailUrl("Study consultation — Odyssey Learning","Hello Odyssey Learning Team,\n\nI would like to learn more about your packages and live Zoom classes.\n\nName:\nGrade / School:\nQuestion:\n\nThank you!");
+consultMail=mailUrl("Study consultation | Odyssey Learning","Hello Odyssey Learning Team,\n\nI would like to learn more about your packages and live Zoom classes.\n\nName:\nGrade / School:\nQuestion:\n\nThank you!");
 ["#wa1","#wa2","#wa3"].forEach(s=>$(s).href=consultWa);["#ml1","#ml2"].forEach(s=>$(s).href=consultMail);$$(".dom").forEach(e=>e.textContent=DOMAIN);
-// ===== NAV =====
-function goPage(p,hash=true){if(!PAGES.includes(p))p="home";cur=p;$$(".page").forEach(e=>e.classList.toggle("on",e.id==="v-"+p));$$(".dnav a,.dock button").forEach(e=>e.classList.toggle("on",e.dataset.go===p));if(hash&&location.hash!=="#"+p)history.replaceState(null,"","#"+p);window.scrollTo({top:0,behavior:"smooth"});if(p==="profile")renderProfile()}
+// ===== NAVIGATION =====
+function goPage(p,hash=true){if(!PAGES.includes(p))p="home";cur=p;$$(".page").forEach(e=>e.classList.toggle("on",e.id==="v-"+p));$$(".dnav a,.dock button").forEach(e=>e.classList.toggle("on",e.dataset.go===p));if(hash&&location.hash!=="#"+p){try{history.replaceState(null,"","#"+p)}catch{}}window.scrollTo({top:0,behavior:"smooth"});if(p==="profile")renderProfile()}
 addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(PAGES.includes(h)&&h!==cur)goPage(h,false)});
 // ===== MASCOT =====
-const LINES=["Hi! Tap a bubble to explore","Let's ace your next exam!","Try our 18-question quiz bank!","Need help? Tap Ask Me!","You've got this!"];let mi=0;
+const LINES=["Hi, I’m Boo! Tap a bubble.","Let’s ace your next exam!","Try our 18-question quiz bank!","Need help? Tap Ask Boo!","You’ve got this!"];let mi=0;
 const say=t=>{$("#say").textContent=t};
 function bounce(){const a=$("#art");a.classList.remove("bo");void a.offsetWidth;a.classList.add("bo");SFX.boing();mi=(mi+1)%LINES.length;say(LINES[mi]);setTimeout(()=>a.classList.remove("bo"),500)}
-$("#mascot").onclick=bounce;$("#mascot").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();bounce()}};
+$("#mascot").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();bounce()}};
 $$(".bub").forEach(b=>{b.addEventListener("mouseenter",()=>say(b.dataset.say));b.addEventListener("focus",()=>say(b.dataset.say));b.addEventListener("mouseleave",()=>say(LINES[mi]))});
 // ===== STATIC RENDER =====
-const card=h=>`<article class="card glass">${h}</article>`;
-$("#packs").innerHTML=PACKS.map(k=>card(`<span class="tag">${esc(k.t)}</span><h3>${esc(k.n)}</h3><div class="price">${rp(k.p)}</div><small class="mut">${esc(k.dur)}</small><p class="sub">${esc(k.d)}</p><button class="btn" data-pack="${esc(k.n)}">Select plan</button>`)).join("");
-$("#regPack").innerHTML=PACKS.map(k=>`<option value="${esc(k.n)}">${esc(k.n)} — ${rp(k.p)}</option>`).join("");
+$("#inside").innerHTML=VIS.map(v=>card(`<div class="vis">${v[5]}</div><span class="tag ${v[6]}">${v[0]}</span><h3>${v[1]}</h3><p class="sub">${v[2]}</p><button class="btn o s" data-go="${v[3]}">${v[4]}</button>`)).join("");
+$("#packs").innerHTML=PACKS.map(k=>card(`<span class="tag">${esc(k.t)}</span><h3>${esc(k.n)}</h3><div class="price">${rp(k.p)}</div><small class="mut">${esc(k.dur)}</small><p class="sub">${esc(k.d)}</p><button class="btn" data-pack="${esc(k.n)}">Select Plan</button>`)).join("");
+$("#regPack").innerHTML=PACKS.map(k=>`<option value="${esc(k.n)}">${esc(k.n)} · ${rp(k.p)}</option>`).join("");
 $("#sched").innerHTML=SCHED.map(s=>card(`<span class="tag">${esc(s.day)} · ${esc(s.time)}</span><h3>${esc(s.title)}</h3><p class="sub">${esc(s.topic)}</p><small class="mut">${esc(s.tutor)} · ${esc(s.room)}</small><button class="btn o s" data-go="profile">View in my schedule</button>`)).join("");
-// ===== MODALS =====
-$("#openT").onclick=()=>{SFX.tap();$("#tModal").showModal()};
-$("#tModal").addEventListener("click",e=>{if(e.target===e.currentTarget||e.target.closest("[data-close]"))e.currentTarget.close()});
+$$("dialog").forEach(d=>d.addEventListener("click",e=>{if(e.target===d||e.target.closest("[data-close]"))d.close()}));
+$("#openT").onclick=()=>$("#tModal").showModal();
 // ===== QUIZ =====
 const CATS=["All",...new Set(QR.map(x=>x.cat))],LVLS=["All","Easy","Medium","Hard"],RK={Easy:1,Medium:2,Hard:3};
 function ctrls(){$("#cF").innerHTML=CATS.map(c=>`<button class="pill ${qCat===c?"on":""}" data-qc="${esc(c)}">${esc(c)} (${c==="All"?QR.length:QR.filter(x=>x.cat===c).length})</button>`).join("");$("#lF").innerHTML=LVLS.map(l=>`<button class="pill ${qLvl===l?"on":""}" data-ql="${l}">${l==="All"?"All levels":l}</button>`).join("")}
-function rebuild(reset=true){let l=QR.filter(x=>(qCat==="All"||x.cat===qCat)&&(qLvl==="All"||x.lvl===qLvl));
+function rebuild(reset=true){const l=QR.filter(x=>(qCat==="All"||x.cat===qCat)&&(qLvl==="All"||x.lvl===qLvl));
 if(qSort==="eh")l.sort((a,b)=>RK[a.lvl]-RK[b.lvl]||a.id-b.id);else if(qSort==="he")l.sort((a,b)=>RK[b.lvl]-RK[a.lvl]||a.id-b.id);else if(qSort==="subject")l.sort((a,b)=>a.cat.localeCompare(b.cat)||RK[a.lvl]-RK[b.lvl]);else if(qSort==="random"){for(let i=l.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[l[i],l[j]]=[l[j],l[i]]}}else l.sort((a,b)=>a.id-b.id);
 qList=l;if(reset){qi=0;qA={}}ctrls();drawQuiz()}
 const score=()=>qList.reduce((s,x)=>s+(qA[x.id]===x.a?1:0),0);
 function drawQuiz(){const box=$("#quiz"),n=qList.length,done=qList.filter(x=>qA[x.id]!==undefined).length,sc=score();
 $("#qBadge").textContent=`${n} question${n===1?"":"s"} active`;$("#qScore").textContent=`Score ${sc} / ${n}`;$("#qSum").textContent=`${qCat} · ${qLvl==="All"?"All levels":qLvl} · Answered ${done}/${n}`;
 $("#dots").innerHTML=qList.map((q,i)=>{const p=qA[q.id],c=p===undefined?(i===qi?"cur":""):(p===q.a?"ok":"no");return `<button class="dot ${c}" data-qj="${i}" aria-label="Question ${i+1}">${i+1}</button>`}).join("");
-if(!n){box.innerHTML='<h3>No questions match these filters</h3><p class="sub" style="margin:8px 0">Choose “All levels” or another subject.</p><button class="btn s" id="qClr">Show all questions</button>';$("#qClr").onclick=()=>{qCat="All";qLvl="All";qSort="default";$("#qSort").value="default";rebuild()};return}
+if(!n){box.innerHTML='<h3>No questions match these filters</h3><p class="sub" style="margin:8px 0">Choose “All levels” or another subject.</p><button class="btn s" data-qa="clear">Show all questions</button>';return}
 if(qi>=n){const pct=Math.round(sc/n*100);lastScore=`${sc} / ${n} (${pct}%) · ${qCat}`;store("ob_qscore",lastScore);
-box.innerHTML=`<span class="tag ${pct>=75?"ok":"warn"}">Quiz complete</span><h2 style="margin-top:8px">Final score: ${sc} / ${n} (${pct}%)</h2><div class="pg"><i style="width:100%"></i></div><p style="margin:10px 0">${pct===100?"Perfect score. Outstanding work!":pct>=70?"Well done! Try Hard difficulty next.":"Good practice. Review the explanations and try again."}</p><div class="row"><button class="btn" id="qr">Restart</button><button class="btn o" id="qsh">Shuffle &amp; retry</button><button class="btn o" data-go="profile">View in profile</button></div>`;
-$("#qr").onclick=()=>rebuild();$("#qsh").onclick=()=>{qSort="random";$("#qSort").value="random";rebuild()};if(!drawQuiz.fin){SFX.win()}drawQuiz.fin=true;return}
-drawQuiz.fin=false;const it=qList[qi],pk=qA[it.id],d=pk!==undefined,lc=it.lvl==="Easy"?"ok":it.lvl==="Medium"?"warn":"bad";
-box.innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><div style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">${esc(it.cat)}</span><span class="tag ${lc}">${it.lvl}</span></div><small class="mut"><b>Question ${qi+1} of ${n}</b></small></div><div class="pg"><i style="width:${(qi+(d?1:0))/n*100}%"></i></div><h3 style="margin-top:8px;font-size:1.08rem">${esc(it.q)}</h3>${it.o.map((t,i)=>`<button class="opt ${d?(i===it.a?"ok":i===pk?"no":""):""}" data-qo="${i}">${"ABCD"[i]}. ${esc(t)}</button>`).join("")}${d?`<div class="ex"><b>${pk===it.a?"Correct.":"Not quite."}</b> ${esc(it.e)}</div>`:""}<div class="row" style="justify-content:space-between"><button class="btn o s" id="qP" ${qi===0?"disabled":""}>← Previous</button><button class="btn s" id="qN">${qi===n-1?"Finish &amp; see score":"Next →"}</button></div>`;
-$$("[data-qo]").forEach(b=>b.onclick=()=>{if(qA[it.id]!==undefined)return;qA[it.id]=+b.dataset.qo;(qA[it.id]===it.a?SFX.ok:SFX.bad)();lastScore=`${score()} / ${n} · ${qCat}`;store("ob_qscore",lastScore);drawQuiz()});
-$("#qP").onclick=()=>{if(qi>0){SFX.tap();qi--;drawQuiz()}};$("#qN").onclick=()=>{SFX.tap();qi++;drawQuiz()}}
-$("#cF").onclick=e=>{const b=e.target.closest("[data-qc]");if(b){SFX.tap();qCat=b.dataset.qc;rebuild()}};
-$("#lF").onclick=e=>{const b=e.target.closest("[data-ql]");if(b){SFX.tap();qLvl=b.dataset.ql;rebuild()}};
+box.innerHTML=`<span class="tag ${pct>=75?"ok":"warn"}">Quiz complete</span><h2 style="margin-top:8px">Final score: ${sc} / ${n} (${pct}%)</h2><div class="pg"><i style="width:100%"></i></div><p style="margin:10px 0">${pct===100?"Perfect score. Outstanding work!":pct>=70?"Well done! Try the Hard level next.":"Good practice. Review the explanations and try again."}</p><div class="row"><button class="btn" data-qa="restart">Restart</button><button class="btn o" data-qa="shuffle">Shuffle &amp; retry</button><button class="btn o" data-go="profile">View in profile</button></div>`;return}
+const it=qList[qi],pk=qA[it.id],d=pk!==undefined,lc=it.lvl==="Easy"?"ok":it.lvl==="Medium"?"warn":"bad";
+box.innerHTML=`<div class="hd"><div style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">${esc(it.cat)}</span><span class="tag ${lc}">${it.lvl}</span></div><small class="mut"><b>Question ${qi+1} of ${n}</b></small></div><div class="pg"><i style="width:${(qi+(d?1:0))/n*100}%"></i></div><h3 style="margin-top:8px;font-size:1.08rem;line-height:1.35">${esc(it.q)}</h3>${it.o.map((t,i)=>`<button class="opt ${d?(i===it.a?"ok":i===pk?"no":""):""}" data-qo="${i}"><b>${"ABCD"[i]}.</b><span>${esc(t)}</span></button>`).join("")}${d?`<div class="ex"><b>${pk===it.a?"Correct.":"Not quite."}</b> ${esc(it.e)}</div>`:""}<div class="row" style="justify-content:space-between"><button class="btn o s" data-qa="prev" ${qi===0?"disabled":""}>Previous</button><button class="btn s" data-qa="next">${qi===n-1?"Finish & see score":"Next"}${ic("arrow")}</button></div>`}
 $("#qSort").onchange=e=>{qSort=e.target.value;rebuild()};$("#qReset").onclick=()=>{rebuild();toast("Quiz session reset.")};
-$("#dots").onclick=e=>{const b=e.target.closest("[data-qj]");if(b){SFX.tap();qi=+b.dataset.qj;drawQuiz()}};
+// ===== MODULES =====
+function renderMods(){const A=active();
+$("#mods").innerHTML=MODS.map((m,i)=>card(`<span class="tag">Module ${i+1}</span><h3>${esc(m.n)}</h3><p class="sub" style="font-size:.88rem">${esc(m.d)}</p><div class="chl">${m.ch.map((c,j)=>{const lk=j===1&&!A;return `<button class="chb ${lk?"lk":""}" data-mod="${i}-${j}">${ic(lk?"lock":"book")}<span><b>Chapter ${j+1}</b>${esc(c.t)}</span><em class="tag ${lk?"warn":"ok"}" style="font-style:normal">${lk?"Locked":j===0&&!A?"Free Preview":"Unlocked"}</em></button>`}).join("")}</div>`)).join("")}
+const modLinks=()=>MODS.map((m,i)=>`<button class="btn o s" data-mod="${i}-1" type="button">${ic("book")}${esc(m.n)}</button>`).join("");
+function openMod(i,j){const m=MODS[i],c=m&&m.ch[j];if(!c)return;if(j===1&&!active()){toast("Chapter 2 is locked. Enroll to unlock it.");goPage("enroll");return}
+$("#mTag").textContent=`${m.n} · Chapter ${j+1}${j===0&&!active()?" · Free Preview":""}`;
+$("#mBody").innerHTML=`<h2>${esc(c.t)}</h2><h3>Concept summary</h3><p>${esc(c.c)}</p><h3>Worked example</h3><div class="ex"><b>${esc(c.ex)}</b></div><ol style="margin-top:10px">${c.st.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><h3>Key points</h3><ul>${c.k.map(s=>`<li>${esc(s)}</li>`).join("")}</ul>${j===0&&!active()?'<div class="row"><button class="btn s" data-go="enroll" data-close>Unlock Chapter 2</button></div>':""}`;
+$("#mModal").showModal();$("#mModal .db").scrollTop=0}
 // ===== PROFILE =====
-function renderProfile(){const real=!!P,p=real?P:DUMMY,st=real?(P.status||"waiting_payment"):"preview",un=st==="active";
-$("#pHint").textContent=real?"Your registered details and personal weekly schedule.":"Sample data so you can preview the layout. Register to see your own details here.";
-$("#pCta").textContent=real?"View checkout":"Enroll with my details";
-$("#pBody").innerHTML=`<div class="pf"><div><span class="mon" style="display:block;width:56px;height:56px">${MON}</span></div><div style="flex:1;min-width:180px"><span class="tag ${un?"ok":"warn"}">${un?"Active · verified":st==="waiting_verification"?"Pending verification":st==="waiting_payment"?"Awaiting payment":"Sample profile (unverified)"}</span><h3 style="margin:6px 0 2px;font-size:1.2rem">${esc(p.nama)}</h3><small class="mut">${esc(p.kelas||"Grade 12")} · ${esc(p.sekolah||"")}</small></div></div>
-<div class="sg"><div class="st"><small>Package</small><strong>${esc(p.paket||"Live Class Pass")}</strong></div><div class="st"><small>WhatsApp</small><strong>${esc(p.wa||"-")}</strong></div><div class="st"><small>Chapter 2</small><strong style="color:${un?"var(--ok)":"var(--warn)"}">${un?"Unlocked":"Locked (preview)"}</strong></div><div class="st"><small>Latest quiz score</small><strong>${lastScore?esc(lastScore):"No attempt yet"}</strong></div></div>
-<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><h3 style="margin:0">Personal class schedule</h3><span class="tag">${SCHED.length} weekly sessions</span></div><p class="sub" style="margin:4px 0">${un?"Your Zoom links are active.":"Join buttons activate once your enrollment is confirmed."}</p>
-${SCHED.map((s,i)=>`<div class="si"><div><span class="tag ${i===0?"ok":""}">${esc(s.day)} · ${esc(s.time)}</span><h3 style="margin:6px 0 2px">${esc(s.title)}</h3><small class="mut">${esc(s.topic)} · ${esc(s.tutor)} · ${esc(s.room)}</small></div>${un?`<button class="btn g s" data-zoom="${esc(s.title)}">Join Zoom</button>`:`<span class="tag warn">${i===0?"Up next (preview)":"Preview"}</span>`}</div>`).join("")}
-<div class="row"><button class="btn" data-go="enroll">${real?"View checkout":"Register your profile"}</button><button class="btn o" data-go="quizzes">Practice in Quiz Bank</button><a class="btn o" target="_blank" rel="noopener" href="${esc(consultWa)}">WhatsApp support</a></div>`}
+function renderProfile(){const A=active(),g=!P;
+$("#pHint").textContent=g?"You are browsing as a guest. Register to personalize your profile.":"Your registered details and weekly live schedule.";
+const cta=$("#pCta");cta.textContent=g?"Register Now":A?"Open Modules":"Complete Payment";cta.dataset.go=A?"quizzes":"enroll";
+const nm=g?"Guest Learner (Not Registered Yet)":P.nama,sub=g?"Register to unlock your own dashboard":`${P.kelas||"Student"} · ${P.sekolah||""}`;
+$("#pBody").innerHTML=`<div class="pf"><span class="mon"></span><div style="flex:1;min-width:180px"><span class="tag ${A?"ok":"warn"}">${A?"Active Member":g?"Guest":"Awaiting payment"}</span><h3 style="margin:6px 0 2px;font-size:1.15rem">${esc(nm)}</h3><small class="mut">${esc(sub)}</small></div></div>
+<div class="sg"><div class="st"><small>Package</small><strong>${g?"None yet":esc(P.paket||"-")}</strong></div><div class="st"><small>WhatsApp</small><strong>${g?"-":esc(P.wa||"-")}</strong></div><div class="st"><small>Chapter 2</small><strong style="color:${A?"var(--ok)":"var(--warn)"}">${A?"Unlocked":"Locked"}</strong></div><div class="st"><small>Latest quiz score</small><strong>${lastScore?esc(lastScore):"No attempt yet"}</strong></div></div>
+<div class="hd"><h3 style="margin:0">Weekly live class schedule</h3><span class="tag">${SCHED.length} sessions</span></div><p class="sub" style="margin:4px 0">${A?"Your Zoom access is active. Tap Join Live Zoom when class starts.":"General schedule. Join buttons activate after your enrollment is confirmed."}</p>
+${SCHED.map(s=>`<div class="si"><div><span class="tag">${esc(s.day)} · ${esc(s.time)}</span><h3 style="margin:6px 0 2px">${esc(s.title)}</h3><small class="mut">${esc(s.topic)} · ${esc(s.tutor)} · ${esc(s.room)}</small></div>${A?`<button class="btn g s" data-zoom="${esc(s.room)}">Join Live Zoom</button>`:`<span class="tag warn">${ic("lock","width:13px;height:13px")}Members only</span>`}</div>`).join("")}
+${A?`<h3 style="margin-top:20px">Your modules</h3><div class="row" style="margin-top:8px">${modLinks()}</div>`:""}
+<div class="row"><button class="btn" data-go="enroll">${g?"Register Your Profile":A?"View Checkout":"Complete Payment"}</button><button class="btn o" data-go="quizzes">Practice in Quiz Bank</button><a class="btn o" target="_blank" rel="noopener" href="${esc(consultWa)}">WhatsApp Support</a></div>`}
 // ===== SEARCH =====
+const PG=[["Enroll & Contact","register enroll checkout payment qris contact whatsapp email","enroll"],["Student Profile","profile schedule score account dashboard","profile"],["Quiz Bank","quiz bank practice test","quizzes"]];
 function runSearch(){const raw=$("#q").value.trim(),q=raw.toLowerCase(),box=$("#sRes");if(!q){$("#qinfo").textContent="";box.innerHTML="";return}
-const h=[];PACKS.forEach(k=>{if(`${k.n} ${k.d} ${k.t} package pass price`.toLowerCase().includes(q))h.push({t:"Package",ti:`${k.n} (${rp(k.p)})`,s:k.d,pg:"packages"})});
-SCHED.forEach(s=>{if(`${s.day} ${s.time} ${s.title} ${s.topic} ${s.tutor} schedule live zoom class`.toLowerCase().includes(q))h.push({t:"Live class",ti:`${s.title} · ${s.day} ${s.time}`,s:`${s.topic} (${s.tutor})`,pg:"packages"})});
-CATS.filter(c=>c!=="All").forEach(c=>{const it=QR.filter(x=>x.cat===c);if(c.toLowerCase().includes(q)||it.some(x=>`${x.q} ${x.lvl} quiz`.toLowerCase().includes(q)))h.push({t:"Quiz bank",ti:`${c} (${it.length} questions)`,s:"Open with this subject selected",pg:"quizzes",c})});
-MODS.forEach(m=>{if(`${m.join(" ")} module chapter`.toLowerCase().includes(q))h.push({t:"Module",ti:m[0],s:"Chapter 1: "+m[1],pg:"quizzes"})});
-allT.forEach(t=>{if(`${t.nama} ${t.info_kelas} ${t.komentar} review`.toLowerCase().includes(q))h.push({t:"Review",ti:`${t.nama} (${t.info_kelas})`,s:t.komentar,pg:"home"})});
+const h=[],has=s=>s.toLowerCase().includes(q);
+PACKS.forEach(k=>has(`${k.n} ${k.t} ${k.d} package plan price`)&&h.push({t:"Package",ti:`${k.n} (${rp(k.p)})`,s:k.d,pg:"packages"}));
+SCHED.forEach(s=>has(`${s.day} ${s.time} ${s.title} ${s.topic} ${s.tutor} schedule live zoom class`)&&h.push({t:"Live class",ti:`${s.title} · ${s.day} ${s.time}`,s:`${s.topic} (${s.tutor})`,pg:"packages"}));
+CATS.filter(c=>c!=="All").forEach(c=>{const it=QR.filter(x=>x.cat===c);if(has(c)||it.some(x=>has(`${x.q} ${x.lvl} quiz`)))h.push({t:"Quiz bank",ti:`${c} (${it.length} questions)`,s:"Open the quiz with this subject selected",pg:"quizzes",c})});
+MODS.forEach(m=>has(`${m.n} ${m.d} ${m.ch.map(c=>c.t).join(" ")} module chapter study`)&&h.push({t:"Module",ti:m.n,s:`Chapter 1: ${m.ch[0].t}`,pg:"quizzes",x:"modSec"}));
+allT.forEach(t=>has(`${t.nama} ${t.info_kelas} ${t.komentar} review testimonial`)&&h.push({t:"Review",ti:`${t.nama} (${t.info_kelas})`,s:t.komentar,pg:"home",x:"revSec"}));
+PG.forEach(p=>has(`${p[0]} ${p[1]}`)&&h.push({t:"Page",ti:p[0],s:"Open this page",pg:p[2]}));
 $("#qinfo").textContent=h.length?`Found ${h.length} result${h.length===1?"":"s"} for “${raw}”`:`No results for “${raw}”. Try “Study Pass”, “Mathematics”, “UTBK” or “Zoom”.`;
-box.innerHTML=h.slice(0,6).map(x=>`<button class="hit" data-sgo="${x.pg}" ${x.c?`data-sc="${esc(x.c)}"`:""}><div><span class="tag" style="margin-bottom:4px">${x.t}</span><strong style="display:block">${esc(x.ti)}</strong><small class="mut">${esc(x.s)}</small></div><b style="color:var(--pri)">→</b></button>`).join("")}
+box.innerHTML=h.slice(0,6).map(x=>`<button class="hit" data-sgo="${x.pg}" ${x.c?`data-sc="${esc(x.c)}"`:""} ${x.x?`data-sx="${x.x}"`:""}><div><span class="tag" style="margin-bottom:4px">${x.t}</span><strong style="display:block">${esc(x.ti)}</strong><small class="mut">${esc(x.s)}</small></div>${ic("arrow")}</button>`).join("")}
 $("#q").oninput=runSearch;$("#sForm").onsubmit=e=>{e.preventDefault();runSearch()};
-// ===== CHECKOUT RENDER =====
-function render(){const real=P?.status||"none",v=pv==="real"?real:pv,prev=pv!=="real",un=v==="active";
-$("#stat").textContent=active()?"Active":real==="waiting_verification"?"Pending Verification":real==="waiting_payment"?"Awaiting Payment":"Not Enrolled";$("#stat").className="tag "+(active()?"ok":real==="none"?"":"warn");
-$("#mods").innerHTML=MODS.map(m=>card(`<span class="tag">Module</span><h3>${esc(m[0])}</h3><ul class="ch"><li>Chapter 1: ${esc(m[1])} <b>(Free)</b></li><li>Chapter 2: <span class="${active()?"":"lock"}">${esc(m[2])}</span> ${active()?'<span class="tag ok">Unlocked</span>':'<span class="tag warn">Locked</span>'}</li></ul>${active()?'<span class="tag ok">Full access active</span>':'<button class="btn o s" data-go="enroll">Unlock Chapter 2</button>'}`)).join("");
-const pk=PACKS.find(k=>k.n===(P?.paket||$("#regPack").value))||PACKS[0],oc=P?.orderId||("#ODY-"+(P?.wa?P.wa.slice(-4):"2609"));
-$("#mode").textContent=prev?"Preview mode":"Live status";$("#mode").className="tag "+(prev?"warn":active()?"ok":"");$("#oId").textContent=oc;$("#oStu").textContent=P?`${P.nama} (${P.kelas||"Student"})`:(prev?DUMMY.nama+" (sample)":"Not registered yet");$("#oPack").textContent=`${pk.n} · ${pk.dur}`;$("#oAmt").textContent=rp(P?.total||pk.p);
-$("#s1").className="step "+(v==="none"?"on":"done");$("#s2").className="step "+(v==="waiting_payment"?"on":(v==="waiting_verification"||un)?"done":"");$("#s3").className="step "+(un?"done":v==="waiting_verification"?"on":"");
-$("#cNone").hidden=v!=="none";$("#cPay").hidden=v!=="waiting_payment";$("#cWait").hidden=v!=="waiting_verification";$("#cDone").hidden=!un;
-$("#lockT").textContent=un?"🔓 Chapter 2 modules are unlocked. You have full access to every chapter and live class.":"🔒 Chapter 2 modules are locked until your payment is confirmed.";
-const nm=P?.nama||DUMMY.nama,wa=P?.wa||DUMMY.wa,sc=P?.sekolah||DUMMY.sekolah,gr=P?.kelas||DUMMY.kelas,pf=P?.bukti||"Nadia Putri (QRIS)",tt=rp(P?.total||pk.p);
-$("#proof").textContent="Sender reference: "+pf;
-$("#waLink").href=waUrl(`Hello Odyssey Learning! I am ${nm} (${gr}, ${sc} | WA: ${wa}). I paid ${tt} for ${pk.n} (${oc}). Sender: ${pf}. Here is my receipt:`);
-$("#mailLink").href=mailUrl(`Payment confirmation ${oc} — ${nm} (${pk.n})`,`Hello Odyssey Learning Team,\n\nOrder: ${oc}\nStudent: ${nm} (${gr}, ${sc})\nWhatsApp: ${wa}\nPackage: ${pk.n} (${tt})\nSender: ${pf}\n\nMy receipt is attached. Thank you!`);
+// ===== CHECKOUT / STATE RENDER =====
+function render(){const A=active(),pk=PACKS.find(k=>k.n===(P?P.paket:$("#regPack").value))||PACKS[0];
+$("#stat").textContent=A?"Active":P?"Awaiting Payment":"Not Enrolled";$("#stat").className="tag "+(A?"ok":"warn");renderMods();
+$("#oTag").textContent=A?"Active":P?"Awaiting payment":"Guest";$("#oTag").className="tag "+(A?"ok":P?"warn":"");
+$("#oId").textContent=P?P.orderId:"Created after Step 1";$("#oStu").textContent=P?`${P.nama} (${P.kelas||"Student"})`:"Guest Learner (Not Registered Yet)";$("#oPack").textContent=`${pk.n} · ${pk.dur}`;$("#oAmt").textContent=rp(P?P.total:pk.p);
+$("#s1").className="step "+(P?"done":"on");$("#s2").className="step "+(A?"done":P?"on":"");$("#s3").className="step "+(A?"done":"");
+$("#cNone").hidden=!!P;$("#cPay").hidden=!(P&&!A);$("#cDone").hidden=!A;
+$("#lockT").innerHTML=A?`${ic("lock","display:none")}All Chapter 2 modules are unlocked. You have full access to every chapter and live class.`:"Chapter 2 modules stay locked until your payment is confirmed. Chapter 1 is always free to read.";
+if(P){const oc=P.orderId,tt=rp(P.total),pf=P.bukti||"-";$("#proof").textContent="Sender reference: "+pf;$("#doneMods").innerHTML=modLinks();
+$("#waLink").href=waUrl(`Hello Odyssey Learning! I am ${P.nama} (${P.kelas}, ${P.sekolah} | WA: ${P.wa}). I paid ${tt} for ${P.paket} (${oc}). Sender: ${pf}. Here is my payment proof:`);
+$("#mailLink").href=mailUrl(`Payment proof ${oc} | ${P.nama} (${P.paket})`,`Hello Odyssey Learning Team,\n\nOrder: ${oc}\nStudent: ${P.nama} (${P.kelas}, ${P.sekolah})\nWhatsApp: ${P.wa}\nPackage: ${P.paket} (${tt})\nSender: ${pf}\n\nMy payment proof is attached. Thank you!`)}
 if(cur==="profile")renderProfile()}
-const syncPv=()=>$$("#pvSeg button").forEach(b=>b.classList.toggle("on",b.dataset.pv===pv));
-$("#pvSeg").onclick=e=>{const b=e.target.closest("[data-pv]");if(b){SFX.tap();pv=b.dataset.pv;syncPv();render()}};
-$("#tryPay").onclick=()=>{pv="waiting_payment";syncPv();render()};
-$("#pmSeg").onclick=e=>{const b=e.target.closest("[data-pm]");if(b){SFX.tap();$$("#pmSeg button").forEach(x=>x.classList.toggle("on",x===b));$("#pQ").hidden=b.dataset.pm!=="qris";$("#pB").hidden=b.dataset.pm!=="bank"}};
 $("#regPack").onchange=()=>{if(!P)render()};
-// ===== GLOBAL CLICKS =====
-document.addEventListener("click",e=>{
-const g=e.target.closest("[data-go]");if(g){e.preventDefault();SFX.tap();if(g.closest("#chat"))$("#chat").hidden=true;goPage(g.dataset.go);return}
-const s=e.target.closest("[data-sgo]");if(s){SFX.tap();if(s.dataset.sc){qCat=s.dataset.sc;qLvl="All";rebuild()}goPage(s.dataset.sgo);return}
-const pb=e.target.closest("[data-pack]");if(pb){SFX.tap();$("#regPack").value=pb.dataset.pack;pv="real";syncPv();render();goPage("enroll");toast(pb.dataset.pack+" selected. Complete your registration.")}
-if(e.target.closest(".bub"))SFX.tap();
-if(e.target.closest("[data-chat]")){SFX.tap();toggleChat()}
-const c=e.target.closest("[data-copy]");if(c){navigator.clipboard?.writeText(c.dataset.copy).catch(()=>{});toast("Copied "+c.dataset.copy)}
-const z=e.target.closest("[data-zoom]");if(z)toast("Launching Zoom for "+z.dataset.zoom+"…")});
-// ===== SAVE / FORMS =====
 async function save(patch){P={...(P||{}),...patch};store("ob_profile",P);render();try{await sbFetch("/odyssey_students?on_conflict=wa",{method:"POST",headers:{Prefer:"resolution=merge-duplicates,return=minimal"},body:JSON.stringify({wa:P.wa,nama:P.nama,sekolah:P.sekolah,kelas:P.kelas,data_json:P,updated_at:new Date().toISOString()})})}catch{}}
-$("#regForm").onsubmit=async e=>{e.preventDefault();if(busy)return;const f=new FormData(e.target),nama=String(f.get("nama")||"").trim(),wa=String(f.get("wa")||"").replace(/\D/g,""),sekolah=String(f.get("sekolah")||"").trim(),brief=String(f.get("brief")||"").trim();
-if(nama.length<2)return toast("Please enter your full name.");if(wa.length<9||wa.length>15)return toast("Please enter a valid WhatsApp number (9–15 digits).");if(sekolah.length<2)return toast("Please enter your school name.");
-busy=true;$("#regBtn").disabled=true;$("#regBtn").textContent="Saving…";const pk=PACKS.find(k=>k.n===f.get("paket"))||PACKS[0],orderId="#ODY-"+wa.slice(-4);pv="real";syncPv();
+function resetEnroll(){P=null;try{localStorage.removeItem("ob_profile")}catch{}$("#regForm").reset();$("#sender").value="";$("#payNote").value="";render();toast("Ready for a new enrollment.");window.scrollTo({top:0,behavior:"smooth"})}
+// ===== FORMS =====
+$("#regForm").onsubmit=async e=>{e.preventDefault();if(busy)return;if(active())return toast("This enrollment is active. Use Start New Enrollment to register another student.");
+const f=new FormData(e.target),nama=String(f.get("nama")||"").trim(),wa=String(f.get("wa")||"").replace(/\D/g,""),sekolah=String(f.get("sekolah")||"").trim(),brief=String(f.get("brief")||"").trim();
+if(nama.length<2)return toast("Please enter your full name.");if(wa.length<9||wa.length>15)return toast("Enter a valid WhatsApp number (9 to 15 digits).");if(sekolah.length<2)return toast("Please enter your school name.");
+busy=true;$("#regBtn").disabled=true;$("#regBtn").textContent="Saving...";const pk=PACKS.find(k=>k.n===f.get("paket"))||PACKS[0],orderId="#ODY-"+wa.slice(-4);
 await save({nama,wa,sekolah,kelas:f.get("kelas"),paket:pk.n,total:pk.p,orderId,brief,status:"waiting_payment",bukti:""});
-await sendWeb3Form(`New student registration — ${nama} (${pk.n})`,{Type:"Student Registration",Order_ID:orderId,Name:nama,WhatsApp:wa,School:sekolah,Grade:f.get("kelas"),Package:`${pk.n} (${rp(pk.p)})`,Brief:brief||"-"});
-busy=false;$("#regBtn").disabled=false;$("#regBtn").textContent="Register & continue";SFX.win();toast("Registration saved! Review your payment details.");$("#checkout").scrollIntoView({behavior:"smooth"})};
-$("#sendBtn").onclick=async()=>{if(busy)return;if(!P){toast("Preview mode: complete the registration form first.");$("#rn").focus();return}
-const sender=$("#sender").value.trim(),via=$("#payVia").value,note=$("#payNote").value.trim();if(sender.length<2)return toast("Enter the sender name shown on your receipt.");
-busy=true;$("#sendBtn").disabled=true;$("#sendBtn").textContent="Submitting…";pv="real";syncPv();
-await save({status:"waiting_verification",bukti:`${sender} (${via}${note?" · "+note:""})`});
-const ok=await sendWeb3Form(`Payment submitted ${P.orderId} — ${P.nama}`,{Type:"Payment Verification",Order_ID:P.orderId,Name:P.nama,WhatsApp:P.wa,Package:`${P.paket} (${rp(P.total)})`,Sender_Name:sender,Channel:via,Note:note||"-"});
-busy=false;$("#sendBtn").disabled=false;$("#sendBtn").textContent="I have paid — submit for verification";$("#sender").value="";$("#payNote").value="";SFX.win();
-toast(ok?"Submitted! Email notification sent to the Odyssey team.":"Submitted! Send your receipt via WhatsApp or email below.")};
-// ===== TESTIMONIALS =====
-function renderT(l){allT=l;$("#testi").innerHTML=l.map(t=>{const r=Math.min(5,Math.max(1,+t.rating||5));return card(`<div class="stars" aria-label="Rating ${r} of 5">${"★".repeat(r)}</div><p>“${esc(t.komentar)}”</p><div style="margin-top:auto"><strong style="display:block">${esc(t.nama)}</strong><small class="mut">${esc(t.info_kelas)}</small></div>`)}).join("")}
+await sendWeb3Form(`New student registration | ${nama} (${pk.n})`,{Type:"Student Registration",Order_ID:orderId,Name:nama,WhatsApp:wa,School:sekolah,Grade:f.get("kelas"),Package:`${pk.n} (${rp(pk.p)})`,Goal:brief||"-"});
+busy=false;$("#regBtn").disabled=false;$("#regBtn").textContent="Register & Continue";SFX.win();toast("Registration saved. Continue to payment.");$("#checkout").scrollIntoView({behavior:"smooth",block:"start"})};
+$("#sendBtn").onclick=async()=>{if(busy||!P||active())return;const sender=$("#sender").value.trim(),via=$("#payVia").value,note=$("#payNote").value.trim();if(sender.length<2)return toast("Enter the sender name shown on your receipt.");
+busy=true;$("#sendBtn").disabled=true;$("#sendBtn").textContent="Confirming...";
+await save({status:"active",bukti:`${sender} (${via}${note?" · "+note:""})`,paidAt:new Date().toISOString()});
+const ok=await sendWeb3Form(`Payment confirmed ${P.orderId} | ${P.nama}`,{Type:"Payment Confirmation",Order_ID:P.orderId,Name:P.nama,WhatsApp:P.wa,Package:`${P.paket} (${rp(P.total)})`,Sender_Name:sender,Channel:via,Note:note||"-"});
+busy=false;$("#sendBtn").disabled=false;$("#sendBtn").textContent="Confirm Payment & Unlock Access";SFX.win();toast(ok?"Payment confirmed. Email sent to the Odyssey team.":"Payment confirmed. Access unlocked.")};
 async function loadT(){renderT([...ls("ob_local_testi",[]),...TESTI0]);try{const r=await sbFetch("/odyssey_testimonials?select=id,nama,info_kelas,rating,komentar,created_at&order=created_at.desc&limit=12");if(Array.isArray(r)&&r.length)renderT([...r,...TESTI0])}catch{}}
+function renderT(l){allT=l;$("#testi").innerHTML=l.map(t=>{const r=Math.min(5,Math.max(1,+t.rating||5));return card(`<div class="stars" role="img" aria-label="Rating ${r} of 5">${ic("star").repeat(r)}</div><p>“${esc(t.komentar)}”</p><div style="margin-top:auto"><strong style="display:block">${esc(t.nama)}</strong><small class="mut">${esc(t.info_kelas)}</small></div>`)}).join("")}
 $("#tForm").onsubmit=async e=>{e.preventDefault();if(busy)return;const nama=$("#tn").value.trim(),info_kelas=$("#tc").value.trim(),rating=+$("#tr").value||5,komentar=$("#tm").value.trim();
 if(nama.length<2)return toast("Please enter your name.");if(info_kelas.length<2)return toast("Please enter your class and school.");if(komentar.length<5)return toast("Please write at least 5 characters.");
-busy=true;$("#tBtn").disabled=true;$("#tBtn").textContent="Submitting…";const pl={nama,info_kelas,rating,komentar};
+busy=true;$("#tBtn").disabled=true;$("#tBtn").textContent="Submitting...";const pl={nama,info_kelas,rating,komentar};
 try{await sbFetch("/odyssey_testimonials",{method:"POST",headers:{Prefer:"return=minimal"},body:JSON.stringify(pl)})}catch{const l=ls("ob_local_testi",[]);l.unshift(pl);store("ob_local_testi",l)}
-e.target.reset();$("#tModal").close();SFX.win();toast("Thank you! Your review was added.");await loadT();busy=false;$("#tBtn").disabled=false;$("#tBtn").textContent="Submit review"};
+e.target.reset();$("#tModal").close();SFX.win();toast("Thank you! Your review was added.");await loadT();busy=false;$("#tBtn").disabled=false;$("#tBtn").textContent="Submit Review"};
 $("#subForm").onsubmit=async e=>{e.preventDefault();if(busy)return;const nama=$("#sn").value.trim(),email=$("#se").value.trim().toLowerCase(),ok=$("#subOk");
 if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email))return toast("Please enter a valid email address.");
 const subs=ls("ob_subs",[]);if(subs.includes(email)){ok.hidden=false;ok.textContent="You are already subscribed.";return}
-busy=true;$("#subBtn").disabled=true;$("#subBtn").textContent="Subscribing…";
-await Promise.allSettled([sbFetch("/odyssey_subscribers",{method:"POST",headers:{Prefer:"return=minimal"},body:JSON.stringify({email,nama,minat:"Newsletter Opt-In"})}),sendWeb3Form("New newsletter subscriber — Odyssey Learning",{Type:"Newsletter Subscriber",Name:nama||"-",Email:email})]);
-subs.push(email);store("ob_subs",subs);ok.hidden=false;ok.textContent="Subscribed! Free practice sets are on the way.";SFX.win();toast("Subscribed to the Odyssey newsletter!");e.target.reset();busy=false;$("#subBtn").disabled=false;$("#subBtn").textContent="Subscribe"};
-// ===== BOT =====
-function botMsg(t,user=false,act=""){const a=$("#msgs");a.insertAdjacentHTML("beforeend",`<div class="mg ${user?"me":"bo"}">${esc(t)}${act?`<div class="ba">${act}</div>`:""}<small>${user?"You":"Odyssey Bot"} · ${hm()}</small></div>`);a.scrollTop=a.scrollHeight}
-function reply(raw){const q=raw.toLowerCase(),B=(p,l,c="")=>`<button class="btn ${c} s" data-go="${p}">${l}</button>`;
-if(/(price|harga|cost|paket|package|pass|utbk|biaya)/.test(q))return{t:"We offer three 30-day plans: Study Pass (Rp 75.000), Live Class Pass with 8 Zoom sessions (Rp 250.000) and UTBK Booster (Rp 350.000).",a:B("packages","Open packages")};
+busy=true;$("#subBtn").disabled=true;$("#subBtn").textContent="Subscribing...";
+await Promise.allSettled([sbFetch("/odyssey_subscribers",{method:"POST",headers:{Prefer:"return=minimal"},body:JSON.stringify({email,nama,minat:"Newsletter Opt-In"})}),sendWeb3Form("New newsletter subscriber | Odyssey Learning",{Type:"Newsletter Subscriber",Name:nama||"-",Email:email})]);
+subs.push(email);store("ob_subs",subs);ok.hidden=false;ok.textContent="Subscribed! Free practice sets are on the way.";SFX.win();toast("Subscribed to the Odyssey newsletter.");e.target.reset();busy=false;$("#subBtn").disabled=false;$("#subBtn").textContent="Subscribe"};
+// ===== ASK BOO (smart bot, not a live agent) =====
+function botMsg(t,user=false,act=""){const a=$("#msgs");a.insertAdjacentHTML("beforeend",`<div class="mg ${user?"me":"bo"}">${esc(t)}${act?`<div class="ba">${act}</div>`:""}<small>${user?"You":"Boo"} · ${hm()}</small></div>`);a.scrollTop=a.scrollHeight}
+function reply(raw){const q=raw.toLowerCase(),B=(p,l,c="")=>`<button class="btn ${c} s" data-go="${p}" type="button">${l}</button>`;
+if(/(price|harga|cost|paket|package|plan|biaya|booster|pass)/.test(q))return{t:"We offer three 30-day plans: Study Pass (Rp 75.000), Live Class Pass with 8 Zoom sessions (Rp 250.000) and UTBK Booster (Rp 350.000).",a:B("packages","Open packages")+B("enroll","Enroll","o")};
 if(/(schedule|jadwal|zoom|live|class|kelas|tutor|time)/.test(q))return{t:"Live Zoom classes run every Monday (Math), Wednesday (Science), Friday (English) and Saturday (UTBK Reasoning), in WITA.",a:B("packages","View schedule")+B("profile","My profile","o")};
-if(/(quiz|kuis|soal|practice|test|module|chapter)/.test(q))return{t:"The Quiz Bank has 18 questions across 5 subjects, with difficulty filters and instant explanations.",a:B("quizzes","Open quiz bank")};
-if(/(profile|account|score|skor)/.test(q))return{t:"Preview your student profile, latest quiz score and weekly schedule anytime.",a:B("profile","Open profile")};
-if(/(enroll|register|daftar|order|pay|bayar|qris|transfer|checkout)/.test(q))return{t:"Fill in the registration form, pay by QRIS or transfer, then confirm on WhatsApp or by email.",a:B("enroll","Go to enroll & checkout")};
-if(/(email|mail|newsletter|subscribe|promo)/.test(q))return{t:"Open a pre-filled email draft, or join the newsletter on the Home page for free practice sets.",a:`<a class="btn s" href="${esc(consultMail)}">Email draft</a>`+B("home","Newsletter","o")};
-return{t:"For other questions, chat with our team on WhatsApp (0813-5276-3395) or send an email. We reply promptly.",a:`<a class="btn g s" target="_blank" rel="noopener" href="${esc(waUrl(`Hello Odyssey Learning! I wanted to ask: "${raw}"`))}">WhatsApp</a><a class="btn o s" href="${esc(mailUrl("Question from Odyssey Learning website",`Hello Odyssey Learning Team,\n\n${raw}\n\nThank you!`))}">Email draft</a>`}}
-function ask(t){t=t.trim();if(!t)return;botMsg(t,true);const r=reply(t);setTimeout(()=>botMsg(r.t,false,r.a),200)}
-function toggleChat(){const b=$("#chat"),o=b.hidden;b.hidden=!o;if(o){if(!botInit){botInit=true;botMsg("Hello! I'm the Odyssey Assistant. Tap a topic or ask about prices, schedules, quizzes or enrollment.")}$("#cIn").focus()}}
-$("#bq").onclick=e=>{const b=e.target.closest("[data-ask]");if(b){SFX.tap();ask(b.dataset.ask)}};
-$("#cForm").onsubmit=e=>{e.preventDefault();const i=$("#cIn"),t=i.value.trim();if(!t)return;i.value="";SFX.tap();ask(t)};
+if(/(quiz|kuis|soal|practice|test|module|modul|chapter|materi)/.test(q))return{t:"The Quiz Bank has 18 questions across 5 subjects with difficulty filters and instant explanations. Below it you will find four readable study modules.",a:B("quizzes","Open quiz bank")};
+if(/(profile|account|score|skor|akun)/.test(q))return{t:"Your Student Profile shows your status, latest quiz score and weekly class schedule.",a:B("profile","Open profile")};
+if(/(enroll|register|daftar|order|pay|bayar|qris|transfer|checkout|how)/.test(q))return{t:"It takes three steps: register, pay by QRIS or bank transfer, then confirm your payment. Your modules unlock right away.",a:B("enroll","Go to enroll & checkout")};
+if(/(email|mail|newsletter|subscribe|promo)/.test(q))return{t:"You can open a pre-filled email draft, or join our newsletter on the Home page for free practice sets.",a:`<a class="btn s" href="${esc(consultMail)}">Email draft</a>`+B("home","Newsletter","o")};
+return{t:"I am a smart assistant, so I may not know that one. Our team can help on WhatsApp (0813-5276-3395) or by email.",a:`<a class="btn g s" target="_blank" rel="noopener" href="${esc(waUrl(`Hello Odyssey Learning! I wanted to ask: "${raw}"`))}">WhatsApp</a><a class="btn o s" href="${esc(mailUrl("Question from the Odyssey Learning website",`Hello Odyssey Learning Team,\n\n${raw}\n\nThank you!`))}">Email draft</a>`}}
+function ask(t){t=t.trim();if(!t)return;botMsg(t,true);const r=reply(t);setTimeout(()=>botMsg(r.t,false,r.a),220)}
+function toggleChat(){const b=$("#chat"),o=b.hidden;b.hidden=!o;if(o){if(!botInit){botInit=true;botMsg("Hi, I’m Boo, your smart assistant. Tap a topic or ask about prices, schedules, quizzes or enrollment.")}$("#cIn").focus({preventScroll:true})}}
+$("#cForm").onsubmit=e=>{e.preventDefault();const i=$("#cIn"),t=i.value.trim();if(!t)return;i.value="";SFX.pop();ask(t)};
+addEventListener("keydown",e=>{if(e.key==="Escape")$("#chat").hidden=true});
+// ===== GLOBAL CLICKS (one place decides each sound) =====
+document.addEventListener("click",e=>{const T=e.target,c=s=>T.closest(s);let x;
+if(c("#mascot"))return bounce();
+if(x=c("[data-qo]")){const it=qList[qi];if(!it||qA[it.id]!==undefined)return;qA[it.id]=+x.dataset.qo;qA[it.id]===it.a?SFX.ok():SFX.bad();lastScore=`${score()} / ${qList.length} · ${qCat}`;store("ob_qscore",lastScore);return drawQuiz()}
+if(x=c("[data-qa]")){const a=x.dataset.qa;if(a==="prev"){if(qi>0){SFX.tap();qi--}}else if(a==="next"){qi++;qi>=qList.length?SFX.win():SFX.tap()}else if(a==="shuffle"){SFX.tap();qSort="random";$("#qSort").value="random";return rebuild()}else if(a==="restart"){SFX.tap();return rebuild()}else if(a==="clear"){SFX.tap();qCat="All";qLvl="All";qSort="default";$("#qSort").value="default";return rebuild()}return drawQuiz()}
+if(x=c("[data-qc]")){SFX.tap();qCat=x.dataset.qc;return rebuild()}
+if(x=c("[data-ql]")){SFX.tap();qLvl=x.dataset.ql;return rebuild()}
+if(x=c("[data-qj]")){SFX.tap();qi=+x.dataset.qj;return drawQuiz()}
+if(x=c("[data-mod]")){SFX.tap();const[i,j]=x.dataset.mod.split("-").map(Number);return openMod(i,j)}
+if(x=c("[data-go]")){e.preventDefault();SFX.nav();if(x.closest("#chat"))$("#chat").hidden=true;return goPage(x.dataset.go)}
+if(x=c("[data-sgo]")){SFX.nav();if(x.dataset.sc){qCat=x.dataset.sc;qLvl="All";rebuild()}goPage(x.dataset.sgo);if(x.dataset.sx)setTimeout(()=>$("#"+x.dataset.sx).scrollIntoView({behavior:"smooth"}),120);return}
+if(x=c("[data-pack]")){SFX.nav();$("#regPack").value=x.dataset.pack;render();goPage("enroll");return toast(x.dataset.pack+" selected. Complete your registration.")}
+if(c("[data-chat]")){SFX.pop();return toggleChat()}
+if(x=c("[data-ask]")){SFX.pop();return ask(x.dataset.ask)}
+if(x=c("[data-pm]")){SFX.tap();$$("#pmSeg button").forEach(b=>b.classList.toggle("on",b===x));$("#pQ").hidden=x.dataset.pm!=="qris";$("#pB").hidden=x.dataset.pm!=="bank";return}
+if(x=c("[data-copy]")){SFX.tap();navigator.clipboard?.writeText(x.dataset.copy)?.catch(()=>{});return toast("Copied "+x.dataset.copy)}
+if(x=c("[data-zoom]")){SFX.tap();return toast("Opening "+x.dataset.zoom+". Your tutor shares the link in class.")}
+if(c("[data-new]")){SFX.tap();return resetEnroll()}
+if(c("button,a,.pill"))SFX.tap()});
 // ===== INIT =====
 if(P){$("#rn").value=P.nama||"";$("#rw").value=P.wa||"";$("#rs").value=P.sekolah||"";if(P.kelas)$("#rk").value=P.kelas;if(P.paket)$("#regPack").value=P.paket;if(P.brief)$("#rNote").value=P.brief}
 rebuild();render();loadT();const h0=location.hash.slice(1);goPage(PAGES.includes(h0)?h0:"home",false);
