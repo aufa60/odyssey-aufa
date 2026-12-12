@@ -13,7 +13,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cellipse cx='50' cy='58' rx='36' ry='34' fill='%2346c2d4'/%3E%3Ccircle cx='38' cy='50' r='10' fill='%23fff'/%3E%3Ccircle cx='62' cy='50' r='10' fill='%23fff'/%3E%3Ccircle cx='40' cy='52' r='5' fill='%2314303a'/%3E%3Ccircle cx='60' cy='52' r='5' fill='%2314303a'/%3E%3C/svg%3E">
 <style>
-:root{--ink:#132a33;--mut:#55717c;--pri:#0b7b99;--pri2:#3bb8d0;--ok:#1f8f63;--warn:#b67312;--bad:#c24645;--bd:rgba(11,123,153,.14);--e:cubic-bezier(.22,1,.36,1);--sh:0 12px 32px -16px rgba(20,70,90,.28)}
+:root{--ink:#132a33;--mut:#55717c;--pri:#0b7b99;--pri2:#3bb8d0;--ok:#1f8f63;--warn:#b67312;--bad:#c24645;--bd:rgba(11,123,153,.14);--e:cubic-bezier(.22,1,.36,1);--sp:cubic-bezier(.34,1.56,.64,1);--sh:0 12px 32px -16px rgba(20,70,90,.28)}
 :root,html,body{color-scheme:only light;forced-color-adjust:none}
 html{background-color:#f5f9fc!important;color:#132a33}
 body{background-color:#f5f9fc!important;color:#132a33}
@@ -21,7 +21,7 @@ body{background-color:#f5f9fc!important;color:#132a33}
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
 html{max-width:100%;overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font:16px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Display","Plus Jakarta Sans","Inter",system-ui,sans-serif;min-height:100dvh;overflow-x:clip;padding-bottom:calc(112px + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
+body{font:16px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Display","Plus Jakarta Sans","Inter",system-ui,sans-serif;min-height:100dvh;overflow-x:clip;padding-bottom:calc(150px + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
 /* Living Aurora Mesh: transform-only animation, GPU friendly */
 .aurora{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:#f5f9fc}
 .orb{position:absolute;border-radius:50%;will-change:transform;backface-visibility:hidden;transform:translate3d(0,0,0)}
@@ -36,77 +36,97 @@ body{font:16px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Display","Plus Jaka
 main,footer{position:relative;z-index:1}
 @media(min-width:920px){body{padding-bottom:36px}}
 h1,h2,h3{font-family:-apple-system,"SF Pro Display","Plus Jakarta Sans","Inter",sans-serif;letter-spacing:-.025em;line-height:1.15}
-h1{font-size:clamp(2.1rem,8.4vw,3.7rem);font-weight:800}h2{font-size:clamp(1.4rem,4.4vw,1.9rem);font-weight:800}h3{font-size:1.05rem;font-weight:700;margin-bottom:4px}
+h1{font-size:clamp(2rem,8.2vw,3.6rem);font-weight:800;text-wrap:balance}h2{font-size:clamp(1.4rem,4.4vw,1.9rem);font-weight:800;text-wrap:balance}h3{font-size:1.05rem;font-weight:700;margin-bottom:4px}
 .grad{color:#0a7d9c}
 .w{width:min(1100px,92%);margin:auto}
 .sub{color:var(--mut);font-size:.95rem;max-width:62ch}.mut{color:var(--mut)}
-.sec{padding:34px 0}@media(min-width:860px){.sec{padding:52px 0}}
+.sec{padding:34px 0}@media(min-width:860px){.sec{padding:56px 0}}
+.sec.lg{padding:40px 0}@media(min-width:860px){.sec.lg{padding:68px 0}}
 .sh{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:20px}.sh>*{min-width:0}
-.glass{background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border:1px solid var(--bd);border-top-color:rgba(255,255,255,.95);border-radius:26px;box-shadow:var(--sh),inset 0 1px 0 #fff;color:#132a33}
+.glass{background:rgba(255,255,255,.66);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border:1px solid var(--bd);border-top-color:rgba(255,255,255,.95);border-radius:26px;box-shadow:var(--sh),inset 0 1px 0 #fff;color:#132a33}
 :focus-visible{outline:3px solid var(--pri2);outline-offset:2px}
 .i{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .mon{display:block;width:100%;height:100%}
 .lid{transform-box:fill-box;transform-origin:50% 0;transform:scaleY(0);animation:bl 4.6s infinite}
 @keyframes bl{0%,91%,100%{transform:scaleY(0)}94%,97%{transform:scaleY(1)}}
-header.top{position:sticky;top:max(8px,env(safe-area-inset-top));z-index:50;width:min(1100px,94%);margin:8px auto 0;border-radius:99px;padding:5px 6px 5px 10px;display:flex;align-items:center;justify-content:space-between;gap:8px}
-.brand{display:flex;align-items:center;font-family:"Plus Jakarta Sans",-apple-system,sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap;min-width:0;flex:0 1 auto}
-.brand .mon{width:42px;height:42px;flex:none;margin-right:-3px;filter:drop-shadow(0 4px 6px rgba(11,123,153,.35))}
-.bw{font-weight:800;font-size:1.3rem;letter-spacing:-.035em;color:#132a33}
-.bl{font-weight:800;font-size:1rem;letter-spacing:-.02em;margin-left:5px;padding-top:3px}
-@media(max-width:350px){.bw{font-size:1.15rem}.bl{font-size:.88rem;margin-left:3px}.brand .mon{width:38px;height:38px}}
-.dnav{display:none;gap:2px}.dnav a{padding:8px 13px;border-radius:99px;color:var(--mut);font-weight:700;font-size:.86rem;text-decoration:none;transition:background .2s var(--e),color .2s var(--e)}.dnav a.on{background:#fff;color:var(--pri);box-shadow:0 3px 10px -4px rgba(11,123,153,.4)}
+/* Header + logo: Boo is the letter "O" of "Odyssey" */
+header.top{position:sticky;top:max(8px,env(safe-area-inset-top));z-index:50;width:min(1100px,94%);margin:8px auto 0;border-radius:99px;padding:6px 8px 6px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px;background:rgba(255,255,255,.58)}
+.brand{display:inline-flex;align-items:baseline;font-family:"Plus Jakarta Sans",-apple-system,sans-serif;font-size:1.55rem;line-height:1;color:var(--ink);text-decoration:none;white-space:nowrap;min-width:0;flex:0 1 auto;padding:4px 0}
+.brand .lo{display:inline-block;flex:none;width:1.06em;height:1.06em;padding:.1em;border:.09em solid #0b7b99;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 .05em #dff3f8;margin-right:-.03em;transform:translateY(.08em)}
+.brand .lo .mon{display:block;width:100%;height:100%}
+.bw{font-weight:800;letter-spacing:-.055em;color:#132a33}
+.bl{font-weight:800;font-size:.62em;letter-spacing:-.01em;margin-left:.45em}
+@media(max-width:380px){.brand{font-size:1.38rem}.bl{font-size:.6em;margin-left:.35em}header.top{padding-left:10px}}
+.dnav{display:none;gap:2px}.dnav a{padding:8px 13px;border-radius:99px;color:var(--mut);font-weight:700;font-size:.86rem;text-decoration:none}.dnav a.on{background:#fff;color:var(--pri);box-shadow:0 3px 10px -4px rgba(11,123,153,.4)}
 @media(min-width:920px){.dnav{display:flex}}
-.sbtn{background:rgba(255,255,255,.95)!important;color:var(--pri)!important;border:1.5px solid var(--bd)!important;box-shadow:0 4px 12px -6px rgba(11,123,153,.4)!important;min-height:42px!important;padding:8px 15px!important;flex:none}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:10px 20px;border:0;border-radius:99px;font-family:inherit;font-weight:700;font-size:.9rem;line-height:1.1;cursor:pointer;color:#fff;background:linear-gradient(135deg,#3bb8d0,#0b7b99);text-decoration:none;white-space:nowrap;box-shadow:0 8px 18px -8px #0b7b99;transition:transform .18s var(--e),box-shadow .18s var(--e)}
-.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.96)}
-.btn.o{background:rgba(255,255,255,.92);color:var(--pri);border:1.5px solid var(--bd);box-shadow:none}
+.sbtn{background:rgba(255,255,255,.9)!important;color:var(--pri)!important;border:1.5px solid var(--bd)!important;box-shadow:0 4px 12px -6px rgba(11,123,153,.4)!important;min-height:42px!important;padding:8px 15px!important;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:10px 20px;border:0;border-radius:99px;font-family:inherit;font-weight:700;font-size:.9rem;line-height:1.1;cursor:pointer;color:#fff;background:linear-gradient(135deg,#3bb8d0,#0b7b99);text-decoration:none;white-space:nowrap;box-shadow:0 8px 18px -8px #0b7b99;transition:transform .38s var(--sp)}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.94);transition-duration:.12s}
+.btn.o{background:rgba(255,255,255,.9);color:var(--pri);border:1.5px solid var(--bd);box-shadow:none}
 .btn.g{background:linear-gradient(135deg,#34b988,#1f8f63);box-shadow:0 8px 18px -8px #1f8f63}
 .btn.s{min-height:38px;padding:7px 15px;font-size:.82rem}.btn:disabled{opacity:.55;pointer-events:none}
+.btn.ib{width:44px;min-height:44px;padding:0;flex:none}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
-.page{display:none}.page.on{display:block;animation:pi .24s var(--e)}@keyframes pi{from{opacity:0;transform:translateY(8px)}}
-.hero{display:grid;gap:22px;align-items:center;padding:34px 0 8px}@media(min-width:860px){.hero{grid-template-columns:1.1fr 1fr;padding:64px 0 24px;gap:30px}}
+.page{display:none}.page.on{display:block;animation:pi .42s var(--e)}@keyframes pi{from{opacity:0;transform:translateY(10px)}}
+.hero{display:grid;gap:18px;align-items:center;padding:26px 0 8px}@media(min-width:860px){.hero{grid-template-columns:1.1fr 1fr;padding:60px 0 24px;gap:30px}}
 .hero>*{min-width:0}.hero .sub{margin-top:16px}
-.chip{display:inline-flex;align-items:center;gap:7px;padding:6px 14px;border-radius:99px;background:rgba(255,255,255,.9);border:1px solid var(--bd);font-weight:700;font-size:.82rem;color:var(--pri);margin-bottom:16px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.art{position:relative;width:min(340px,100%);height:340px;margin:0 auto}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:6px 14px;border-radius:99px;background:rgba(255,255,255,.85);border:1px solid var(--bd);font-weight:700;font-size:.82rem;color:var(--pri);margin-bottom:16px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* Mascot stage: speech pill on top, four bubbles in the corners, Boo in the middle */
+.art{position:relative;width:min(340px,100%);height:360px;margin:0 auto}
 .m{position:absolute;left:50%;top:56%;width:156px;height:156px;margin:-78px 0 0 -78px;cursor:pointer;animation:fl 5s ease-in-out infinite}
-.art.bo .m{animation:bo .45s var(--e)}
-@keyframes fl{50%{transform:translateY(-7px)}}@keyframes bo{40%{transform:scale(1.12,.9) translateY(-6px)}70%{transform:scale(.95,1.06)}}
+.art.bo .m{animation:bo .55s var(--sp)}
+@keyframes fl{50%{transform:translateY(-7px)}}@keyframes bo{30%{transform:scale(1.14,.88) translateY(-6px)}65%{transform:scale(.95,1.07)}}
 .ring{position:absolute;left:50%;top:56%;border-radius:50%;border:2px dashed rgba(59,184,208,.4);transform:translate(-50%,-50%);animation:sp 32s linear infinite;pointer-events:none}
 @keyframes sp{to{transform:translate(-50%,-50%) rotate(360deg)}}
-.say{position:absolute;top:0;left:50%;transform:translateX(-50%);padding:10px 20px;font-size:15px;line-height:1.4;font-weight:700;color:#132a33;white-space:nowrap;max-width:calc(100% - 4px);overflow:hidden;text-overflow:ellipsis;border-radius:99px;z-index:3;background:rgba(255,255,255,.96);box-shadow:0 14px 30px -10px rgba(11,90,115,.38),0 2px 6px rgba(11,90,115,.12)}
-.bub{position:absolute;z-index:4;display:inline-flex;align-items:center;gap:5px;padding:7px 12px;border-radius:99px;font-family:inherit;font-weight:700;font-size:13px;color:var(--ink);cursor:pointer;background:rgba(255,255,255,.94);border:1px solid var(--bd);box-shadow:var(--sh);transition:transform .18s var(--e)}
-.bub:hover{transform:scale(1.06)}.bub:active{transform:scale(.94)}.bub i{width:7px;height:7px;border-radius:50%;background:var(--pri2)}
-.b1{top:17%;left:0}.b2{top:17%;right:0}.b3{bottom:3%;left:0}.b4{bottom:3%;right:0}.b2 i{background:var(--ok)}.b3 i{background:#f59e0b}.b4 i{background:#7c6be0}
-#spot{position:fixed;inset:0;z-index:100;display:flex;justify-content:center;align-items:flex-start;padding:max(78px,calc(env(safe-area-inset-top) + 66px)) 14px 14px;background:rgba(228,240,246,.55);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);animation:fi .2s var(--e)}
+.say{position:absolute;top:0;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100% - 8px);padding:9px 18px;font-size:14px;line-height:1.35;font-weight:700;text-align:center;text-wrap:balance;color:#132a33;border-radius:22px;z-index:3;background:rgba(255,255,255,.6);transform-origin:50% 0}
+.say.pp{animation:sayPop .5s var(--sp)}
+@keyframes sayPop{from{opacity:.3;transform:scale(.86,.62) translateY(-8px)}}
+.bub{position:absolute;z-index:4;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:99px;font-family:inherit;font-weight:700;font-size:13px;line-height:1.1;white-space:nowrap;color:var(--ink);cursor:pointer;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);border:1px solid var(--bd);box-shadow:var(--sh);transition:transform .38s var(--sp)}
+.bub:hover{transform:scale(1.07)}.bub:active{transform:scale(.92);transition-duration:.1s}.bub i{width:7px;height:7px;border-radius:50%;background:var(--pri2)}
+.b1{top:22%;left:0}.b2{top:22%;right:0}.b3{bottom:2%;left:0}.b4{bottom:2%;right:0}.b1 i{background:#e5683c}.b2 i{background:var(--ok)}.b3 i{background:#f59e0b}.b4 i{background:#7c6be0}
+/* Spotlight search: glass, aligned under the header */
+#spot{position:fixed;inset:0;z-index:100;display:flex;justify-content:center;align-items:flex-start;padding:calc(env(safe-area-inset-top,0px) + 74px) 0 14px;background:rgba(228,240,246,.38);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);animation:fi .25s var(--e)}
 @keyframes fi{from{opacity:0}}
-.sp{width:min(640px,100%);padding:12px;max-height:calc(100dvh - 100px);overflow-y:auto;background:rgba(255,255,255,.94);animation:sd .28s var(--e)}
-@keyframes sd{from{opacity:0;transform:translateY(-14px) scale(.97)}}
-.search{display:flex;gap:8px;padding:6px 6px 6px 18px;border-radius:99px;align-items:center;background:#fff;border:1.5px solid var(--bd)}.search .i{color:var(--mut)}.search input{flex:1;min-width:0;border:0;background:transparent;box-shadow:none;min-height:42px;padding:0;font-size:17px}.search input:focus{box-shadow:none}
-.kw{display:flex;gap:6px;flex-wrap:wrap;margin:12px 4px 4px}.kw button{border:1px solid var(--bd);background:#fff;color:var(--pri);padding:6px 13px;border-radius:99px;font-family:inherit;font-weight:700;font-size:.8rem;cursor:pointer}
-.res{display:grid;gap:8px;margin-top:10px}.hit{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;padding:12px 16px;border-radius:18px;border:1px solid var(--bd);background:#fff;font-family:inherit;font-size:.9rem;color:var(--ink);cursor:pointer;width:100%}.hit>*{min-width:0}.hit .i{color:var(--pri)}
+.sp{width:min(640px,94%);padding:12px;max-height:calc(100dvh - 96px);overflow-y:auto;background:rgba(255,255,255,.72);transform-origin:50% 0;animation:sd .5s var(--sp)}
+@keyframes sd{from{opacity:0;transform:translateY(-16px) scale(.9,.6)}}
+.search{display:flex;gap:8px;padding:6px 6px 6px 18px;border-radius:99px;align-items:center;background:rgba(255,255,255,.9);border:1.5px solid var(--bd)}.search .i{color:var(--mut)}.search input{flex:1;min-width:0;border:0;background:transparent;box-shadow:none;min-height:42px;padding:0;font-size:17px}.search input:focus{box-shadow:none}
+.kw{display:flex;gap:6px;flex-wrap:wrap;margin:12px 4px 4px}.kw button{border:1px solid var(--bd);background:rgba(255,255,255,.9);color:var(--pri);padding:6px 13px;border-radius:99px;font-family:inherit;font-weight:700;font-size:.8rem;cursor:pointer;transition:transform .3s var(--sp)}.kw button:active{transform:scale(.92)}
+.res{display:grid;gap:8px;margin-top:10px}.hit{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;padding:12px 16px;border-radius:18px;border:1px solid var(--bd);background:rgba(255,255,255,.88);font-family:inherit;font-size:.9rem;color:var(--ink);cursor:pointer;width:100%;transition:transform .3s var(--sp)}.hit:active{transform:scale(.97)}.hit>*{min-width:0}.hit .i{color:var(--pri)}
 .box{padding:22px;width:100%;overflow:hidden}@media(min-width:700px){.box{padding:28px}}
 .about{display:grid;gap:22px;align-items:center}@media(min-width:860px){.about{grid-template-columns:1.3fr 1fr}}.about>*{min-width:0}.about h2{margin:8px 0}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.st{padding:13px;border-radius:18px;background:#fff;border:1px solid var(--bd);min-width:0}.st small{display:block;color:var(--mut);font-size:.76rem;line-height:1.3}.st strong{word-break:break-word}.stats .st strong{font-size:1.5rem;color:var(--pri)}
-.bento{display:grid;gap:14px;grid-template-columns:1fr 1fr}@media(min-width:860px){.bento{grid-template-columns:repeat(4,1fr)}}.bento>*{min-width:0}
-.hub{padding:18px;text-align:left;font-family:inherit;font-size:1rem;color:var(--ink);cursor:pointer;display:flex;flex-direction:column;gap:5px;transition:transform .2s var(--e)}.hub:hover{transform:translateY(-3px)}.hub small{color:var(--mut);line-height:1.4}.hub .i{width:26px;height:26px;color:var(--pri);margin-bottom:4px}
+.feats{display:grid;gap:12px}@media(min-width:700px){.feats{grid-template-columns:repeat(3,1fr)}}.feats>*{min-width:0}
+.feat{display:flex;align-items:center;gap:14px;padding:16px 18px;text-align:left;font-family:inherit;font-size:1rem;color:var(--ink);cursor:pointer;transition:transform .38s var(--sp)}.feat:hover{transform:translateY(-3px)}.feat:active{transform:scale(.96);transition-duration:.1s}
+.feat .ico{width:46px;height:46px;border-radius:15px;background:#dff3f8;display:grid;place-items:center;flex:none;color:var(--pri)}.feat .ico .i{width:22px;height:22px}
+.feat strong{display:block;font-size:.97rem;line-height:1.25}.feat small{display:block;color:var(--mut);line-height:1.4;font-size:.84rem;margin-top:2px}
+/* Sample class showcase */
+.show{display:grid;gap:22px;align-items:center;padding:22px}@media(min-width:860px){.show{grid-template-columns:1fr 1.15fr;padding:30px;gap:34px}}.show>*{min-width:0}
+.pv{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;border-radius:22px;overflow:hidden;cursor:pointer;background:linear-gradient(135deg,#e1f5fa,#fff 60%,#eef0ff);box-shadow:0 18px 36px -20px rgba(11,90,115,.5),inset 0 0 0 1px var(--bd);transition:transform .45s var(--sp)}
+.pv:hover{transform:scale(1.015)}.pv:active{transform:scale(.97);transition-duration:.1s}
+.pv .pl{position:absolute;left:7%;top:12%;right:30%;display:grid;gap:9px}.pv .pl i{display:block;height:9px;border-radius:5px;background:rgba(11,123,153,.16)}.pv .pl i:nth-child(1){width:92%}.pv .pl i:nth-child(2){width:70%}.pv .pl i:nth-child(3){width:46%;background:rgba(245,190,40,.55);margin-top:8px}.pv .pl i:nth-child(4){width:58%;background:rgba(31,143,99,.3)}
+.pv .pb{position:absolute;right:6%;bottom:8%;width:22%;max-width:84px;aspect-ratio:1}
+.pv .pc{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;display:grid;place-items:center;color:var(--pri);background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 10px 26px -8px rgba(11,90,115,.55)}.pv .pc .i{width:28px;height:28px;margin-left:3px}
+.pv .pc::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid rgba(59,184,208,.7);animation:pls2 2.2s var(--e) infinite}
+@keyframes pls2{from{transform:scale(1);opacity:.9}to{transform:scale(1.7);opacity:0}}
+.pv .pt{position:absolute;left:12px;bottom:10px;padding:4px 11px;border-radius:99px;background:rgba(255,255,255,.8);font-size:.72rem;font-weight:800;color:var(--pri)}
+.hub{padding:18px;text-align:left;font-family:inherit;font-size:1rem;color:var(--ink);cursor:pointer;display:flex;flex-direction:column;gap:5px;transition:transform .38s var(--sp)}.hub:hover{transform:translateY(-3px)}.hub small{color:var(--mut);line-height:1.4}.hub .i{width:26px;height:26px;color:var(--pri);margin-bottom:4px}
 .shelf{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;scrollbar-width:none}.shelf::-webkit-scrollbar{display:none}
 .shelf>*{flex:0 0 82%;scroll-snap-align:start;min-width:0}@media(min-width:600px){.shelf>*{flex-basis:calc(50% - 7px)}}
 @media(min-width:980px){.shelf{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible}.shelf>*{flex:none}.shelf.four{grid-template-columns:repeat(4,1fr)}}
 .card{padding:22px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}.card .btn{margin-top:auto}
-.vis{width:100%;aspect-ratio:16/9;border-radius:18px;background:linear-gradient(135deg,rgba(59,184,208,.2),#fff);display:grid;place-items:center;overflow:hidden}.vis svg{width:80%;height:auto;max-height:100%}
 .tag{display:inline-flex;align-items:center;gap:5px;font-size:.74rem;font-weight:800;padding:4px 11px;border-radius:99px;background:#dff3f8;color:var(--pri);max-width:100%}
 .tag.ok{background:#dcf1e7;color:var(--ok)}.tag.warn{background:#f8ecd6;color:var(--warn)}.tag.bad{background:#f8e0e0;color:var(--bad)}
 .price{font-size:1.5rem;font-weight:800}.stars{display:flex;gap:2px;color:#e5a922}
-.opt{display:flex;gap:6px;width:100%;min-height:46px;text-align:left;margin-top:9px;padding:11px 14px;border-radius:16px;border:1.5px solid var(--bd);background:#fff;color:var(--ink);font-family:inherit;font-weight:600;font-size:.92rem;cursor:pointer;word-break:break-word;transition:background .18s var(--e),border-color .18s var(--e),transform .18s var(--e)}
-.opt:active{transform:scale(.98)}.opt.ok{border-color:var(--ok);background:#e3f4ec}.opt.no{border-color:var(--bad);background:#f9e4e3}
-.pg{height:8px;border-radius:99px;background:#d6eef4;overflow:hidden;margin:10px 0}.pg i{display:block;height:100%;background:linear-gradient(90deg,#3bb8d0,#0b7b99);transition:width .24s var(--e)}
+.opt{display:flex;gap:6px;width:100%;min-height:46px;text-align:left;margin-top:9px;padding:11px 14px;border-radius:16px;border:1.5px solid var(--bd);background:#fff;color:var(--ink);font-family:inherit;font-weight:600;font-size:.92rem;cursor:pointer;word-break:break-word;transition:transform .3s var(--sp)}
+.opt:active{transform:scale(.97)}.opt.ok{border-color:var(--ok);background:#e3f4ec}.opt.no{border-color:var(--bad);background:#f9e4e3}
+.pg{height:8px;border-radius:99px;background:#d6eef4;overflow:hidden;margin:10px 0}.pg i{display:block;width:100%;height:100%;background:linear-gradient(90deg,#3bb8d0,#0b7b99);transform-origin:left;transform:scaleX(var(--p,0));transition:transform .5s var(--e)}
 .ex{margin-top:12px;padding:12px 14px;border-radius:16px;background:#e8f6fa;font-size:.9rem}
 .qt{padding:16px;display:grid;gap:12px;margin-bottom:16px;width:100%;max-width:100%;overflow:hidden}.qt>*{min-width:0}
 .pills{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;max-width:100%;padding:2px 0}.pills::-webkit-scrollbar{display:none}
-.pill{flex:none;border:1px solid var(--bd);background:#fff;color:var(--mut);padding:7px 13px;border-radius:99px;font-family:inherit;font-weight:700;font-size:.8rem;cursor:pointer;transition:background .18s var(--e)}.pill.on{background:linear-gradient(135deg,#3bb8d0,#0b7b99);color:#fff;border-color:transparent}
+.pill{flex:none;border:1px solid var(--bd);background:#fff;color:var(--mut);padding:7px 13px;border-radius:99px;font-family:inherit;font-weight:700;font-size:.8rem;cursor:pointer;transition:transform .3s var(--sp)}.pill:active{transform:scale(.92)}.pill.on{background:linear-gradient(135deg,#3bb8d0,#0b7b99);color:#fff;border-color:transparent}
 .ql{display:grid;gap:16px;align-items:start}.ql>*{min-width:0}@media(min-width:920px){.ql{grid-template-columns:1.4fr .9fr}}
-.dots{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.dot{width:34px;height:34px;border-radius:11px;border:1px solid var(--bd);background:#fff;color:var(--mut);font-family:inherit;font-weight:700;font-size:.78rem;cursor:pointer}.dot.cur{border-color:var(--pri);color:var(--pri)}.dot.ok{background:var(--ok);color:#fff}.dot.no{background:var(--bad);color:#fff}
-.chl{display:grid;gap:8px;width:100%;margin-top:4px}.chb{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:10px 12px;border-radius:16px;border:1px solid var(--bd);background:#fff;color:var(--ink);font-family:inherit;font-size:.86rem;line-height:1.3;cursor:pointer;transition:transform .18s var(--e)}.chb:active{transform:scale(.98)}.chb>span{flex:1;min-width:0}.chb b{display:block;font-size:.76rem;color:var(--mut)}.chb.lk{background:#f3f7f9}.chb .i{color:var(--pri)}.chb.lk .i{color:var(--warn)}
+.dots{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.dot{width:34px;height:34px;border-radius:11px;border:1px solid var(--bd);background:#fff;color:var(--mut);font-family:inherit;font-weight:700;font-size:.78rem;cursor:pointer;transition:transform .3s var(--sp)}.dot:active{transform:scale(.88)}.dot.cur{border-color:var(--pri);color:var(--pri)}.dot.ok{background:var(--ok);color:#fff}.dot.no{background:var(--bad);color:#fff}
+.chl{display:grid;gap:8px;width:100%;margin-top:4px}.chb{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:10px 12px;border-radius:16px;border:1px solid var(--bd);background:#fff;color:var(--ink);font-family:inherit;font-size:.86rem;line-height:1.3;cursor:pointer;transition:transform .3s var(--sp)}.chb:active{transform:scale(.97)}.chb>span{flex:1;min-width:0}.chb b{display:block;font-size:.76rem;color:var(--mut)}.chb.lk{background:#f3f7f9}.chb .i{color:var(--pri)}.chb.lk .i{color:var(--warn)}
 label{display:block;font-weight:600;font-size:.83rem;margin:12px 0 4px;color:var(--mut)}
 input,select,textarea{width:100%;min-height:44px;padding:10px 13px;border-radius:14px;border:1.5px solid var(--bd);background:#fff;color:var(--ink);font-family:inherit;font-size:16px}
 input:focus,select:focus,textarea:focus{border-color:var(--pri);outline:0;box-shadow:0 0 0 3px rgba(59,184,208,.25)}
@@ -120,65 +140,87 @@ input:focus,select:focus,textarea:focus{border-color:var(--pri);outline:0;box-sh
 .bk{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border-radius:14px;background:#eaf6fa;margin-top:8px}.bk>*{min-width:0}
 .pf{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px;border-radius:20px;background:#eaf6fa}.pf .mon{width:76px;height:76px;flex:none;filter:drop-shadow(0 4px 8px rgba(11,123,153,.25))}.pf .btn{margin-left:auto}
 .avs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:6px}
-.avb{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 4px 8px;border-radius:20px;border:2px solid var(--bd);background:#fff;color:var(--ink);font-family:inherit;font-weight:700;font-size:.74rem;cursor:pointer;transition:transform .18s var(--e),border-color .18s var(--e),box-shadow .18s var(--e)}.avb:active{transform:scale(.92)}.avb.on{border-color:#1d6fd8;background:#eaf4ff;box-shadow:0 0 0 3px rgba(29,111,216,.28),0 8px 16px -8px #1d6fd8}
+.avb{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 4px 8px;border-radius:20px;border:2px solid var(--bd);background:#fff;color:var(--ink);font-family:inherit;font-weight:700;font-size:.74rem;cursor:pointer;transition:transform .35s var(--sp)}.avb:active{transform:scale(.9)}.avb.on{border-color:#1d6fd8;background:#eaf4ff;box-shadow:0 0 0 3px rgba(29,111,216,.28),0 8px 16px -8px #1d6fd8}
 .avi{display:block;width:100%;max-width:64px;aspect-ratio:1}
 .sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
 .si{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px;border-radius:18px;background:#fff;border:1px solid var(--bd);margin-top:10px}.si>*{min-width:0}
 .opt-box{padding:26px;display:grid;gap:18px;align-items:center}@media(min-width:800px){.opt-box{grid-template-columns:1fr 1.1fr;padding:34px}}.opt-box>*{min-width:0}
 .nf{display:grid;gap:8px}@media(min-width:540px){.nf{grid-template-columns:1fr 1.3fr auto}}
-.dock{position:fixed;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));z-index:58;display:grid;grid-template-columns:repeat(5,1fr);gap:4px;padding:6px;border-radius:30px}
-.dock button{border:0;background:transparent;color:var(--mut);border-radius:22px;padding:7px 2px;font-family:inherit;font-weight:700;font-size:.68rem;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;transition:background .18s var(--e),color .18s var(--e),transform .18s var(--e)}.dock .i{width:22px;height:22px}.dock button.on{background:#d3eff5;color:var(--pri)}.dock button:active{transform:scale(.92)}
+.dock{position:fixed;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));z-index:58;display:grid;grid-template-columns:repeat(6,1fr);gap:2px;padding:6px;border-radius:30px;background:rgba(255,255,255,.6)}
+.dock button{border:0;background:transparent;color:var(--mut);border-radius:22px;padding:7px 0;font-family:inherit;font-weight:700;font-size:.62rem;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;min-width:0;transition:transform .35s var(--sp)}.dock .i{width:22px;height:22px}.dock button.on{background:#d3eff5;color:var(--pri)}.dock button.on .i{animation:ipop .5s var(--sp)}@keyframes ipop{from{transform:scale(.6)}}.dock button:active{transform:scale(.9)}
 @media(min-width:920px){.dock{display:none}}
 footer{padding:34px 0 14px;text-align:center;color:var(--mut);font-size:.88rem}.fl{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:10px}.fl a{color:var(--pri);font-weight:700;text-decoration:none}
 #chatBtn{position:fixed;right:12px;bottom:calc(86px + env(safe-area-inset-bottom));z-index:60;min-height:40px;padding:6px 16px 6px 8px}#chatBtn .mon{width:26px;height:26px}
-#chat{position:fixed;right:12px;bottom:calc(134px + env(safe-area-inset-bottom));width:min(360px,calc(100vw - 24px));z-index:62;overflow:hidden}
+#chat{position:fixed;right:12px;bottom:calc(134px + env(safe-area-inset-bottom));width:min(360px,calc(100vw - 24px));z-index:62;overflow:hidden;transform-origin:100% 100%}
+#chat:not([hidden]){animation:cpop .5s var(--sp)}@keyframes cpop{from{opacity:0;transform:scale(.7) translateY(12px)}}
 @media(min-width:920px){#chatBtn{bottom:18px}#chat{bottom:70px}}
 .ch-h{display:flex;align-items:center;gap:8px;padding:10px 14px;font-weight:700;font-size:.92rem;border-bottom:1px solid var(--bd)}.ch-h .mon{width:30px;height:30px;flex:none}.ch-h small{display:block;font-weight:500;color:var(--mut);font-size:.72rem;line-height:1.2}.ch-h .btn{margin-left:auto}
-.msgs{height:min(240px,34dvh);overflow-y:auto;padding:12px}.mg{max-width:90%;padding:9px 13px;border-radius:18px;margin:7px 0;font-size:.88rem;line-height:1.45;word-break:break-word}.mg small{display:block;opacity:.6;font-size:.68rem;margin-top:4px}.mg.me{margin-left:auto;background:var(--pri);color:#fff}.mg.bo{background:#e4f4f8}
-.ba{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.bq{display:flex;gap:6px;overflow-x:auto;padding:8px 10px 4px;scrollbar-width:none}.bq button{flex:none;border:1px solid var(--bd);background:#fff;color:var(--pri);padding:5px 11px;border-radius:99px;font-family:inherit;font-weight:700;font-size:.76rem;cursor:pointer}
+.msgs{height:min(240px,34dvh);overflow-y:auto;padding:12px}.mg{max-width:90%;padding:9px 13px;border-radius:18px;margin:7px 0;font-size:.88rem;line-height:1.45;word-break:break-word;animation:pi .35s var(--e)}.mg small{display:block;opacity:.6;font-size:.68rem;margin-top:4px}.mg.me{margin-left:auto;background:var(--pri);color:#fff}.mg.bo{background:#e4f4f8}
+.ba{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.bq{display:flex;gap:6px;overflow-x:auto;padding:8px 10px 4px;scrollbar-width:none}.bq button{flex:none;border:1px solid var(--bd);background:#fff;color:var(--pri);padding:5px 11px;border-radius:99px;font-family:inherit;font-weight:700;font-size:.76rem;cursor:pointer;transition:transform .3s var(--sp)}.bq button:active{transform:scale(.92)}
 .cf{display:flex;gap:8px;padding:8px 10px 10px}.cf input{flex:1;min-width:0;min-height:40px}
-#toasts{position:fixed;top:calc(78px + env(safe-area-inset-top));left:12px;right:12px;z-index:120;display:grid;gap:8px;justify-items:center;pointer-events:none}
-.toast{padding:10px 20px;max-width:min(380px,100%);font-weight:700;font-size:15px;line-height:1.4;border-radius:24px;text-align:center;background:rgba(255,255,255,.97);color:#132a33;box-shadow:0 16px 34px -12px rgba(11,90,115,.42),0 2px 6px rgba(11,90,115,.12);animation:pi .2s var(--e)}
-dialog{border:0;border-radius:28px;padding:0;width:min(460px,92vw);max-height:88dvh;background:#fff;color:#132a33;margin:auto;box-shadow:0 24px 60px -16px rgba(0,0,0,.4)}dialog.wide{width:min(580px,94vw)}dialog::backdrop{background:rgba(11,42,51,.5);backdrop-filter:blur(8px)}.db{padding:22px;overflow-y:auto;max-height:88dvh}
+/* Toasts: Dynamic Island style glass pills */
+#toasts{position:fixed;top:calc(74px + env(safe-area-inset-top));left:12px;right:12px;z-index:120;display:grid;gap:8px;justify-items:center;pointer-events:none}
+.toast{padding:10px 20px;max-width:min(380px,100%);font-weight:700;font-size:14px;line-height:1.4;border-radius:24px;text-align:center;text-wrap:balance;background:rgba(255,255,255,.66);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border:1px solid rgba(255,255,255,.9);color:#132a33;box-shadow:0 16px 34px -14px rgba(11,90,115,.45),inset 0 1px 0 #fff;transform-origin:50% 0;animation:isl .6s var(--sp)}
+.toast.out{animation:islo .26s var(--e) forwards}
+@keyframes isl{from{opacity:0;transform:translateY(-14px) scale(.45,.3)}}
+@keyframes islo{to{opacity:0;transform:translateY(-10px) scale(.7,.5)}}
+dialog{border:0;border-radius:28px;padding:0;width:min(460px,92vw);max-height:88dvh;background:#fff;color:#132a33;margin:auto;box-shadow:0 24px 60px -16px rgba(0,0,0,.4)}dialog.wide{width:min(580px,94vw)}dialog.vid{width:min(720px,94vw)}
+dialog[open]{animation:dpop .5s var(--sp)}@keyframes dpop{from{opacity:0;transform:translateY(26px) scale(.92)}}
+dialog::backdrop{background:rgba(11,42,51,.5);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}dialog[open]::backdrop{animation:fi .3s var(--e)}.db{padding:22px;overflow-y:auto;max-height:88dvh}
 .rd h3{margin:16px 0 6px}.rd p,.rd li{font-size:.95rem}.rd ol,.rd ul{padding-left:20px;display:grid;gap:4px}.rd .ex{margin-top:6px}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-
-/* ===== upgrade: scroll reveal, new sections, fixes ===== */
-.rv{opacity:0;transform:translateY(18px);transition:opacity .5s var(--e),transform .5s var(--e);transition-delay:var(--d,0ms)}
+/* Sample class player (fixed bright palette: identical in light and dark UI) */
+.stg{position:relative;display:flex;flex-direction:column;min-height:330px;border-radius:20px;overflow:hidden;background:#f9fcfe;border:1px solid rgba(11,123,153,.18);color:#132a33;isolation:isolate}
+@media(min-width:700px){.stg{aspect-ratio:16/9;min-height:0}}
+.stg-top{display:flex;align-items:center;gap:8px;padding:9px 14px;background:#fff;border-bottom:1px solid rgba(11,123,153,.12);font-weight:700;font-size:.78rem}.stg-top span:last-child{margin-left:auto;color:#55717c;font-weight:600}
+.ld{width:8px;height:8px;border-radius:50%;background:#e5484d;animation:pls 1.4s ease-in-out infinite}@keyframes pls{50%{opacity:.3;transform:scale(.7)}}
+.board{flex:1;padding:14px 16px 6px;display:grid;align-content:start;gap:9px;background-image:linear-gradient(rgba(59,184,208,.09) 1px,transparent 1px);background-size:100% 26px;isolation:isolate}
+.rvl{opacity:0;transform:translateY(10px);transition:opacity .5s var(--e),transform .6s var(--sp)}.rvl.on{opacity:1;transform:none}
+.bq-t{font-size:.72rem;font-weight:800;color:#0b7b99}
+.bq2{font-weight:700;font-size:clamp(.84rem,2.9vw,1.05rem);line-height:1.5}
+.stp{font-size:clamp(.78rem,2.7vw,.98rem);padding:8px 12px;border-radius:12px;background:#fff;border:1px solid rgba(11,123,153,.14);line-height:1.5}.stp b{color:#0b7b99;margin-right:6px}
+.hl{position:relative;z-index:0;white-space:nowrap}.hl::before{content:"";position:absolute;z-index:-1;inset:.08em -.18em;border-radius:6px;background:rgba(255,205,70,.72);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--e)}.hl.on::before{transform:scaleX(1)}
+.ans{display:flex;align-items:center;gap:8px;font-weight:800;font-size:clamp(.82rem,2.9vw,1rem);padding:9px 14px;border-radius:14px;background:#e3f4ec;color:#146c49;border:1.5px solid #1f8f63}.ans .i{width:20px;height:20px}
+.brow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding:4px 12px 10px}
+.bs{padding:8px 13px;border-radius:16px;background:#fff;border:1px solid rgba(11,123,153,.18);font-weight:700;font-size:clamp(.74rem,2.6vw,.88rem);line-height:1.35;max-width:72%;box-shadow:0 8px 18px -10px rgba(11,90,115,.4);transform-origin:100% 50%}.bs.pp{animation:sayPop .5s var(--sp)}
+.brow .mon{width:56px;height:56px;flex:none;animation:fl 3.2s ease-in-out infinite}
+.vctl{display:flex;align-items:center;gap:10px;margin-top:12px}
+.trk{position:relative;flex:1;height:12px;border-radius:99px;background:#d6eef4;overflow:hidden;cursor:pointer}.trk i{position:absolute;inset:0;background:linear-gradient(90deg,#3bb8d0,#0b7b99);transform-origin:left;transform:scaleX(0)}
+.vt{font-size:.78rem;color:var(--mut);min-width:70px;text-align:right;font-variant-numeric:tabular-nums}
+/* scroll reveal + about page */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .55s var(--e),transform .7s var(--e);transition-delay:var(--d,0ms)}
 .rv.in{opacity:1;transform:translateY(0)}
-.say{white-space:normal;text-align:center;width:max-content;max-width:92%;font-size:14px;line-height:1.35;border-radius:22px;overflow:visible;text-overflow:clip;padding:9px 16px}
-.b1,.b2{top:23%}
-.brand .mon{margin-right:6px;padding:2px;border-radius:50%;background:radial-gradient(circle at 50% 55%,#fff 0 58%,rgba(59,184,208,.22) 100%);box-shadow:0 0 0 2px rgba(59,184,208,.25),0 6px 12px -6px rgba(11,123,153,.5);filter:none}
-.bw{letter-spacing:-.02em}
 .how3{display:grid;gap:14px}.how3>*{min-width:0}@media(min-width:760px){.how3{grid-template-columns:repeat(3,1fr)}}
 .how-c{padding:22px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
 .how-t{display:flex;align-items:center;gap:12px;margin-bottom:4px}.how-t .i{width:26px;height:26px;color:var(--pri)}
 .hn{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:14px;background:#dff3f8;color:var(--pri);font-weight:800;font-size:.95rem}
+.vm{display:grid;gap:14px}.vm>*{min-width:0}@media(min-width:760px){.vm{grid-template-columns:1fr 1fr}}
+.ulc{padding-left:18px;display:grid;gap:6px;color:var(--mut);font-size:.92rem;margin-top:6px}
 .tav{width:84px;height:84px;border-radius:50%;overflow:hidden;box-shadow:0 8px 18px -10px #0b7b99;flex:none}.tav svg{display:block;width:100%;height:100%}
 .faq{display:grid;gap:10px;max-width:780px}.faq-i{overflow:hidden;border-radius:22px}
 .faq-q{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;padding:16px 20px;background:none;border:0;font-family:inherit;font-weight:700;font-size:.98rem;color:var(--ink);text-align:left;cursor:pointer}
-.faq-q .i{transition:transform .28s var(--e);color:var(--pri);width:20px;height:20px}.faq-i.open .faq-q .i{transform:rotate(180deg)}
-.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s var(--e)}.faq-i.open .faq-a{grid-template-rows:1fr}
-.faq-a>div{overflow:hidden;min-height:0}.faq-a p{padding:0 20px 18px}
+.faq-q .i{transition:transform .45s var(--sp);color:var(--pri);width:20px;height:20px}.faq-i.open .faq-q .i{transform:rotate(180deg)}
+.faq-a{display:none}.faq-i.open .faq-a{display:block;animation:fq .4s var(--e)}@keyframes fq{from{opacity:0;transform:translateY(-6px)}}
+.faq-a p{padding:0 20px 18px}
 @media(max-width:919px){
- body{padding-bottom:calc(150px + env(safe-area-inset-bottom))}
  #chatBtn{min-height:36px;padding:4px 13px 4px 6px;font-size:.8rem;gap:5px;bottom:calc(82px + env(safe-area-inset-bottom))}
  #chatBtn .mon{width:22px;height:22px}
 }
+@media(max-width:380px){.bub{font-size:12px;padding:7px 11px}.btn{padding:10px 16px}.hero .row .btn{flex:1 1 140px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <div class="aurora" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="orb o4"></div></div>
 <div id="toasts" aria-live="polite"></div>
 <header class="top glass">
-  <a class="brand" href="#home" data-go="home" aria-label="Odyssey Learning home"><span class="mon"></span><span class="bw">dyssey</span><span class="bl grad">Learning</span></a>
-  <nav class="dnav" aria-label="Primary"><a href="#home" data-go="home">Home</a><a href="#packages" data-go="packages">Packages &amp; Schedule</a><a href="#quizzes" data-go="quizzes">Quiz Bank</a><a href="#profile" data-go="profile">Student Profile</a><a href="#enroll" data-go="enroll">Enroll &amp; Contact</a></nav>
+  <a class="brand" href="#home" data-go="home" aria-label="Odyssey Learning home"><span class="lo" aria-hidden="true"><span class="mon"></span></span><span class="bw" aria-hidden="true">dyssey</span><span class="bl grad" aria-hidden="true">Learning</span></a>
+  <nav class="dnav" aria-label="Primary"><a href="#home" data-go="home">Home</a><a href="#about" data-go="about">About &amp; Team</a><a href="#packages" data-go="packages">Packages</a><a href="#quizzes" data-go="quizzes">Quiz Bank</a><a href="#profile" data-go="profile">Profile</a><a href="#enroll" data-go="enroll">Enroll</a></nav>
   <button class="btn o s sbtn" id="sBtn" type="button" aria-label="Search"><i data-i="search"></i>Search</button>
 </header>
 
 <div id="spot" hidden role="dialog" aria-modal="true" aria-label="Search"><div class="sp glass">
-  <form class="search" id="sForm" role="search"><i data-i="search"></i><input id="q" type="search" placeholder="Search packages, classes, quizzes, modules, reviews" aria-label="Search the website" autocomplete="off"><button class="btn o s" type="button" data-spclose>Close</button></form>
-  <div class="kw" id="kw"><button type="button" data-kw="Study Pass">Study Pass</button><button type="button" data-kw="Mathematics">Mathematics</button><button type="button" data-kw="UTBK">UTBK</button><button type="button" data-kw="Zoom">Zoom</button><button type="button" data-kw="Module">Modules</button><button type="button" data-kw="Review">Reviews</button></div>
+  <form class="search" id="sForm" role="search"><i data-i="search"></i><input id="q" type="search" placeholder="Search packages, classes, quizzes, team" aria-label="Search the website" autocomplete="off"><button class="btn o s" type="button" data-spclose>Close</button></form>
+  <div class="kw" id="kw"><button type="button" data-kw="Study Pass">Study Pass</button><button type="button" data-kw="Mathematics">Mathematics</button><button type="button" data-kw="UTBK">UTBK</button><button type="button" data-kw="Zoom">Zoom</button><button type="button" data-kw="Team">Team</button><button type="button" data-kw="Review">Reviews</button></div>
   <p class="sub" id="qinfo" style="margin:8px 6px 0"></p><div class="res" id="sRes"></div>
 </div></div>
 
@@ -188,61 +230,78 @@ dialog{border:0;border-radius:28px;padding:0;width:min(460px,92vw);max-height:88
     <div>
       <div class="chip"><i data-i="globe"></i><span class="dom"></span></div>
       <h1>Study smarter, <span class="grad">feel confident</span> on exam day.</h1>
-      <p class="sub">Odyssey Learning is an online tutoring platform for high school and UTBK/SNBT students. Join live Zoom classes, practice with an 18-question quiz bank and follow guided chapter modules from any device.</p>
-      <div class="row"><button class="btn" data-go="packages">Explore Packages<i data-i="arrow"></i></button><button class="btn o" data-go="quizzes">Try Free Quiz</button><a class="btn o" id="wa2" target="_blank" rel="noopener" href="#">Free Consultation</a></div>
+      <p class="sub">Live Zoom classes, an 18-question quiz bank and guided chapter modules for high school and UTBK/SNBT students.</p>
+      <div class="row"><button class="btn" data-go="packages">Explore Packages<i data-i="arrow"></i></button><button class="btn o" data-go="quizzes">Try Free Quiz</button></div>
     </div>
     <div class="art" id="art">
       <div class="say glass" id="say">Hi, I’m Boo! Tap a bubble.</div>
       <div class="ring" style="width:290px;height:290px"></div><div class="ring" style="width:228px;height:228px;animation-direction:reverse"></div>
       <div class="m" id="mascot" role="button" tabindex="0" aria-label="Tap Boo, the Odyssey mascot"><span class="mon"></span></div>
-      <button class="bub b1" data-go="quizzes" data-say="Ready for 18 practice questions?"><i></i>Quizzes</button>
-      <button class="bub b2" data-go="packages" data-say="Weekly live Zoom classes await!"><i></i>Live Zoom</button>
-      <button class="bub b3" data-go="profile" data-say="Check your student profile."><i></i>Profile</button>
+      <button class="bub b1" data-go="about" data-say="Meet our story and tutors."><i></i>About &amp; Team</button>
+      <button class="bub b2" data-go="quizzes" data-say="Ready for 18 practice questions?"><i></i>Quizzes</button>
+      <button class="bub b3" data-go="packages" data-say="Weekly live Zoom classes await!"><i></i>Live Zoom</button>
       <button class="bub b4" data-chat data-say="Got a question? Ask me!"><i></i>Ask Boo!</button>
     </div>
   </div>
 
-  <div class="sec"><div class="glass box about">
-    <div><span class="tag">About Odyssey Learning</span><h2>Quality tutoring that fits your week</h2><p class="sub">We help students build strong foundations and exam confidence through small live classes, structured chapter modules and daily practice. Our goal is simple: make clear, affordable and reliable tutoring available to every learner in Indonesia.</p></div>
-    <div class="stats"><div class="st"><strong>4</strong><small>live classes every week</small></div><div class="st"><strong>18</strong><small>practice questions</small></div><div class="st"><strong>4</strong><small>readable study modules</small></div></div>
+  <div class="sec lg" style="padding-bottom:0"><div class="feats">
+    <button class="glass feat" data-go="packages"><span class="ico"><i data-i="cal"></i></span><span><strong>Live Zoom classes</strong><small>Four small-group sessions every week</small></span></button>
+    <button class="glass feat" data-go="quizzes"><span class="ico"><i data-i="quiz"></i></span><span><strong>18-question quiz bank</strong><small>Instant explanations after every answer</small></span></button>
+    <button class="glass feat" data-go="quizzes"><span class="ico"><i data-i="book"></i></span><span><strong>Four study modules</strong><small>Clear chapters you can read anywhere</small></span></button>
   </div></div>
 
-  <div class="sec" style="padding-top:0"><div class="sh"><div><h2>How it works</h2><p class="sub">Three simple steps from sign-up to results.</p></div></div>
-    <div class="how3">
-      <article class="glass how-c"><div class="how-t"><span class="hn">01</span><i data-i="card"></i></div><h3>Pick a Plan</h3><p class="sub">Choose Study Pass, Live Class Pass or UTBK Booster and register in a minute.</p></article>
-      <article class="glass how-c"><div class="how-t"><span class="hn">02</span><i data-i="cal"></i></div><h3>Join Live Classes &amp; Practice</h3><p class="sub">Attend weekly Zoom sessions and sharpen your skills with the quiz bank.</p></article>
-      <article class="glass how-c"><div class="how-t"><span class="hn">03</span><i data-i="book"></i></div><h3>Unlock Modules &amp; Track Progress</h3><p class="sub">Open Chapter 2 after payment and follow your scores in your profile.</p></article>
-    </div>
-  </div>
+  <div class="sec lg" id="showSec"><div class="glass show">
+    <div><span class="tag">Sample class · 18 seconds</span><h2 style="margin-top:8px">Watch a sample class</h2><p class="sub" style="margin-top:8px">See how a live session breaks one UTBK problem into clear steps, with Boo cheering you on.</p><div class="row"><button class="btn" data-play type="button"><i data-i="play"></i>Play sample</button><button class="btn o" data-go="about" type="button">About &amp; Team</button></div></div>
+    <button class="pv" data-play type="button" aria-label="Play the sample class"><span class="pl"><i></i><i></i><i></i><i></i></span><span class="pb"><span class="mon"></span></span><span class="pc"><i data-i="play"></i></span><span class="pt">UTBK Reasoning Lab</span></button>
+  </div></div>
 
-  <div class="sec" style="padding-top:0"><div class="sh"><div><h2>Your learning workspace</h2><p class="sub">Everything you need, one tap away.</p></div></div>
-    <div class="bento">
-      <button class="glass hub" data-go="packages"><i data-i="cal"></i><strong>Packages &amp; Schedule</strong><small>Compare plans and see weekly live classes.</small></button>
-      <button class="glass hub" data-go="quizzes"><i data-i="quiz"></i><strong>Quiz Bank</strong><small>18 questions, 5 subjects and 4 study modules.</small></button>
-      <button class="glass hub" data-go="profile"><i data-i="user"></i><strong>Student Profile</strong><small>Your status, quiz score and class schedule.</small></button>
-      <button class="glass hub" data-go="enroll"><i data-i="card"></i><strong>Enroll &amp; Contact</strong><small>Register, pay with QRIS or message us.</small></button>
-    </div>
-  </div>
+  <div class="sec lg" id="revSec" style="padding-top:0"><div class="sh"><div><h2>Student reviews</h2><p class="sub">Swipe to read feedback from our students.</p></div><button class="btn o s" id="openT" type="button">+ Write a Review</button></div><div class="shelf" id="testi"></div></div>
 
-  <div class="sec" style="padding-top:0"><div class="sh"><div><h2>Inside Odyssey Learning</h2><p class="sub">A quick look at our classes, quizzes and dashboard.</p></div></div>
-    <div class="shelf" id="inside"></div>
-  </div>
-
-  <div class="sec" id="revSec" style="padding-top:0"><div class="sh"><div><h2>Student stories &amp; reviews</h2><p class="sub">Swipe to read feedback from our students.</p></div><button class="btn o s" id="openT" type="button">+ Write a Review</button></div><div class="shelf" id="testi"></div></div>
-
-  <div class="sec" style="padding-top:0"><div class="sh"><div><h2>Frequently asked questions</h2><p class="sub">Quick answers before you enroll.</p></div></div><div class="faq" id="faq"></div></div>
-
-  <div class="sec" style="padding-top:0"><div class="glass opt-box">
+  <div class="sec lg" style="padding-top:0"><div class="glass opt-box">
     <div><span class="tag">Newsletter · Subscriber Opt-In</span><h2 style="margin-top:8px">Not ready to enroll today?</h2><p class="sub" style="margin-top:6px">Leave your email for free UTBK practice sets, weekly study tips and class updates.</p></div>
     <div><form class="nf" id="subForm" novalidate><input id="sn" placeholder="Name (optional)" aria-label="Your name" autocomplete="name"><input id="se" type="email" placeholder="Email address" aria-label="Email address" autocomplete="email"><button class="btn" id="subBtn" type="submit">Subscribe</button></form>
     <p class="sub" style="font-size:.8rem;margin-top:8px">No spam. Unsubscribe anytime.</p><p class="tag ok" id="subOk" hidden style="margin-top:8px"></p></div>
   </div></div>
 </section>
 
+<section id="v-about" class="page">
+  <div class="sec"><div class="glass box about">
+    <div><span class="tag">About Odyssey Learning</span><h2>Quality tutoring that fits your week</h2><p class="sub">Odyssey Learning began with a simple idea: good tutoring should be clear, affordable and reliable. We help students build strong foundations and exam confidence through small live classes, structured chapter modules and daily practice.</p></div>
+    <div class="stats"><div class="st"><strong>4</strong><small>live classes every week</small></div><div class="st"><strong>18</strong><small>practice questions</small></div><div class="st"><strong>4</strong><small>readable study modules</small></div></div>
+  </div></div>
+
+  <div class="sec" style="padding-top:0"><div class="vm">
+    <article class="glass how-c"><span class="tag">Our vision</span><h3>Learning that feels within reach</h3><p class="sub">To make clear, affordable and reliable tutoring available to every learner in Indonesia, wherever they study from.</p></article>
+    <article class="glass how-c"><span class="tag ok">Our mission</span><h3>How we get there</h3><ul class="ulc"><li>Teach in small live classes where every question is welcome.</li><li>Turn each chapter into clear steps with worked examples.</li><li>Give instant feedback so practice leads to progress.</li></ul></article>
+  </div></div>
+
+  <div class="sec" style="padding-top:0"><div class="sh"><div><h2>Why students choose Odyssey</h2><p class="sub">Three things we focus on every week.</p></div></div>
+    <div class="how3">
+      <article class="glass how-c"><div class="how-t"><i data-i="cal"></i></div><h3>Small live classes</h3><p class="sub">Interactive Zoom sessions with a tutor who knows your name and your goals.</p></article>
+      <article class="glass how-c"><div class="how-t"><i data-i="quiz"></i></div><h3>Practice with feedback</h3><p class="sub">A sortable quiz bank with a clear explanation after every answer.</p></article>
+      <article class="glass how-c"><div class="how-t"><i data-i="card"></i></div><h3>Flexible and affordable</h3><p class="sub">Simple plans, QRIS payment and modules you can read from any device.</p></article>
+    </div>
+  </div>
+
+  <div class="sec" id="teamSec" style="padding-top:0"><div class="sh"><div><h2>Meet our team</h2><p class="sub">Experienced tutors who lead every live session.</p></div></div><div class="shelf four" id="tutors"></div></div>
+
+  <div class="sec" id="howSec" style="padding-top:0"><div class="sh"><div><h2>How it works</h2><p class="sub">Three simple steps from sign-up to results.</p></div></div>
+    <div class="how3">
+      <article class="glass how-c"><div class="how-t"><span class="hn">01</span><i data-i="card"></i></div><h3>Pick a plan</h3><p class="sub">Choose Study Pass, Live Class Pass or UTBK Booster and register in a minute.</p></article>
+      <article class="glass how-c"><div class="how-t"><span class="hn">02</span><i data-i="cal"></i></div><h3>Join classes and practice</h3><p class="sub">Attend weekly Zoom sessions and sharpen your skills with the quiz bank.</p></article>
+      <article class="glass how-c"><div class="how-t"><span class="hn">03</span><i data-i="book"></i></div><h3>Unlock modules and track progress</h3><p class="sub">Open Chapter 2 after payment and follow your scores in your profile.</p></article>
+    </div>
+  </div>
+
+  <div class="sec" id="faqSec" style="padding-top:0"><div class="sh"><div><h2>Frequently asked questions</h2><p class="sub">Quick answers before you enroll.</p></div></div><div class="faq" id="faq"></div></div>
+
+  <div class="sec" style="padding-top:0"><div class="glass box" style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap"><div><h3>Ready to start learning?</h3><p class="sub">Pick a plan or ask Boo anything about our classes.</p></div><div class="row" style="margin:0"><button class="btn" data-go="packages" type="button">View Packages</button><button class="btn o" data-chat type="button">Ask Boo</button></div></div></div>
+</section>
+
 <section id="v-packages" class="page">
   <div class="sec"><div class="sh"><div><h2>Study packages</h2><p class="sub">Pick a plan and we will pre-fill your enrollment.</p></div><button class="btn o s" data-go="enroll">Go to checkout</button></div><div class="shelf" id="packs"></div></div>
   <div class="sec" style="padding-top:0"><div class="sh"><div><h2>Weekly live class schedule</h2><p class="sub">Interactive Zoom sessions with our tutors, in WITA.</p></div><button class="btn o s" data-go="profile">My schedule</button></div><div class="shelf four" id="sched"></div></div>
-  <div class="sec" style="padding-top:0"><div class="sh"><div><h2>Meet our tutors</h2><p class="sub">Experienced teachers who lead every live session.</p></div></div><div class="shelf four" id="tutors"></div></div>
+  <div class="sec" style="padding-top:0"><div class="glass box" style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap"><div><h3>Curious who teaches the classes?</h3><p class="sub">Meet our tutors and read the story behind Odyssey Learning.</p></div><button class="btn o" data-go="about" type="button">About &amp; Team</button></div></div>
 </section>
 
 <section id="v-quizzes" class="page">
@@ -293,10 +352,10 @@ dialog{border:0;border-radius:28px;padding:0;width:min(460px,92vw);max-height:88
 </main>
 
 <footer><div class="w"><p><b>Odyssey Learning</b> · <span class="dom"></span></p><p>Structured online tutoring for high school and UTBK/SNBT learners.</p>
-<div class="fl"><a href="#home" data-go="home">Home</a><a href="#packages" data-go="packages">Packages &amp; Schedule</a><a href="#quizzes" data-go="quizzes">Quiz Bank</a><a href="#profile" data-go="profile">Student Profile</a><a href="#enroll" data-go="enroll">Enroll &amp; Contact</a><a id="ml2" href="#">Email us</a></div><p style="margin-top:14px;font-size:.8rem">© 2026 Odyssey Learning. All rights reserved.</p></div></footer>
+<div class="fl"><a href="#home" data-go="home">Home</a><a href="#about" data-go="about">About &amp; Team</a><a href="#packages" data-go="packages">Packages &amp; Schedule</a><a href="#quizzes" data-go="quizzes">Quiz Bank</a><a href="#profile" data-go="profile">Student Profile</a><a href="#enroll" data-go="enroll">Enroll &amp; Contact</a><a id="ml2" href="#">Email us</a></div><p style="margin-top:14px;font-size:.8rem">© 2026 Odyssey Learning. All rights reserved.</p></div></footer>
 
 <nav class="dock glass" aria-label="Mobile navigation">
-  <button data-go="home" class="on"><i data-i="home"></i>Home</button><button data-go="packages"><i data-i="cal"></i>Packages</button><button data-go="quizzes"><i data-i="quiz"></i>Quizzes</button><button data-go="profile"><i data-i="user"></i>Profile</button><button data-go="enroll"><i data-i="card"></i>Enroll</button>
+  <button data-go="home" class="on"><i data-i="home"></i>Home</button><button data-go="about"><i data-i="team"></i>About</button><button data-go="packages"><i data-i="cal"></i>Packages</button><button data-go="quizzes"><i data-i="quiz"></i>Quizzes</button><button data-go="profile"><i data-i="user"></i>Profile</button><button data-go="enroll"><i data-i="card"></i>Enroll</button>
 </nav>
 
 <dialog id="tModal"><div class="db"><div class="hd"><h3>Share your review</h3><button class="btn o s" data-close type="button">Close</button></div>
@@ -314,10 +373,28 @@ dialog{border:0;border-radius:28px;padding:0;width:min(460px,92vw);max-height:88
 
 <dialog id="zModal" class="wide"><div class="db"><div class="hd"><span class="tag ok">Live class</span><button class="btn o s" data-close type="button">Close</button></div><div id="zBody"></div></div></dialog>
 
+<dialog id="vModal" class="vid" aria-label="Sample class player"><div class="db">
+  <div class="hd" style="margin-bottom:12px"><div><span class="tag ok">Sample class</span></div><button class="btn o s" data-close type="button">Close</button></div>
+  <div class="stg" id="stg">
+    <div class="stg-top"><i class="ld"></i><span>Live · UTBK Reasoning Lab</span><span>Ms. Nadia Kusuma</span></div>
+    <div class="board">
+      <p class="bq-t rvl" data-t="0.6">PROBLEM</p>
+      <p class="bq2 rvl" data-t="0.9">6 technicians finish a project in 10 days. How many <span class="hl" data-t="2.4">additional</span> technicians finish it in 4 days?</p>
+      <p class="stp rvl" data-t="4"><b>Step 1</b>Total work = 6 × 10 = <span class="hl" data-t="5.2">60 technician-days</span></p>
+      <p class="stp rvl" data-t="7.6"><b>Step 2</b>Workers needed = 60 ÷ 4 = <span class="hl" data-t="8.8">15</span></p>
+      <p class="stp rvl" data-t="11.2"><b>Step 3</b>Additional = 15 − 6 = <span class="hl" data-t="12.4">9</span></p>
+      <p class="ans rvl" data-t="14.2"><i data-i="check"></i>Answer: 9 more technicians</p>
+    </div>
+    <div class="brow"><p class="bs" id="vS">Let’s solve this together!</p><span class="mon"></span></div>
+  </div>
+  <div class="vctl"><button class="btn ib" id="vPlay" type="button" aria-label="Play"></button><button class="btn o ib" id="vRe" type="button" aria-label="Replay"><i data-i="replay"></i></button><div class="trk" id="vTrack" role="slider" aria-label="Progress" aria-valuemin="0" aria-valuemax="18" aria-valuenow="0" tabindex="0"><i id="vBar"></i></div><span class="vt" id="vTime">0:00 / 0:18</span></div>
+  <p class="sub" style="font-size:.8rem;margin-top:10px">A short animated preview of a live session. Real classes are interactive, with your tutor answering questions in Zoom.</p>
+</div></dialog>
+
 <button class="btn" id="chatBtn" data-chat type="button"><span class="mon"></span>Ask Boo</button>
 <div class="glass" id="chat" hidden><div class="ch-h"><span class="mon"></span><div>Ask Boo<small>Smart Bot Assistant</small></div><button class="btn o s" data-chat type="button">Close</button></div><div class="msgs" id="msgs" aria-live="polite"></div>
-<div class="bq" id="bq"><button data-ask="What are the package prices?">Prices</button><button data-ask="Show the live class schedule">Schedule</button><button data-ask="I want to try the practice quiz">Quiz Bank</button><button data-ask="Show my student profile">Profile</button><button data-ask="How do I enroll and pay?">How to enroll</button></div>
-<form class="cf" id="cForm"><input id="cIn" placeholder="Ask about prices, schedule, quiz" aria-label="Ask Boo" autocomplete="off"><button class="btn s" type="submit">Send</button></form></div>
+<div class="bq" id="bq"><button data-ask="What are the package prices?">Prices</button><button data-ask="Show the live class schedule">Schedule</button><button data-ask="Tell me about Odyssey and the team">About &amp; Team</button><button data-ask="I want to try the practice quiz">Quiz Bank</button><button data-ask="Show my student profile">Profile</button><button data-ask="How do I enroll and pay?">How to enroll</button></div>
+<form class="cf" id="cForm"><input id="cIn" placeholder="Ask about prices, schedule, team" aria-label="Ask Boo" autocomplete="off"><button class="btn s" type="submit">Send</button></form></div>
 
 <script>
 // ===== CONFIG =====
@@ -332,9 +409,9 @@ const ls=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}cat
 const rp=n=>"Rp "+Number(n||0).toLocaleString("id-ID"),hm=()=>new Date().toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"});
 const waUrl=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`,mailUrl=(s,b)=>`mailto:${MAIL}?subject=${encodeURIComponent(s)}&body=${encodeURIComponent(b)}`;
 const card=h=>`<article class="card glass">${h}</article>`;
-function toast(m){const e=document.createElement("div");e.className="toast";e.textContent=m;$("#toasts").append(e);setTimeout(()=>e.remove(),3200)}
+function toast(m){const e=document.createElement("div");e.className="toast";e.textContent=m;$("#toasts").append(e);setTimeout(()=>{e.classList.add("out");setTimeout(()=>e.remove(),280)},3000)}
 // ===== ICONS (inline SVG, no emoji) =====
-const IC={home:'<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/>',quiz:'<rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 9l2 2 4-4M8 16h8"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>',card:'<rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/>',lock:'<rect x="5" y="11" width="14" height="10" rx="3"/><path d="M8 11V8a4 4 0 018 0v3"/>',book:'<path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14"/>',star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="currentColor"/>',arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',search:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',check:'<path d="M5 12l5 5 9-10"/>',edit:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>'};
+const IC={home:'<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/>',quiz:'<rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 9l2 2 4-4M8 16h8"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>',team:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.3-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M17 14.2c2.4.1 4 1.7 4.6 4.8"/>',card:'<rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/>',lock:'<rect x="5" y="11" width="14" height="10" rx="3"/><path d="M8 11V8a4 4 0 018 0v3"/>',book:'<path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14"/>',star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="currentColor"/>',arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',search:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',check:'<path d="M5 12l5 5 9-10"/>',edit:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>',play:'<path d="M8 5v14l11-7z" fill="currentColor"/>',pause:'<path d="M8 5v14M16 5v14" stroke-width="3.5"/>',replay:'<path d="M4 4v6h6"/><path d="M4.6 14a8 8 0 100-4"/>'};
 const ic=(n,s="")=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true" ${s?`style="${s}"`:""}>${IC[n]||""}</svg>`;
 // ===== CHARACTERS (original mascots, all inline SVG, no <symbol>/<use>) =====
 const sv=b=>`<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="width:100%;height:100%;display:block;overflow:visible">${b}</svg>`;
@@ -369,7 +446,7 @@ const SFX={tap:()=>tone(540,.06,"sine",.04,0,420),nav:()=>{tone(300,.16,"sine",.
 async function sbFetch(p,o={}){const h={apikey:SUPABASE_ANON_KEY,"Content-Type":"application/json",...(SUPABASE_ANON_KEY.startsWith("eyJ")?{Authorization:"Bearer "+SUPABASE_ANON_KEY}:{}),...(o.headers||{})};const r=await fetch(SB+p,{...o,headers:h}),t=await r.text();let j=null;if(t){try{j=JSON.parse(t)}catch{j=t}}if(!r.ok)throw new Error("HTTP "+r.status);return j??[]}
 async function sendWeb3Form(subject,f){if(!WEB3FORMS_ACCESS_KEY||WEB3FORMS_ACCESS_KEY.includes("PASTE_ACCESS_KEY"))return false;try{const r=await fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({access_key:WEB3FORMS_ACCESS_KEY,subject,from_name:"Odyssey Learning Website",...f})});const d=await r.json();return !!(d&&d.success)}catch{return false}}
 // ===== DATA =====
-const PAGES=["home","packages","quizzes","profile","enroll"];
+const PAGES=["home","about","packages","quizzes","profile","enroll"];
 const PACKS=[{n:"Study Pass",p:75000,t:"Most popular",dur:"30 days",d:"Full access to all study modules, Chapter 2 unlocking and unlimited quiz practice."},{n:"Live Class Pass",p:250000,t:"Live Zoom",dur:"30 days · 8 live sessions",d:"Everything in Study Pass plus 8 interactive Zoom sessions with subject tutors."},{n:"UTBK Booster",p:350000,t:"UTBK / SNBT",dur:"30 days · intensive",d:"Focused quantitative and literacy drills, timed tryouts and live problem-solving reviews."}];
 const SCHED=[{day:"Monday",time:"16:00 WITA",title:"Mathematics Core",topic:"Algebra and quadratic functions",tutor:"Mr. Dimas Pratama",room:"Zoom Room A1"},{day:"Wednesday",time:"19:30 WITA",title:"Science Workshop",topic:"Newton’s Laws and stoichiometry",tutor:"Ms. Clara Wijaya",room:"Zoom Room B2"},{day:"Friday",time:"17:30 WITA",title:"English Academic Clinic",topic:"Grammar precision and academic reading",tutor:"Mr. Reza Mahendra",room:"Zoom Room C1"},{day:"Saturday",time:"09:00 WITA",title:"UTBK Reasoning Lab",topic:"Deductive logic and quantitative analysis",tutor:"Ms. Nadia Kusuma",room:"Zoom Room S4"}];
 const MODS=[
@@ -407,9 +484,11 @@ const QR=[
 ["UTBK Reasoning","Hard","6 technicians finish a project in 10 days. How many ADDITIONAL technicians finish it in 4 days?",["6","9","12","15"],1,"Total needed = 60 / 4 = 15, so 15 − 6 = 9 more."]
 ].map((r,i)=>({id:i+1,cat:r[0],lvl:r[1],q:r[2],o:r[3],a:r[4],e:r[5]}));
 const TESTI0=[["Raka Pratama","Grade 12 · SMAN 1 Balikpapan",5,"Clear explanations and well-organized quizzes. Sorting by difficulty helped me prepare steadily."],["Siti Rahmawati","Grade 11 · SMAN 2 Samarinda",5,"Clean, fast and easy on my phone. The live Zoom schedule keeps my week structured."],["Salsa Nabila","UTBK / SNBT candidate",5,"The Saturday reasoning sessions gave me a clear method for long analytical problems."],["Bintang Mahendra","Grade 10 · SMAN 5 Balikpapan",5,"The weekly schedule keeps my study routine on track after school."],["Aulia Zahra","Grade 12 · MAN 1 Samarinda",4,"A calm, comfortable layout, and the WhatsApp consultation is very responsive."],["Fajar Nugroho","UTBK / SNBT candidate",5,"A great balance of live tutoring and self-paced drills. The quiz explanations really help."]].map(t=>({nama:t[0],info_kelas:t[1],rating:t[2],komentar:t[3]}));
-const VIS=[["Live Classes","Weekly Zoom sessions","Small groups in Math, Science, English and UTBK Reasoning with live Q&A.","packages","See live schedule",'<svg viewBox="0 0 200 112"><rect x="14" y="10" width="172" height="92" rx="12" fill="#fff" stroke="#3bb8d0" stroke-width="2"/><rect x="24" y="20" width="100" height="62" rx="8" fill="#d8f1f6"/><circle cx="74" cy="46" r="11" fill="#46c2d4"/><path d="M52 82c3-14 41-14 44 0z" fill="#46c2d4"/><rect x="132" y="20" width="44" height="28" rx="6" fill="#e6f7ee"/><rect x="132" y="54" width="44" height="28" rx="6" fill="#fff1d8"/><rect x="24" y="88" width="30" height="8" rx="4" fill="#0b7b99"/><rect x="60" y="88" width="30" height="8" rx="4" fill="#cfe9ef"/></svg>',""],
-["Quiz Studio","Sortable quiz bank","Filter by subject and difficulty, with a clear explanation after every answer.","quizzes","Try a practice quiz",'<svg viewBox="0 0 200 112"><rect x="40" y="8" width="120" height="96" rx="12" fill="#fff" stroke="#3bb8d0" stroke-width="2"/><g fill="#d8f1f6"><rect x="78" y="26" width="64" height="10" rx="5"/><rect x="78" y="50" width="64" height="10" rx="5"/><rect x="78" y="74" width="64" height="10" rx="5"/></g><circle cx="62" cy="31" r="8" fill="#1f8f63"/><path d="M58 31l3 3 5-6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="62" cy="55" r="8" fill="#3bb8d0"/><circle cx="62" cy="79" r="8" fill="none" stroke="#3bb8d0" stroke-width="2"/></svg>',"ok"],
-["Student Dashboard","Your own profile","Track your package, quiz score and upcoming classes in one clean view.","profile","Open student profile",'<svg viewBox="0 0 200 112"><rect x="14" y="10" width="172" height="92" rx="12" fill="#fff" stroke="#3bb8d0" stroke-width="2"/><circle cx="38" cy="32" r="10" fill="#46c2d4"/><rect x="54" y="26" width="60" height="8" rx="4" fill="#cfe9ef"/><g fill="#3bb8d0"><rect x="30" y="64" width="18" height="28" rx="4"/><rect x="56" y="52" width="18" height="40" rx="4" fill="#0b7b99"/><rect x="82" y="72" width="18" height="20" rx="4"/></g><rect x="116" y="52" width="58" height="40" rx="8" fill="#e6f7ee"/><path d="M124 80l12-12 10 8 18-18" stroke="#1f8f63" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>',"warn"]];
+// tutors (About & Team page)
+const tAv=(bg,sk,hr,sh,f)=>`<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="${bg}"/>${f?`<path d="M26 46c0-20 10-28 24-28s24 8 24 28c0 18 4 28 6 36H20c2-8 6-18 6-36z" fill="${hr}"/>`:""}<path d="M14 100c2-22 18-30 36-30s34 8 36 30z" fill="${sh}"/><circle cx="50" cy="44" r="21" fill="${sk}"/><path d="${f?"M28 44c-2-20 10-26 22-26s26 6 22 26c-4-10-12-14-22-14s-18 4-22 14z":"M29 42c0-16 9-22 21-22s21 6 21 22c-5-7-12-9-21-9s-16 2-21 9z"}" fill="${hr}"/><circle cx="42" cy="46" r="2.6" fill="#14303a"/><circle cx="58" cy="46" r="2.6" fill="#14303a"/><path d="M43 55q7 6 14 0" stroke="#14303a" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>`;
+const TUT=[["Mr. Dimas Pratama","Mathematics","Lead Tutor","Algebra, calculus and exam strategy","8 years of teaching",tAv("#d8f1f6","#f1c9a5","#2b1d14","#0b7b99",0)],["Ms. Clara Wijaya","Science","Science Tutor","Physics and chemistry explained visually","6 years of teaching",tAv("#ece6ff","#f1c9a5","#4a2c1a","#7c6be0",1)],["Mr. Reza Mahendra","Academic English","English Tutor","Grammar, writing and academic reading","7 years of teaching",tAv("#dff3e9","#d9a97f","#14110f","#1f8f63",0)],["Ms. Nadia Kusuma","UTBK Reasoning","UTBK Mentor","Logic, quantitative and literacy drills","9 years of teaching",tAv("#fff1d8","#f1c9a5","#1c1410","#e08a2c",1)]];
+const FAQ=[["When are the live Zoom classes?","Classes run every Monday (Mathematics), Wednesday (Science), Friday (English) and Saturday (UTBK Reasoning), all in WITA. You can see the full timetable on the Packages & Schedule page."],["What is the difference between Subscribe and Enroll?","Subscribing to the newsletter is free and only sends you practice sets and study tips. Enrolling means choosing a paid plan, which unlocks Chapter 2 modules and live class access."],["How do I get access to Chapter 2?","Register, pay for your plan and confirm your payment. Chapter 2 of every module unlocks automatically right after that. Chapter 1 is always free to read."],["Which payment methods do you accept?","You can pay with QRIS (GoPay, OVO, DANA, ShopeePay and mobile banking), BCA transfer, or DANA / GoPay transfer. Please transfer the exact amount shown at checkout."],["Are the live classes recorded?","Recordings of live classes are shared with active members after each session, so you can catch up or review at your own pace."]];
+const ZM=["842 6150 3391","915 2748 6603","786 4093 1125","853 7716 2408"];
 // ===== STATE =====
 let P=ls("ob_profile",null),U=ls("ob_user",{}),busy=false,cur="home",allT=[...TESTI0],lastScore=ls("ob_qscore",null),botInit=false;
 let qCat="All",qLvl="All",qSort="default",qList=[],qi=0,qA={};
@@ -418,18 +497,27 @@ const setU=p=>{U={...U,...p};store("ob_user",U)};
 const avId=()=>{const a=(P&&P.avatar)||U.avatar;return AV[a]?a:"bumi"};
 const consultWa=waUrl("Hello Odyssey Learning, I would like a free consultation about your study packages and live classes."),
 consultMail=mailUrl("Study consultation | Odyssey Learning","Hello Odyssey Learning Team,\n\nI would like to learn more about your packages and live Zoom classes.\n\nName:\nGrade / School:\nQuestion:\n\nThank you!");
-["#wa2","#wa3"].forEach(s=>$(s).href=consultWa);["#ml1","#ml2"].forEach(s=>$(s).href=consultMail);$$(".dom").forEach(e=>e.textContent=DOMAIN);
+$("#wa3").href=consultWa;["#ml1","#ml2"].forEach(s=>$(s).href=consultMail);$$(".dom").forEach(e=>e.textContent=DOMAIN);
+// ===== SCROLL REVEAL (opacity + transform only) =====
+(()=>{const RM=matchMedia("(prefers-reduced-motion: reduce)").matches,SEL=".sh,.hub,.feat,.show,.card,.about,.opt-box,.qt,.ql>*,.faq-i,.how-c,.two>*";let io=null;
+const show=el=>{el.classList.add("in");setTimeout(()=>el.classList.remove("rv","in"),1000+(parseInt(el.style.getPropertyValue("--d"))||0))};
+if(!RM&&"IntersectionObserver" in window)io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);show(e.target)}}),{threshold:.08,rootMargin:"0px 0px -4% 0px"});
+window.revealPage=anim=>{if(!io)return;io.disconnect();const pg=$(".page.on");if(!pg)return;const cnt=new Map();
+pg.querySelectorAll(SEL).forEach(el=>{el.classList.remove("rv","in");const p=el.parentElement,n=cnt.get(p)||0;cnt.set(p,n+1);
+const inView=el.getBoundingClientRect().top+(anim?0:scrollY)<innerHeight*.92;if(inView&&!anim)return;
+el.style.setProperty("--d",Math.min(n,5)*60+"ms");el.classList.add("rv");if(inView){void el.offsetWidth;requestAnimationFrame(()=>show(el))}else io.observe(el)})};})();
 // ===== NAVIGATION =====
-function goPage(p,hash=true){if(!PAGES.includes(p))p="home";cur=p;$$(".page").forEach(e=>e.classList.toggle("on",e.id==="v-"+p));$$(".dnav a,.dock button").forEach(e=>e.classList.toggle("on",e.dataset.go===p));if(hash&&location.hash!=="#"+p){try{history.replaceState(null,"","#"+p)}catch{}}window.scrollTo({top:0,behavior:"smooth"});if(p==="profile")renderProfile()}
+function goPage(p,hash=true){if(!PAGES.includes(p))p="home";cur=p;$$(".page").forEach(e=>e.classList.toggle("on",e.id==="v-"+p));$$(".dnav a,.dock button").forEach(e=>e.classList.toggle("on",e.dataset.go===p));if(hash&&location.hash!=="#"+p){try{history.replaceState(null,"","#"+p)}catch{}}window.scrollTo({top:0,behavior:"smooth"});if(p==="profile")renderProfile();setTimeout(()=>window.revealPage&&revealPage(true),40)}
 addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(PAGES.includes(h)&&h!==cur)goPage(h,false)});
 // ===== MASCOT =====
 const LINES=["Hi, I’m Boo! Tap a bubble.","Let’s ace your next exam!","Try our 18-question quiz bank!","Need help? Tap Ask Boo!","You’ve got this!"];let mi=0;
-const say=t=>{$("#say").textContent=t};
-function bounce(){const a=$("#art");a.classList.remove("bo");void a.offsetWidth;a.classList.add("bo");SFX.boing();mi=(mi+1)%LINES.length;say(LINES[mi]);setTimeout(()=>a.classList.remove("bo"),500)}
+const say=t=>{const s=$("#say");s.textContent=t;s.classList.remove("pp");void s.offsetWidth;s.classList.add("pp")};
+function bounce(){const a=$("#art");a.classList.remove("bo");void a.offsetWidth;a.classList.add("bo");SFX.boing();mi=(mi+1)%LINES.length;say(LINES[mi]);setTimeout(()=>a.classList.remove("bo"),600)}
 $("#mascot").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();bounce()}};
 $$(".bub").forEach(b=>{b.addEventListener("mouseenter",()=>say(b.dataset.say));b.addEventListener("focus",()=>say(b.dataset.say));b.addEventListener("mouseleave",()=>say(LINES[mi]))});
 // ===== STATIC RENDER =====
-$("#inside").innerHTML=VIS.map(v=>card(`<div class="vis">${v[5]}</div><span class="tag ${v[6]}">${v[0]}</span><h3>${v[1]}</h3><p class="sub">${v[2]}</p><button class="btn o s" data-go="${v[3]}">${v[4]}</button>`)).join("");
+$("#tutors").innerHTML=TUT.map(t=>card(`<div class="tav">${t[5]}</div><span class="tag">${esc(t[2])}</span><h3>${esc(t[0])}</h3><p class="sub" style="font-size:.88rem"><b>${esc(t[1])}</b> · ${esc(t[3])}</p><small class="mut">${esc(t[4])}</small>`)).join("");
+$("#faq").innerHTML=FAQ.map(f=>`<div class="glass faq-i"><button class="faq-q" type="button" aria-expanded="false"><span>${esc(f[0])}</span>${ic("arrow","transform:rotate(90deg)")}</button><div class="faq-a"><p class="sub">${esc(f[1])}</p></div></div>`).join("");
 $("#packs").innerHTML=PACKS.map(k=>card(`<span class="tag">${esc(k.t)}</span><h3>${esc(k.n)}</h3><div class="price">${rp(k.p)}</div><small class="mut">${esc(k.dur)}</small><p class="sub">${esc(k.d)}</p><button class="btn" data-pack="${esc(k.n)}">Select Plan</button>`)).join("");
 $("#regPack").innerHTML=PACKS.map(k=>`<option value="${esc(k.n)}">${esc(k.n)} · ${rp(k.p)}</option>`).join("");
 $("#sched").innerHTML=SCHED.map(s=>card(`<span class="tag">${esc(s.day)} · ${esc(s.time)}</span><h3>${esc(s.title)}</h3><p class="sub">${esc(s.topic)}</p><small class="mut">${esc(s.tutor)} · ${esc(s.room)}</small><button class="btn o s" data-go="profile">View in my schedule</button>`)).join("");
@@ -447,9 +535,9 @@ $("#qBadge").textContent=`${n} question${n===1?"":"s"} active`;$("#qScore").text
 $("#dots").innerHTML=qList.map((q,i)=>{const p=qA[q.id],c=p===undefined?(i===qi?"cur":""):(p===q.a?"ok":"no");return `<button class="dot ${c}" data-qj="${i}" aria-label="Question ${i+1}">${i+1}</button>`}).join("");
 if(!n){box.innerHTML='<h3>No questions match these filters</h3><p class="sub" style="margin:8px 0">Choose “All levels” or another subject.</p><button class="btn s" data-qa="clear">Show all questions</button>';return}
 if(qi>=n){const pct=Math.round(sc/n*100);lastScore=`${sc} / ${n} (${pct}%) · ${qCat}`;store("ob_qscore",lastScore);
-box.innerHTML=`<span class="tag ${pct>=75?"ok":"warn"}">Quiz complete</span><h2 style="margin-top:8px">Final score: ${sc} / ${n} (${pct}%)</h2><div class="pg"><i style="width:100%"></i></div><p style="margin:10px 0">${pct===100?"Perfect score. Outstanding work!":pct>=70?"Well done! Try the Hard level next.":"Good practice. Review the explanations and try again."}</p><div class="row"><button class="btn" data-qa="restart">Restart</button><button class="btn o" data-qa="shuffle">Shuffle &amp; retry</button><button class="btn o" data-go="profile">View in profile</button></div>`;return}
+box.innerHTML=`<span class="tag ${pct>=75?"ok":"warn"}">Quiz complete</span><h2 style="margin-top:8px">Final score: ${sc} / ${n} (${pct}%)</h2><div class="pg"><i style="--p:1"></i></div><p style="margin:10px 0">${pct===100?"Perfect score. Outstanding work!":pct>=70?"Well done! Try the Hard level next.":"Good practice. Review the explanations and try again."}</p><div class="row"><button class="btn" data-qa="restart">Restart</button><button class="btn o" data-qa="shuffle">Shuffle &amp; retry</button><button class="btn o" data-go="profile">View in profile</button></div>`;return}
 const it=qList[qi],pk=qA[it.id],d=pk!==undefined,lc=it.lvl==="Easy"?"ok":it.lvl==="Medium"?"warn":"bad";
-box.innerHTML=`<div class="hd"><div style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">${esc(it.cat)}</span><span class="tag ${lc}">${it.lvl}</span></div><small class="mut"><b>Question ${qi+1} of ${n}</b></small></div><div class="pg"><i style="width:${(qi+(d?1:0))/n*100}%"></i></div><h3 style="margin-top:8px;font-size:1.08rem;line-height:1.35">${esc(it.q)}</h3>${it.o.map((t,i)=>`<button class="opt ${d?(i===it.a?"ok":i===pk?"no":""):""}" data-qo="${i}"><b>${"ABCD"[i]}.</b><span>${esc(t)}</span></button>`).join("")}${d?`<div class="ex"><b>${pk===it.a?"Correct.":"Not quite."}</b> ${esc(it.e)}</div>`:""}<div class="row" style="justify-content:space-between"><button class="btn o s" data-qa="prev" ${qi===0?"disabled":""}>Previous</button><button class="btn s" data-qa="next">${qi===n-1?"Finish & see score":"Next"}${ic("arrow")}</button></div>`}
+box.innerHTML=`<div class="hd"><div style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">${esc(it.cat)}</span><span class="tag ${lc}">${it.lvl}</span></div><small class="mut"><b>Question ${qi+1} of ${n}</b></small></div><div class="pg"><i style="--p:${((qi+(d?1:0))/n).toFixed(3)}"></i></div><h3 style="margin-top:8px;font-size:1.08rem;line-height:1.35">${esc(it.q)}</h3>${it.o.map((t,i)=>`<button class="opt ${d?(i===it.a?"ok":i===pk?"no":""):""}" data-qo="${i}"><b>${"ABCD"[i]}.</b><span>${esc(t)}</span></button>`).join("")}${d?`<div class="ex"><b>${pk===it.a?"Correct.":"Not quite."}</b> ${esc(it.e)}</div>`:""}<div class="row" style="justify-content:space-between"><button class="btn o s" data-qa="prev" ${qi===0?"disabled":""}>Previous</button><button class="btn s" data-qa="next">${qi===n-1?"Finish & see score":"Next"}${ic("arrow")}</button></div>`}
 $("#qSort").onchange=e=>{qSort=e.target.value;rebuild()};$("#qReset").onclick=()=>{rebuild();toast("Quiz session reset.")};
 // ===== MODULES =====
 function renderMods(){const A=active();
@@ -480,16 +568,17 @@ if(nama.length<2)return toast("Please enter your name.");
 setU({nama,sekolah,kelas});if(P)await save({nama,sekolah,kelas});else prefillReg();
 $("#eModal").close();SFX.ok();toast("Profile updated.");renderProfile()};
 // ===== SEARCH (Spotlight overlay) =====
-const PG=[["Enroll & Contact","register enroll checkout payment qris contact whatsapp email","enroll"],["Student Profile","profile schedule score account dashboard edit avatar character","profile"],["Quiz Bank","quiz bank practice test","quizzes"]];
+const PG=[["About Us & Team","about us team story vision mission advantages tutors faq how it works","about"],["Meet our team","team tutors teachers mentors staff","about","teamSec"],["How it works","how it works steps start","about","howSec"],["Frequently asked questions","faq questions answers help","about","faqSec"],["Watch a sample class","sample class video watch demo player preview","home","showSec"],["Enroll & Contact","register enroll checkout payment qris contact whatsapp email","enroll"],["Student Profile","profile schedule score account dashboard edit avatar character","profile"],["Quiz Bank","quiz bank practice test","quizzes"]];
 function runSearch(){const raw=$("#q").value.trim(),q=raw.toLowerCase(),box=$("#sRes");if(!q){$("#qinfo").textContent="";box.innerHTML="";return}
 const h=[],has=s=>s.toLowerCase().includes(q);
 PACKS.forEach(k=>has(`${k.n} ${k.t} ${k.d} package plan price`)&&h.push({t:"Package",ti:`${k.n} (${rp(k.p)})`,s:k.d,pg:"packages"}));
 SCHED.forEach(s=>has(`${s.day} ${s.time} ${s.title} ${s.topic} ${s.tutor} schedule live zoom class`)&&h.push({t:"Live class",ti:`${s.title} · ${s.day} ${s.time}`,s:`${s.topic} (${s.tutor})`,pg:"packages"}));
+TUT.forEach(t=>has(`${t[0]} ${t[1]} ${t[2]} ${t[3]} team tutor teacher`)&&h.push({t:"Team",ti:`${t[0]} · ${t[2]}`,s:`${t[1]}: ${t[3]}`,pg:"about",x:"teamSec"}));
 CATS.filter(c=>c!=="All").forEach(c=>{const it=QR.filter(x=>x.cat===c);if(has(c)||it.some(x=>has(`${x.q} ${x.lvl} quiz`)))h.push({t:"Quiz bank",ti:`${c} (${it.length} questions)`,s:"Open the quiz with this subject selected",pg:"quizzes",c})});
 MODS.forEach(m=>has(`${m.n} ${m.d} ${m.ch.map(c=>c.t).join(" ")} module chapter study`)&&h.push({t:"Module",ti:m.n,s:`Chapter 1: ${m.ch[0].t}`,pg:"quizzes",x:"modSec"}));
 allT.forEach(t=>has(`${t.nama} ${t.info_kelas} ${t.komentar} review testimonial`)&&h.push({t:"Review",ti:`${t.nama} (${t.info_kelas})`,s:t.komentar,pg:"home",x:"revSec"}));
-PG.forEach(p=>has(`${p[0]} ${p[1]}`)&&h.push({t:"Page",ti:p[0],s:"Open this page",pg:p[2]}));
-$("#qinfo").textContent=h.length?`Found ${h.length} result${h.length===1?"":"s"} for “${raw}”`:`No results for “${raw}”. Try “Study Pass”, “Mathematics”, “UTBK” or “Zoom”.`;
+PG.forEach(p=>has(`${p[0]} ${p[1]}`)&&h.push({t:"Page",ti:p[0],s:"Open this page",pg:p[2],x:p[3]}));
+$("#qinfo").textContent=h.length?`Found ${h.length} result${h.length===1?"":"s"} for “${raw}”`:`No results for “${raw}”. Try “Study Pass”, “Mathematics”, “UTBK” or “Team”.`;
 box.innerHTML=h.slice(0,8).map(x=>`<button class="hit" data-sgo="${x.pg}" ${x.c?`data-sc="${esc(x.c)}"`:""} ${x.x?`data-sx="${x.x}"`:""}><div><span class="tag" style="margin-bottom:4px">${x.t}</span><strong style="display:block">${esc(x.ti)}</strong><small class="mut">${esc(x.s)}</small></div>${ic("arrow")}</button>`).join("")}
 function openSpot(){$("#spot").hidden=false;document.body.style.overflow="hidden";$("#q").value="";runSearch();SFX.spot();setTimeout(()=>$("#q").focus(),40)}
 function closeSpot(){$("#spot").hidden=true;document.body.style.overflow=""}
@@ -540,22 +629,47 @@ subs.push(email);store("ob_subs",subs);ok.hidden=false;ok.textContent="Subscribe
 function botMsg(t,user=false,act=""){const a=$("#msgs");a.insertAdjacentHTML("beforeend",`<div class="mg ${user?"me":"bo"}">${esc(t)}${act?`<div class="ba">${act}</div>`:""}<small>${user?"You":"Boo"} · ${hm()}</small></div>`);a.scrollTop=a.scrollHeight}
 function reply(raw){const q=raw.toLowerCase(),B=(p,l,c="")=>`<button class="btn ${c} s" data-go="${p}" type="button">${l}</button>`;
 if(/(price|harga|cost|paket|package|plan|biaya|booster|pass)/.test(q))return{t:"We offer three 30-day plans: Study Pass (Rp 75.000), Live Class Pass with 8 Zoom sessions (Rp 250.000) and UTBK Booster (Rp 350.000).",a:B("packages","Open packages")+B("enroll","Enroll","o")};
-if(/(schedule|jadwal|zoom|live|class|kelas|tutor|time)/.test(q))return{t:"Live Zoom classes run every Monday (Math), Wednesday (Science), Friday (English) and Saturday (UTBK Reasoning), in WITA.",a:B("packages","View schedule")+B("profile","My profile","o")};
+if(/(about|team|tutor|teacher|faq|vision|mission|story|who are|how it works)/.test(q))return{t:"Odyssey Learning offers small live classes, a practice quiz bank and chapter modules. Our About & Team page covers our story, vision, tutors, how it works and the FAQ.",a:B("about","Open About & Team")+B("packages","See classes","o")};
+if(/(schedule|jadwal|zoom|live|class|kelas|time)/.test(q))return{t:"Live Zoom classes run every Monday (Math), Wednesday (Science), Friday (English) and Saturday (UTBK Reasoning), in WITA.",a:B("packages","View schedule")+B("profile","My profile","o")};
 if(/(quiz|kuis|soal|practice|test|module|modul|chapter|materi)/.test(q))return{t:"The Quiz Bank has 18 questions across 5 subjects with difficulty filters and instant explanations. Below it you will find four readable study modules.",a:B("quizzes","Open quiz bank")};
 if(/(profile|account|score|skor|akun|avatar|character)/.test(q))return{t:"Your Student Profile shows your status, latest quiz score and weekly class schedule. Use Edit Profile there to change your details and pick one of 9 characters.",a:B("profile","Open profile")};
 if(/(enroll|register|daftar|order|pay|bayar|qris|transfer|checkout|how)/.test(q))return{t:"It takes three steps: register, pay by QRIS or bank transfer, then confirm your payment. Your modules unlock right away.",a:B("enroll","Go to enroll & checkout")};
 if(/(email|mail|newsletter|subscribe|promo)/.test(q))return{t:"You can open a pre-filled email draft, or join our newsletter on the Home page for free practice sets.",a:`<a class="btn s" href="${esc(consultMail)}">Email draft</a>`+B("home","Newsletter","o")};
 return{t:"I am a smart assistant, so I may not know that one. Our team can help on WhatsApp (0813-5276-3395) or by email.",a:`<a class="btn g s" target="_blank" rel="noopener" href="${esc(waUrl(`Hello Odyssey Learning! I wanted to ask: "${raw}"`))}">WhatsApp</a><a class="btn o s" href="${esc(mailUrl("Question from the Odyssey Learning website",`Hello Odyssey Learning Team,\n\n${raw}\n\nThank you!`))}">Email draft</a>`}}
 function ask(t){t=t.trim();if(!t)return;botMsg(t,true);const r=reply(t);setTimeout(()=>botMsg(r.t,false,r.a),220)}
-function toggleChat(){const b=$("#chat"),o=b.hidden;b.hidden=!o;if(o){if(!botInit){botInit=true;botMsg("Hi, I’m Boo, your smart assistant. Tap a topic or ask about prices, schedules, quizzes or enrollment.")}$("#cIn").focus({preventScroll:true})}}
+function toggleChat(){const b=$("#chat"),o=b.hidden;b.hidden=!o;if(o){if(!botInit){botInit=true;botMsg("Hi, I’m Boo, your smart assistant. Tap a topic or ask about prices, schedules, our team or enrollment.")}$("#cIn").focus({preventScroll:true})}}
 $("#cForm").onsubmit=e=>{e.preventDefault();const i=$("#cIn"),t=i.value.trim();if(!t)return;i.value="";SFX.pop();ask(t)};
 addEventListener("keydown",e=>{if(e.key==="Escape"){if(!$("#spot").hidden)closeSpot();else $("#chat").hidden=true}});
+// ===== ZOOM MODAL =====
+function openZoom(room){const i=Math.max(0,SCHED.findIndex(s=>s.room===room)),s=SCHED[i],id=ZM[i],pw="ODY"+(2601+i);
+$("#zBody").innerHTML=`<h2 style="margin:6px 0 4px">Live Classroom Ready</h2><p class="sub">Your session room is open for this class.</p><div class="sum"><div class="sl"><span>Class</span><strong>${esc(s.title)}</strong></div><div class="sl"><span>Tutor</span><strong>${esc(s.tutor)}</strong></div><div class="sl"><span>Time</span><strong>${esc(s.day)}, ${esc(s.time)}</strong></div><div class="sl"><span>Meeting ID</span><strong>${id}</strong></div><div class="sl"><span>Passcode</span><strong>${pw}</strong></div></div><div class="row" style="margin-top:12px"><button class="btn o" type="button" data-copy="${id}">Copy Meeting ID</button><a class="btn g" href="https://zoom.us/join" target="_blank" rel="noopener">Open Zoom</a></div><p class="sub" style="font-size:.8rem;margin-top:12px">Sample meeting details. Your tutor shares the live link in class.</p>`;$("#zModal").showModal()}
+// ===== SAMPLE CLASS PLAYER (pure HTML/CSS/JS timeline, no video file) =====
+const VD=18,VL=[[0,"Let’s solve this together!"],[4,"Step 1: find the total work."],[7.6,"Now divide by the new deadline."],[11.2,"Subtract the team we already have."],[14.2,"Nice! The answer is 9."],[16.4,"Great job. Keep practicing!"]];
+let vT=0,vP=false,vLast=-1,vR=0;
+const vFmt=s=>`0:${String(Math.floor(s)).padStart(2,"0")}`;
+function vUI(){const b=$("#vPlay"),end=vT>=VD&&!vP,k=vP?"pause":end?"replay":"play",l=vP?"Pause":end?"Replay":"Play";b.innerHTML=ic(k,k==="play"?"margin-left:2px":"");b.setAttribute("aria-label",l)}
+function vRender(){$$("#stg [data-t]").forEach(el=>el.classList.toggle("on",vT>=+el.dataset.t));
+$("#vBar").style.transform=`scaleX(${Math.min(1,vT/VD)})`;$("#vTime").textContent=`${vFmt(vT)} / ${vFmt(VD)}`;$("#vTrack").setAttribute("aria-valuenow",String(Math.round(vT)));
+let idx=0;VL.forEach((l,i)=>{if(vT>=l[0])idx=i});if(idx!==vLast){vLast=idx;const s=$("#vS");s.textContent=VL[idx][1];s.classList.remove("pp");void s.offsetWidth;s.classList.add("pp")}}
+function vTick(ts){if(!vP)return;vT=Math.min(VD,vT+(ts-vTick.l)/1000);vTick.l=ts;vRender();if(vT>=VD){vP=false;vUI();SFX.win()}else vR=requestAnimationFrame(vTick)}
+function vPlay(){if(vT>=VD)vT=0;vP=true;vTick.l=performance.now();cancelAnimationFrame(vR);vR=requestAnimationFrame(vTick);vUI()}
+function vPause(){vP=false;cancelAnimationFrame(vR);vUI()}
+function vSeek(f){vT=Math.max(0,Math.min(VD,f*VD));vRender();vUI()}
+function openPlayer(){vT=0;vLast=-1;vRender();$("#vModal").showModal();vPlay()}
+$("#vModal").addEventListener("close",vPause);
+$("#vTrack").addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();vSeek((vT+2)/VD)}else if(e.key==="ArrowLeft"){e.preventDefault();vSeek((vT-2)/VD)}});
+vUI();
 // ===== GLOBAL CLICKS (one place decides each sound) =====
 document.addEventListener("click",e=>{const T=e.target,c=s=>T.closest(s);let x;
 if(T===$("#spot")||c("[data-spclose]")){SFX.tap();return closeSpot()}
 if(c("#sBtn"))return openSpot();
 if(x=c("[data-kw]")){SFX.tap();$("#q").value=x.dataset.kw;runSearch();return $("#q").focus()}
 if(c("#mascot"))return bounce();
+if(c("[data-play]")){SFX.pop();return openPlayer()}
+if(c("#vPlay")){SFX.tap();return vP?vPause():vPlay()}
+if(c("#vRe")){SFX.tap();vT=0;vLast=-1;vRender();return vPlay()}
+if(x=c("#vTrack")){const r=x.getBoundingClientRect();return vSeek((e.clientX-r.left)/r.width)}
+if(x=c(".faq-q")){SFX.tap();const it=x.parentElement,o=!it.classList.contains("open");it.classList.toggle("open",o);x.setAttribute("aria-expanded",String(o));return}
 if(x=c("[data-qo]")){const it=qList[qi];if(!it||qA[it.id]!==undefined)return;qA[it.id]=+x.dataset.qo;qA[it.id]===it.a?SFX.ok():SFX.bad();lastScore=`${score()} / ${qList.length} · ${qCat}`;store("ob_qscore",lastScore);return drawQuiz()}
 if(x=c("[data-qa]")){const a=x.dataset.qa;if(a==="prev"){if(qi>0){SFX.tap();qi--}}else if(a==="next"){qi++;qi>=qList.length?SFX.win():SFX.tap()}else if(a==="shuffle"){SFX.tap();qSort="random";$("#qSort").value="random";return rebuild()}else if(a==="restart"){SFX.tap();return rebuild()}else if(a==="clear"){SFX.tap();qCat="All";qLvl="All";qSort="default";$("#qSort").value="default";return rebuild()}return drawQuiz()}
 if(x=c("[data-qc]")){SFX.tap();qCat=x.dataset.qc;return rebuild()}
@@ -565,7 +679,7 @@ if(x=c("[data-mod]")){SFX.tap();const[i,j]=x.dataset.mod.split("-").map(Number);
 if(x=c("[data-av]"))return pickAv(x.dataset.av);
 if(c("[data-edit]")){SFX.pop();return openEdit()}
 if(x=c("[data-go]")){e.preventDefault();SFX.nav();if(x.closest("#chat"))$("#chat").hidden=true;return goPage(x.dataset.go)}
-if(x=c("[data-sgo]")){SFX.nav();closeSpot();if(x.dataset.sc){qCat=x.dataset.sc;qLvl="All";rebuild()}goPage(x.dataset.sgo);if(x.dataset.sx)setTimeout(()=>$("#"+x.dataset.sx).scrollIntoView({behavior:"smooth"}),120);return}
+if(x=c("[data-sgo]")){SFX.nav();closeSpot();if(x.dataset.sc){qCat=x.dataset.sc;qLvl="All";rebuild()}goPage(x.dataset.sgo);if(x.dataset.sx)setTimeout(()=>$("#"+x.dataset.sx).scrollIntoView({behavior:"smooth"}),160);return}
 if(x=c("[data-pack]")){SFX.nav();$("#regPack").value=x.dataset.pack;render();goPage("enroll");return toast(x.dataset.pack+" selected. Complete your registration.")}
 if(c("[data-chat]")){SFX.pop();return toggleChat()}
 if(x=c("[data-ask]")){SFX.pop();return ask(x.dataset.ask)}
@@ -577,28 +691,6 @@ if(c("button,a,.pill"))SFX.tap()});
 // ===== INIT =====
 if(P){$("#rn").value=P.nama||"";$("#rw").value=P.wa||"";$("#rs").value=P.sekolah||"";if(P.kelas)$("#rk").value=P.kelas;if(P.paket)$("#regPack").value=P.paket;if(P.brief)$("#rNote").value=P.brief}else prefillReg();
 rebuild();render();loadT();const h0=location.hash.slice(1);goPage(PAGES.includes(h0)?h0:"home",false);
-</script>
-
-<script>
-// ===== upgrade: tutors, FAQ, Zoom modal, scroll reveal =====
-const tAv=(bg,sk,hr,sh,f)=>`<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="${bg}"/>${f?`<path d="M26 46c0-20 10-28 24-28s24 8 24 28c0 18 4 28 6 36H20c2-8 6-18 6-36z" fill="${hr}"/>`:""}<path d="M14 100c2-22 18-30 36-30s34 8 36 30z" fill="${sh}"/><circle cx="50" cy="44" r="21" fill="${sk}"/><path d="${f?"M28 44c-2-20 10-26 22-26s26 6 22 26c-4-10-12-14-22-14s-18 4-22 14z":"M29 42c0-16 9-22 21-22s21 6 21 22c-5-7-12-9-21-9s-16 2-21 9z"}" fill="${hr}"/><circle cx="42" cy="46" r="2.6" fill="#14303a"/><circle cx="58" cy="46" r="2.6" fill="#14303a"/><path d="M43 55q7 6 14 0" stroke="#14303a" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>`;
-const TUT=[["Mr. Dimas Pratama","Mathematics","Algebra, calculus and exam strategy","8 years of teaching",tAv("#d8f1f6","#f1c9a5","#2b1d14","#0b7b99",0)],["Ms. Clara Wijaya","Science","Physics and chemistry explained visually","6 years of teaching",tAv("#ece6ff","#f1c9a5","#4a2c1a","#7c6be0",1)],["Mr. Reza Mahendra","Academic English","Grammar, writing and academic reading","7 years of teaching",tAv("#dff3e9","#d9a97f","#14110f","#1f8f63",0)],["Ms. Nadia Kusuma","UTBK Reasoning","Logic, quantitative and literacy drills","9 years of teaching",tAv("#fff1d8","#f1c9a5","#1c1410","#e08a2c",1)]];
-$("#tutors").innerHTML=TUT.map(t=>card(`<div class="tav">${t[4]}</div><span class="tag">${esc(t[1])}</span><h3>${esc(t[0])}</h3><p class="sub" style="font-size:.88rem">${esc(t[2])}</p><small class="mut">${esc(t[3])}</small>`)).join("");
-const FAQ=[["When are the live Zoom classes?","Classes run every Monday (Mathematics), Wednesday (Science), Friday (English) and Saturday (UTBK Reasoning), all in WITA. You can see the full timetable on the Packages & Schedule page."],["What is the difference between Subscribe and Enroll?","Subscribing to the newsletter is free and only sends you practice sets and study tips. Enrolling means choosing a paid plan, which unlocks Chapter 2 modules and live class access."],["How do I get access to Chapter 2?","Register, pay for your plan and confirm your payment. Chapter 2 of every module unlocks automatically right after that. Chapter 1 is always free to read."],["Which payment methods do you accept?","You can pay with QRIS (GoPay, OVO, DANA, ShopeePay and mobile banking), BCA transfer, or DANA / GoPay transfer. Please transfer the exact amount shown at checkout."],["Are the live classes recorded?","Recordings of live classes are shared with active members after each session, so you can catch up or review at your own pace."]];
-$("#faq").innerHTML=FAQ.map(f=>`<div class="glass faq-i"><button class="faq-q" type="button" aria-expanded="false"><span>${esc(f[0])}</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="faq-a"><div><p class="sub">${esc(f[1])}</p></div></div></div>`).join("");
-document.addEventListener("click",e=>{const q=e.target.closest(".faq-q");if(!q)return;const it=q.parentElement,o=!it.classList.contains("open");it.classList.toggle("open",o);q.setAttribute("aria-expanded",String(o))});
-const ZM=["842 6150 3391","915 2748 6603","786 4093 1125","853 7716 2408"];
-function openZoom(room){const i=Math.max(0,SCHED.findIndex(s=>s.room===room)),s=SCHED[i],id=ZM[i],pw="ODY"+(2601+i);
-$("#zBody").innerHTML=`<h2 style="margin:6px 0 4px">Live Classroom Ready</h2><p class="sub">Your session room is open for this class.</p><div class="sum"><div class="sl"><span>Class</span><strong>${esc(s.title)}</strong></div><div class="sl"><span>Tutor</span><strong>${esc(s.tutor)}</strong></div><div class="sl"><span>Time</span><strong>${esc(s.day)}, ${esc(s.time)}</strong></div><div class="sl"><span>Meeting ID</span><strong>${id}</strong></div><div class="sl"><span>Passcode</span><strong>${pw}</strong></div></div><div class="row" style="margin-top:12px"><button class="btn o" type="button" data-copy="${id}">Copy Meeting ID</button><a class="btn g" href="https://zoom.us/join" target="_blank" rel="noopener">Open Zoom</a></div><p class="sub" style="font-size:.8rem;margin-top:12px">Sample meeting details. Your tutor shares the live link in class.</p>`;$("#zModal").showModal()}
-// scroll reveal: fade-up 18px, 500ms, 60ms stagger
-(()=>{const RM=matchMedia("(prefers-reduced-motion: reduce)").matches,SEL=".sh,.hub,.card,.about,.opt-box,.qt,.ql>*,.faq-i,.how-c,.two>*";let io=null;
-const show=el=>{el.classList.add("in");setTimeout(()=>el.classList.remove("rv","in"),900+(parseInt(el.style.getPropertyValue("--d"))||0))};
-if(!RM&&"IntersectionObserver" in window)io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);show(e.target)}}),{threshold:.08,rootMargin:"0px 0px -4% 0px"});
-window.revealPage=anim=>{if(!io)return;io.disconnect();const pg=$(".page.on");if(!pg)return;const cnt=new Map();
-pg.querySelectorAll(SEL).forEach(el=>{el.classList.remove("rv","in");const p=el.parentElement,n=cnt.get(p)||0;cnt.set(p,n+1);
-const inView=el.getBoundingClientRect().top+(anim?0:scrollY)<innerHeight*.92;if(inView&&!anim)return;
-el.style.setProperty("--d",Math.min(n,5)*60+"ms");el.classList.add("rv");if(inView){void el.offsetWidth;requestAnimationFrame(()=>show(el))}else io.observe(el)})};})();
-const _goPage=goPage;goPage=function(p,h){_goPage(p,h);setTimeout(()=>revealPage(true),40)};
 revealPage(false);
 </script>
 </body>
