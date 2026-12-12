@@ -16,14 +16,14 @@
 :root{--ink:#132a33;--mut:#55717c;--pri:#0b7b99;--pri2:#3bb8d0;--ok:#1f8f63;--warn:#b67312;--bad:#c24645;--bd:rgba(11,123,153,.14);--e:cubic-bezier(.22,1,.36,1);--sh:0 12px 32px -16px rgba(20,70,90,.28)}
 :root,html,body{color-scheme:only light;forced-color-adjust:none}
 html{background-color:#f5f9fc!important;color:#132a33}
-body{background:transparent;color:#132a33}
+body{background-color:#f5f9fc!important;color:#132a33}
 *,*::before,*::after{forced-color-adjust:none}
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
 html{max-width:100%;overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font:16px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Display","Plus Jakarta Sans","Inter",system-ui,sans-serif;min-height:100dvh;overflow-x:clip;padding-bottom:calc(112px + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
 /* Living Aurora Mesh: transform-only animation, GPU friendly */
-.aurora{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:#f5f9fc}
+.aurora{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:#f5f9fc}
 .orb{position:absolute;border-radius:50%;will-change:transform;backface-visibility:hidden;transform:translate3d(0,0,0)}
 .o1{width:70vmax;height:70vmax;left:-20vmax;top:-22vmax;background:radial-gradient(circle,#dff4fb 0%,rgba(223,244,251,0) 68%);animation:a1 18s ease-in-out infinite}
 .o2{width:62vmax;height:62vmax;right:-22vmax;top:-8vmax;background:radial-gradient(circle,#ede9fe 0%,rgba(237,233,254,0) 68%);animation:a2 22s ease-in-out infinite}
@@ -33,7 +33,7 @@ body{font:16px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Display","Plus Jaka
 @keyframes a2{0%,100%{transform:translate3d(0,0,0) scale(1.1)}50%{transform:translate3d(-16vmax,12vmax,0) scale(.92)}}
 @keyframes a3{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(16vmax,-12vmax,0) scale(1.15)}}
 @keyframes a4{0%,100%{transform:translate3d(0,0,0) scale(.95)}50%{transform:translate3d(-12vmax,-14vmax,0) scale(1.2)}}
-main,footer{position:relative}
+main,footer{position:relative;z-index:1}
 @media(min-width:920px){body{padding-bottom:36px}}
 h1,h2,h3{font-family:-apple-system,"SF Pro Display","Plus Jakarta Sans","Inter",sans-serif;letter-spacing:-.025em;line-height:1.15}
 h1{font-size:clamp(2.1rem,8.4vw,3.7rem);font-weight:800}h2{font-size:clamp(1.4rem,4.4vw,1.9rem);font-weight:800}h3{font-size:1.05rem;font-weight:700;margin-bottom:4px}
@@ -142,6 +142,29 @@ footer{padding:34px 0 14px;text-align:center;color:var(--mut);font-size:.88rem}.
 dialog{border:0;border-radius:28px;padding:0;width:min(460px,92vw);max-height:88dvh;background:#fff;color:#132a33;margin:auto;box-shadow:0 24px 60px -16px rgba(0,0,0,.4)}dialog.wide{width:min(580px,94vw)}dialog::backdrop{background:rgba(11,42,51,.5);backdrop-filter:blur(8px)}.db{padding:22px;overflow-y:auto;max-height:88dvh}
 .rd h3{margin:16px 0 6px}.rd p,.rd li{font-size:.95rem}.rd ol,.rd ul{padding-left:20px;display:grid;gap:4px}.rd .ex{margin-top:6px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ===== upgrade: scroll reveal, new sections, fixes ===== */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .5s var(--e),transform .5s var(--e);transition-delay:var(--d,0ms)}
+.rv.in{opacity:1;transform:translateY(0)}
+.say{white-space:normal;text-align:center;width:max-content;max-width:92%;font-size:14px;line-height:1.35;border-radius:22px;overflow:visible;text-overflow:clip;padding:9px 16px}
+.b1,.b2{top:23%}
+.brand .mon{margin-right:6px;padding:2px;border-radius:50%;background:radial-gradient(circle at 50% 55%,#fff 0 58%,rgba(59,184,208,.22) 100%);box-shadow:0 0 0 2px rgba(59,184,208,.25),0 6px 12px -6px rgba(11,123,153,.5);filter:none}
+.bw{letter-spacing:-.02em}
+.how3{display:grid;gap:14px}.how3>*{min-width:0}@media(min-width:760px){.how3{grid-template-columns:repeat(3,1fr)}}
+.how-c{padding:22px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.how-t{display:flex;align-items:center;gap:12px;margin-bottom:4px}.how-t .i{width:26px;height:26px;color:var(--pri)}
+.hn{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:14px;background:#dff3f8;color:var(--pri);font-weight:800;font-size:.95rem}
+.tav{width:84px;height:84px;border-radius:50%;overflow:hidden;box-shadow:0 8px 18px -10px #0b7b99;flex:none}.tav svg{display:block;width:100%;height:100%}
+.faq{display:grid;gap:10px;max-width:780px}.faq-i{overflow:hidden;border-radius:22px}
+.faq-q{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;padding:16px 20px;background:none;border:0;font-family:inherit;font-weight:700;font-size:.98rem;color:var(--ink);text-align:left;cursor:pointer}
+.faq-q .i{transition:transform .28s var(--e);color:var(--pri);width:20px;height:20px}.faq-i.open .faq-q .i{transform:rotate(180deg)}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s var(--e)}.faq-i.open .faq-a{grid-template-rows:1fr}
+.faq-a>div{overflow:hidden;min-height:0}.faq-a p{padding:0 20px 18px}
+@media(max-width:919px){
+ body{padding-bottom:calc(150px + env(safe-area-inset-bottom))}
+ #chatBtn{min-height:36px;padding:4px 13px 4px 6px;font-size:.8rem;gap:5px;bottom:calc(82px + env(safe-area-inset-bottom))}
+ #chatBtn .mon{width:22px;height:22px}
+}
 </style>
 </head>
 <body>
@@ -184,6 +207,14 @@ dialog{border:0;border-radius:28px;padding:0;width:min(460px,92vw);max-height:88
     <div class="stats"><div class="st"><strong>4</strong><small>live classes every week</small></div><div class="st"><strong>18</strong><small>practice questions</small></div><div class="st"><strong>4</strong><small>readable study modules</small></div></div>
   </div></div>
 
+  <div class="sec" style="padding-top:0"><div class="sh"><div><h2>How it works</h2><p class="sub">Three simple steps from sign-up to results.</p></div></div>
+    <div class="how3">
+      <article class="glass how-c"><div class="how-t"><span class="hn">01</span><i data-i="card"></i></div><h3>Pick a Plan</h3><p class="sub">Choose Study Pass, Live Class Pass or UTBK Booster and register in a minute.</p></article>
+      <article class="glass how-c"><div class="how-t"><span class="hn">02</span><i data-i="cal"></i></div><h3>Join Live Classes &amp; Practice</h3><p class="sub">Attend weekly Zoom sessions and sharpen your skills with the quiz bank.</p></article>
+      <article class="glass how-c"><div class="how-t"><span class="hn">03</span><i data-i="book"></i></div><h3>Unlock Modules &amp; Track Progress</h3><p class="sub">Open Chapter 2 after payment and follow your scores in your profile.</p></article>
+    </div>
+  </div>
+
   <div class="sec" style="padding-top:0"><div class="sh"><div><h2>Your learning workspace</h2><p class="sub">Everything you need, one tap away.</p></div></div>
     <div class="bento">
       <button class="glass hub" data-go="packages"><i data-i="cal"></i><strong>Packages &amp; Schedule</strong><small>Compare plans and see weekly live classes.</small></button>
@@ -199,6 +230,8 @@ dialog{border:0;border-radius:28px;padding:0;width:min(460px,92vw);max-height:88
 
   <div class="sec" id="revSec" style="padding-top:0"><div class="sh"><div><h2>Student stories &amp; reviews</h2><p class="sub">Swipe to read feedback from our students.</p></div><button class="btn o s" id="openT" type="button">+ Write a Review</button></div><div class="shelf" id="testi"></div></div>
 
+  <div class="sec" style="padding-top:0"><div class="sh"><div><h2>Frequently asked questions</h2><p class="sub">Quick answers before you enroll.</p></div></div><div class="faq" id="faq"></div></div>
+
   <div class="sec" style="padding-top:0"><div class="glass opt-box">
     <div><span class="tag">Newsletter · Subscriber Opt-In</span><h2 style="margin-top:8px">Not ready to enroll today?</h2><p class="sub" style="margin-top:6px">Leave your email for free UTBK practice sets, weekly study tips and class updates.</p></div>
     <div><form class="nf" id="subForm" novalidate><input id="sn" placeholder="Name (optional)" aria-label="Your name" autocomplete="name"><input id="se" type="email" placeholder="Email address" aria-label="Email address" autocomplete="email"><button class="btn" id="subBtn" type="submit">Subscribe</button></form>
@@ -209,6 +242,7 @@ dialog{border:0;border-radius:28px;padding:0;width:min(460px,92vw);max-height:88
 <section id="v-packages" class="page">
   <div class="sec"><div class="sh"><div><h2>Study packages</h2><p class="sub">Pick a plan and we will pre-fill your enrollment.</p></div><button class="btn o s" data-go="enroll">Go to checkout</button></div><div class="shelf" id="packs"></div></div>
   <div class="sec" style="padding-top:0"><div class="sh"><div><h2>Weekly live class schedule</h2><p class="sub">Interactive Zoom sessions with our tutors, in WITA.</p></div><button class="btn o s" data-go="profile">My schedule</button></div><div class="shelf four" id="sched"></div></div>
+  <div class="sec" style="padding-top:0"><div class="sh"><div><h2>Meet our tutors</h2><p class="sub">Experienced teachers who lead every live session.</p></div></div><div class="shelf four" id="tutors"></div></div>
 </section>
 
 <section id="v-quizzes" class="page">
@@ -278,6 +312,8 @@ dialog{border:0;border-radius:28px;padding:0;width:min(460px,92vw);max-height:88
 <label for="es">School</label><input id="es" maxlength="80" placeholder="e.g., SMAN 1 Balikpapan">
 <div class="row"><button class="btn" type="submit">Save Profile</button><button class="btn o" data-close type="button">Cancel</button></div></form></div></dialog>
 
+<dialog id="zModal" class="wide"><div class="db"><div class="hd"><span class="tag ok">Live class</span><button class="btn o s" data-close type="button">Close</button></div><div id="zBody"></div></div></dialog>
+
 <button class="btn" id="chatBtn" data-chat type="button"><span class="mon"></span>Ask Boo</button>
 <div class="glass" id="chat" hidden><div class="ch-h"><span class="mon"></span><div>Ask Boo<small>Smart Bot Assistant</small></div><button class="btn o s" data-chat type="button">Close</button></div><div class="msgs" id="msgs" aria-live="polite"></div>
 <div class="bq" id="bq"><button data-ask="What are the package prices?">Prices</button><button data-ask="Show the live class schedule">Schedule</button><button data-ask="I want to try the practice quiz">Quiz Bank</button><button data-ask="Show my student profile">Profile</button><button data-ask="How do I enroll and pay?">How to enroll</button></div>
@@ -321,7 +357,7 @@ zaza:sv('<path d="M36 28Q30 16 34 8M50 24V6M64 28Q70 16 66 8" fill="none" stroke
 frosty:sv('<path d="M30 26Q14 16 18 2Q32 6 38 22Z" fill="#e8d9bd" stroke="#b9a37a" stroke-width="2.5" stroke-linejoin="round"/><path d="M70 26Q86 16 82 2Q68 6 62 22Z" fill="#e8d9bd" stroke="#b9a37a" stroke-width="2.5" stroke-linejoin="round"/><circle cx="50" cy="56" r="38" fill="#fff" stroke="#c9dde9" stroke-width="3"/><g fill="#fff" stroke="#c9dde9" stroke-width="3"><circle cx="18" cy="42" r="9"/><circle cx="82" cy="42" r="9"/><circle cx="14" cy="66" r="9"/><circle cx="86" cy="66" r="9"/><circle cx="30" cy="88" r="9"/><circle cx="70" cy="88" r="9"/></g><circle cx="50" cy="56" r="37" fill="#fff"/><ellipse cx="50" cy="58" rx="25" ry="23" fill="#9fd8ee" stroke="#6bb4d1" stroke-width="2"/>'+EY(40,52,7)+EY(60,52,7)+'<path d="M40 68Q50 78 60 68" fill="none" stroke="#14303a" stroke-width="3.5" stroke-linecap="round"/>'),
 orri:sv('<path d="M43 22L50 2L57 22Z" fill="#ffe3b3" stroke="#b58a3c" stroke-width="2.5" stroke-linejoin="round"/><g fill="#ff9a3c" stroke="#d96d12" stroke-width="2.5"><circle cx="16" cy="50" r="8"/><circle cx="84" cy="50" r="8"/><circle cx="20" cy="76" r="8"/><circle cx="80" cy="76" r="8"/><circle cx="36" cy="92" r="7"/><circle cx="64" cy="92" r="7"/><circle cx="26" cy="30" r="7"/><circle cx="74" cy="30" r="7"/></g><circle cx="50" cy="58" r="36" fill="#ff9a3c" stroke="#d96d12" stroke-width="3"/><ellipse cx="50" cy="66" rx="22" ry="18" fill="#ffc17a"/>'+EY(38,50,8)+EY(62,50,8)+'<path d="M36 70Q50 80 64 70" fill="#14303a" stroke="#14303a" stroke-width="3" stroke-linejoin="round"/><path d="M47 71h6l-3 5z" fill="#fff"/>'),
 squi:sv('<ellipse cx="50" cy="60" rx="38" ry="34" fill="#e4a5ea" stroke="#a65fb3" stroke-width="3"/><ellipse cx="50" cy="72" rx="24" ry="14" fill="#f3cdf5"/><circle cx="25" cy="46" r="6" fill="#fff" stroke="#a65fb3" stroke-width="1.5"/><circle cx="36" cy="37" r="6" fill="#fff" stroke="#a65fb3" stroke-width="1.5"/><circle cx="50" cy="33" r="6" fill="#fff" stroke="#a65fb3" stroke-width="1.5"/><circle cx="64" cy="37" r="6" fill="#fff" stroke="#a65fb3" stroke-width="1.5"/><circle cx="75" cy="46" r="6" fill="#fff" stroke="#a65fb3" stroke-width="1.5"/><g fill="#14303a"><circle cx="25.5" cy="47" r="3"/><circle cx="36.5" cy="38" r="3"/><circle cx="50.5" cy="34" r="3"/><circle cx="64.5" cy="38" r="3"/><circle cx="75.5" cy="47" r="3"/></g><circle cx="26" cy="68" r="5" fill="#ff9db4" opacity=".7"/><circle cx="74" cy="68" r="5" fill="#ff9db4" opacity=".7"/><path d="M38 66Q50 80 62 66" fill="none" stroke="#14303a" stroke-width="3.5" stroke-linecap="round"/>')};
-const AVN={bumi:"Bumi",mimi:"Mimi",luna:"Luna",olive:"Olive",gogo:"Gogo",zaza:"Zaza",frosty:"Frosty",orri:"Orri",squi:"Squi"};
+const AVN={bumi:"Boo (Mascot)",mimi:"Mimi",luna:"Luna",olive:"Olive",gogo:"Gogo",zaza:"Zaza",frosty:"Frosty",orri:"Orri",squi:"Squi"};
 $$(".mon").forEach(e=>e.innerHTML=MON);$$("[data-i]").forEach(e=>e.outerHTML=ic(e.dataset.i));
 // ===== SOUND (Web Audio, auto-enabled after first interaction) =====
 let AC=null;
@@ -465,7 +501,7 @@ $("#oTag").textContent=A?"Active":P?"Awaiting payment":"Guest";$("#oTag").classN
 $("#oId").textContent=P?P.orderId:"Created after Step 1";$("#oStu").textContent=P?`${P.nama} (${P.kelas||"Student"})`:"Guest Learner (Not Registered Yet)";$("#oPack").textContent=`${pk.n} · ${pk.dur}`;$("#oAmt").textContent=rp(P?P.total:pk.p);
 $("#s1").className="step "+(P?"done":"on");$("#s2").className="step "+(A?"done":P?"on":"");$("#s3").className="step "+(A?"done":"");
 $("#cNone").hidden=!!P;$("#cPay").hidden=!(P&&!A);$("#cDone").hidden=!A;
-$("#lockT").innerHTML=A?`${ic("lock","display:none")}All Chapter 2 modules are unlocked. You have full access to every chapter and live class.`:"Chapter 2 modules stay locked until your payment is confirmed. Chapter 1 is always free to read.";
+$("#lockT").innerHTML=A?`${ic("check","color:var(--ok);width:1.3em;height:1.3em;vertical-align:-.3em;margin-right:6px")}All Chapter 2 modules are unlocked. You have full access to every chapter and live class.`:`${ic("lock","color:var(--warn);vertical-align:-.2em;margin-right:6px")}Chapter 2 modules stay locked until your payment is confirmed. Chapter 1 is always free to read.`;
 if(P){const oc=P.orderId,tt=rp(P.total),pf=P.bukti||"-";$("#proof").textContent="Sender reference: "+pf;$("#doneMods").innerHTML=modLinks();
 $("#waLink").href=waUrl(`Hello Odyssey Learning! I am ${P.nama} (${P.kelas}, ${P.sekolah} | WA: ${P.wa}). I paid ${tt} for ${P.paket} (${oc}). Sender: ${pf}. Here is my payment proof:`);
 $("#mailLink").href=mailUrl(`Payment proof ${oc} | ${P.nama} (${P.paket})`,`Hello Odyssey Learning Team,\n\nOrder: ${oc}\nStudent: ${P.nama} (${P.kelas}, ${P.sekolah})\nWhatsApp: ${P.wa}\nPackage: ${P.paket} (${tt})\nSender: ${pf}\n\nMy payment proof is attached. Thank you!`)}
@@ -535,12 +571,35 @@ if(c("[data-chat]")){SFX.pop();return toggleChat()}
 if(x=c("[data-ask]")){SFX.pop();return ask(x.dataset.ask)}
 if(x=c("[data-pm]")){SFX.tap();$$("#pmSeg button").forEach(b=>b.classList.toggle("on",b===x));$("#pQ").hidden=x.dataset.pm!=="qris";$("#pB").hidden=x.dataset.pm!=="bank";return}
 if(x=c("[data-copy]")){SFX.tap();navigator.clipboard?.writeText(x.dataset.copy)?.catch(()=>{});return toast("Copied "+x.dataset.copy)}
-if(x=c("[data-zoom]")){SFX.tap();return toast("Opening "+x.dataset.zoom+". Your tutor shares the link in class.")}
+if(x=c("[data-zoom]")){SFX.tap();return openZoom(x.dataset.zoom)}
 if(c("[data-new]")){SFX.tap();return resetEnroll()}
 if(c("button,a,.pill"))SFX.tap()});
 // ===== INIT =====
 if(P){$("#rn").value=P.nama||"";$("#rw").value=P.wa||"";$("#rs").value=P.sekolah||"";if(P.kelas)$("#rk").value=P.kelas;if(P.paket)$("#regPack").value=P.paket;if(P.brief)$("#rNote").value=P.brief}else prefillReg();
 rebuild();render();loadT();const h0=location.hash.slice(1);goPage(PAGES.includes(h0)?h0:"home",false);
+</script>
+
+<script>
+// ===== upgrade: tutors, FAQ, Zoom modal, scroll reveal =====
+const tAv=(bg,sk,hr,sh,f)=>`<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="${bg}"/>${f?`<path d="M26 46c0-20 10-28 24-28s24 8 24 28c0 18 4 28 6 36H20c2-8 6-18 6-36z" fill="${hr}"/>`:""}<path d="M14 100c2-22 18-30 36-30s34 8 36 30z" fill="${sh}"/><circle cx="50" cy="44" r="21" fill="${sk}"/><path d="${f?"M28 44c-2-20 10-26 22-26s26 6 22 26c-4-10-12-14-22-14s-18 4-22 14z":"M29 42c0-16 9-22 21-22s21 6 21 22c-5-7-12-9-21-9s-16 2-21 9z"}" fill="${hr}"/><circle cx="42" cy="46" r="2.6" fill="#14303a"/><circle cx="58" cy="46" r="2.6" fill="#14303a"/><path d="M43 55q7 6 14 0" stroke="#14303a" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>`;
+const TUT=[["Mr. Dimas Pratama","Mathematics","Algebra, calculus and exam strategy","8 years of teaching",tAv("#d8f1f6","#f1c9a5","#2b1d14","#0b7b99",0)],["Ms. Clara Wijaya","Science","Physics and chemistry explained visually","6 years of teaching",tAv("#ece6ff","#f1c9a5","#4a2c1a","#7c6be0",1)],["Mr. Reza Mahendra","Academic English","Grammar, writing and academic reading","7 years of teaching",tAv("#dff3e9","#d9a97f","#14110f","#1f8f63",0)],["Ms. Nadia Kusuma","UTBK Reasoning","Logic, quantitative and literacy drills","9 years of teaching",tAv("#fff1d8","#f1c9a5","#1c1410","#e08a2c",1)]];
+$("#tutors").innerHTML=TUT.map(t=>card(`<div class="tav">${t[4]}</div><span class="tag">${esc(t[1])}</span><h3>${esc(t[0])}</h3><p class="sub" style="font-size:.88rem">${esc(t[2])}</p><small class="mut">${esc(t[3])}</small>`)).join("");
+const FAQ=[["When are the live Zoom classes?","Classes run every Monday (Mathematics), Wednesday (Science), Friday (English) and Saturday (UTBK Reasoning), all in WITA. You can see the full timetable on the Packages & Schedule page."],["What is the difference between Subscribe and Enroll?","Subscribing to the newsletter is free and only sends you practice sets and study tips. Enrolling means choosing a paid plan, which unlocks Chapter 2 modules and live class access."],["How do I get access to Chapter 2?","Register, pay for your plan and confirm your payment. Chapter 2 of every module unlocks automatically right after that. Chapter 1 is always free to read."],["Which payment methods do you accept?","You can pay with QRIS (GoPay, OVO, DANA, ShopeePay and mobile banking), BCA transfer, or DANA / GoPay transfer. Please transfer the exact amount shown at checkout."],["Are the live classes recorded?","Recordings of live classes are shared with active members after each session, so you can catch up or review at your own pace."]];
+$("#faq").innerHTML=FAQ.map(f=>`<div class="glass faq-i"><button class="faq-q" type="button" aria-expanded="false"><span>${esc(f[0])}</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="faq-a"><div><p class="sub">${esc(f[1])}</p></div></div></div>`).join("");
+document.addEventListener("click",e=>{const q=e.target.closest(".faq-q");if(!q)return;const it=q.parentElement,o=!it.classList.contains("open");it.classList.toggle("open",o);q.setAttribute("aria-expanded",String(o))});
+const ZM=["842 6150 3391","915 2748 6603","786 4093 1125","853 7716 2408"];
+function openZoom(room){const i=Math.max(0,SCHED.findIndex(s=>s.room===room)),s=SCHED[i],id=ZM[i],pw="ODY"+(2601+i);
+$("#zBody").innerHTML=`<h2 style="margin:6px 0 4px">Live Classroom Ready</h2><p class="sub">Your session room is open for this class.</p><div class="sum"><div class="sl"><span>Class</span><strong>${esc(s.title)}</strong></div><div class="sl"><span>Tutor</span><strong>${esc(s.tutor)}</strong></div><div class="sl"><span>Time</span><strong>${esc(s.day)}, ${esc(s.time)}</strong></div><div class="sl"><span>Meeting ID</span><strong>${id}</strong></div><div class="sl"><span>Passcode</span><strong>${pw}</strong></div></div><div class="row" style="margin-top:12px"><button class="btn o" type="button" data-copy="${id}">Copy Meeting ID</button><a class="btn g" href="https://zoom.us/join" target="_blank" rel="noopener">Open Zoom</a></div><p class="sub" style="font-size:.8rem;margin-top:12px">Sample meeting details. Your tutor shares the live link in class.</p>`;$("#zModal").showModal()}
+// scroll reveal: fade-up 18px, 500ms, 60ms stagger
+(()=>{const RM=matchMedia("(prefers-reduced-motion: reduce)").matches,SEL=".sh,.hub,.card,.about,.opt-box,.qt,.ql>*,.faq-i,.how-c,.two>*";let io=null;
+const show=el=>{el.classList.add("in");setTimeout(()=>el.classList.remove("rv","in"),900+(parseInt(el.style.getPropertyValue("--d"))||0))};
+if(!RM&&"IntersectionObserver" in window)io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);show(e.target)}}),{threshold:.08,rootMargin:"0px 0px -4% 0px"});
+window.revealPage=anim=>{if(!io)return;io.disconnect();const pg=$(".page.on");if(!pg)return;const cnt=new Map();
+pg.querySelectorAll(SEL).forEach(el=>{el.classList.remove("rv","in");const p=el.parentElement,n=cnt.get(p)||0;cnt.set(p,n+1);
+const inView=el.getBoundingClientRect().top+(anim?0:scrollY)<innerHeight*.92;if(inView&&!anim)return;
+el.style.setProperty("--d",Math.min(n,5)*60+"ms");el.classList.add("rv");if(inView){void el.offsetWidth;requestAnimationFrame(()=>show(el))}else io.observe(el)})};})();
+const _goPage=goPage;goPage=function(p,h){_goPage(p,h);setTimeout(()=>revealPage(true),40)};
+revealPage(false);
 </script>
 </body>
 </html>
